@@ -1,0 +1,225 @@
+{
+  "slug": "academia-romero-alves-bjj",
+  "nivel": 2,
+  "nome": "Academia Romero Alves BJJ",
+  "nome_curto": "Romero Alves",
+  "titulo_seo": "Jiu-Jitsu adulto, infantojuvenil e baby em Praia Grande",
+  "meta_descricao": "Academia Romero Alves BJJ: Jiu-Jitsu adulto, infantojuvenil e baby, ambiente climatizado, no Auto Shopping de Praia Grande/SP. Agende sua aula experimental.",
+  "logo": "logo-academia-romero-alves-bjj.png",
+  "marca_texto": [
+    "Romero Alves",
+    "BJJ"
+  ],
+  "cores": {
+    "primary": "#D7263D",
+    "bright": "#F04A5E",
+    "dark": "#9B1426",
+    "tema": "claro",
+    "footer_bg": "#0E0A0B"
+  },
+  "telefone": "(13) 99602-9071",
+  "whatsapp": "5513996029071",
+  "instagram": "acadromeroalvesbjj2",
+  "endereco": "Av. Ayrton Senna da Silva, 611 – Sítio do Campo (Auto Shopping)",
+  "cidade": "Praia Grande/SP",
+  "cep": "11726-010",
+  "maps_query": "Academia Romero Alves BJJ, Av. Ayrton Senna da Silva, 611 - Sítio do Campo, Praia Grande - SP",
+  "nota": "4,9",
+  "avaliacoes": 68,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental na Academia Romero Alves.",
+  "hero": {
+    "imagem": "g0.jpg",
+    "titulo": "Formando <span class=\"hl\">campeões</span> dentro e fora do tatame",
+    "subtitulo": "Jiu-Jitsu adulto, infantojuvenil e baby em ambiente climatizado, com o Mestre Romero e uma equipe de professores que transmite técnica e os princípios da arte suave.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": [
+    "Ambiente climatizado",
+    "Adulto, kids e baby",
+    "Pais acompanham os treinos"
+  ],
+  "stats": [
+    {
+      "valor": 4.9,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 68,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 3,
+      "rotulo": "faixas etárias atendidas"
+    },
+    {
+      "valor": 3.1,
+      "decimais": 1,
+      "sufixo": " mil",
+      "rotulo": "seguidores no Instagram"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Jiu-Jitsu para <em>todas as idades</em>",
+    "modalidades_sub": "Para homens, mulheres e crianças, competidores ou praticantes casuais.",
+    "equipe_titulo": "Mestre e <em>professores</em>",
+    "galeria_titulo": "O dia a dia <em>da academia</em>",
+    "beneficios_titulo": "O que o Jiu-Jitsu <em>desenvolve</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre a academia",
+    "titulo": "Muito mais que academia: <em style=\"font-style:normal;color:var(--link)\">uma família</em>",
+    "texto": [
+      "A Academia Romero Alves BJJ fica dentro do Auto Shopping de Praia Grande e é conduzida pelo Mestre Romero, com os professores Rangner, Helen e Juliana.",
+      "O espaço é climatizado e organizado, os pais podem acompanhar os treinos e as aulas usam métodos lúdicos para o desenvolvimento físico e emocional das crianças."
+    ],
+    "imagem": "g1.jpg",
+    "imagem_alt": "Tatame da Academia Romero Alves",
+    "badge_valor": "4,9",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {
+        "t": "Ambiente climatizado",
+        "d": "Conforto para treinar o ano todo."
+      },
+      {
+        "t": "Ensino lúdico",
+        "d": "Desenvolvimento físico e psicológico das crianças."
+      },
+      {
+        "t": "Valores do Jiu-Jitsu",
+        "d": "Disciplina, respeito e princípios filosóficos da arte."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    },
+    {
+      "t": "Respeito",
+      "icone": "heart"
+    },
+    {
+      "t": "Autodefesa",
+      "icone": "shield"
+    },
+    {
+      "t": "Foco",
+      "icone": "brain"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Jiu-Jitsu Adulto",
+      "icone": "belt",
+      "desc": "Técnica refinada para iniciantes, praticantes e competidores.",
+      "tag": "Adulto",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Infantojuvenil",
+      "icone": "kids",
+      "desc": "Disciplina, confiança e coordenação para crianças e adolescentes.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Baby",
+      "icone": "heart",
+      "desc": "Primeiros movimentos no tatame com atividades lúdicas.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Feminino e autodefesa",
+      "icone": "women",
+      "desc": "Treino em ambiente seguro e acolhedor para mulheres.",
+      "horarios": "Consulte os horários no WhatsApp"
+    }
+  ],
+  "equipe": [
+    {
+      "nome": "Mestre Romero",
+      "cargo": "Mestre",
+      "desc": "À frente da academia, referência técnica para alunos e competidores.",
+      "foto": null,
+      "iniciais": "R"
+    },
+    {
+      "nome": "Prof. Rangner",
+      "cargo": "Professor",
+      "desc": "Lembrado pelas famílias pela dedicação aos alunos.",
+      "foto": null,
+      "iniciais": "R"
+    },
+    {
+      "nome": "Prof.ª Helen",
+      "cargo": "Professora",
+      "desc": "Parte da equipe que acompanha de perto a evolução de cada aluno.",
+      "foto": null,
+      "iniciais": "H"
+    },
+    {
+      "nome": "Prof.ª Juliana",
+      "cargo": "Professora",
+      "desc": "Integra o time de professores da academia.",
+      "foto": null,
+      "iniciais": "J"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g2.jpg",
+      "legenda": "Turma reunida"
+    },
+    {
+      "img": "g6.jpg",
+      "legenda": "Graduação"
+    },
+    {
+      "img": "g7.jpg",
+      "legenda": "Turma no tatame"
+    },
+    {
+      "img": "g8.jpg",
+      "legenda": "Aula em andamento"
+    },
+    {
+      "img": "g3.jpg",
+      "legenda": "Entrada no Auto Shopping"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Paulo M.",
+      "texto": "Academia excelente, para homens, mulheres e crianças, tanto para competidores como para praticantes casuais. Ambiente muito familiar, onde são passados os princípios filosóficos do Jiu-Jitsu e as técnicas refinadas do tricampeão mundial Romero Alves."
+    },
+    {
+      "nome": "Janmastamy R.",
+      "texto": "Academia maravilhosa, mestres de alto padrão, uma academia realmente de excelência, indico de olhos fechados! Padronizada, organizada, atendimento excelente, super atenciosos."
+    },
+    {
+      "nome": "Mariana B.",
+      "texto": "Minha filha treina na academia e é extremamente notório o desenvolvimento físico e psicológico dela. Os professores são excelentes e possuem meios lúdicos para um melhor aprendizado."
+    },
+    {
+      "nome": "Juliana O.",
+      "texto": "Academia com ótima infraestrutura, com excelentes profissionais e professores, ambiente climatizado e com parceiros de treino que respeitam os valores do jiu jitsu."
+    },
+    {
+      "nome": "Alceu N.",
+      "texto": "Excelente centro de treinamento. Lugar ótimo para os pais acompanharem os treinos dos seus filhos. Super indico."
+    },
+    {
+      "nome": "Elizabeth C.",
+      "texto": "Minha melhor escolha, uma academia maravilhosa de jiu-jítsu, meu filho ama demais e nós pais também!"
+    }
+  ],
+  "cta": {
+    "titulo": "Disciplina, técnica<br>e família no mesmo tatame.",
+    "texto": "Agende sua aula experimental na Academia Romero Alves BJJ."
+  },
+  "rodape_texto": "Academia Romero Alves BJJ: Jiu-Jitsu adulto, infantojuvenil e baby em Praia Grande/SP.",
+  "referencia": "Dentro do Auto Shopping de Praia Grande.",
+  "logo_chip": true
+}

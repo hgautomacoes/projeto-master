@@ -1,0 +1,202 @@
+{
+  "slug": "goat-muay-thai-studio",
+  "nivel": 2,
+  "nome": "Goat Muay Thai Studio",
+  "nome_curto": "Goat",
+  "titulo_seo": "Muay Thai personalizado no Boqueirão, em Santos",
+  "meta_descricao": "Goat Muay Thai Studio: Muay Thai com experiência personalizada e turmas reduzidas no Boqueirão, em Santos/SP. Aceita TotalPass e Gympass.",
+  "logo": "logo-goat-muay-thai-studio.png",
+  "marca_texto": [
+    "The Goat",
+    "Muay Thai Studio"
+  ],
+  "cores": {
+    "primary": "#F07F1A",
+    "bright": "#FF9E4A",
+    "dark": "#B0560A",
+    "tema": "escuro"
+  },
+  "telefone": "(13) 99205-7767",
+  "whatsapp": "5513992057767",
+  "instagram": "goat.muaythai",
+  "endereco": "Av. Washington Luís, 565 – Canal 3 – Boqueirão",
+  "cidade": "Santos/SP",
+  "cep": "11055-001",
+  "maps_query": "Goat Muay Thai Studio, Av. Washington Luís, 565 - Boqueirão, Santos - SP",
+  "nota": "5,0",
+  "avaliacoes": 79,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental no Goat Muay Thai Studio.",
+  "aceita": [
+    "TotalPass",
+    "Wellhub (Gympass)"
+  ],
+  "hero": {
+    "imagem": "g1.jpg",
+    "titulo": "Aqui seu stress <span class=\"hl\">vira suor</span>",
+    "subtitulo": "Muay Thai com experiência personalizada no Boqueirão, em Santos: turmas reduzidas, aulas adaptadas a cada aluno e professores atentos a cada movimento.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": [
+    "Experiência personalizada",
+    "Turmas reduzidas",
+    "Aceita TotalPass e Gympass"
+  ],
+  "stats": [
+    {
+      "valor": 5.0,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 79,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 2.8,
+      "decimais": 1,
+      "sufixo": " mil",
+      "rotulo": "seguidores no Instagram"
+    },
+    {
+      "valor": 3,
+      "rotulo": "pilares: luta, bem-estar e saúde"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Muay Thai <em>do seu jeito</em>",
+    "modalidades_sub": "Aulas que se adaptam ao seu nível, ao seu ritmo e ao seu objetivo.",
+    "equipe_titulo": "Quem conduz <em>o studio</em>",
+    "galeria_titulo": "Por dentro <em>do studio</em>",
+    "beneficios_titulo": "O que o treino <em>entrega</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre o studio",
+    "titulo": "Muay Thai, <em style=\"font-style:normal;color:var(--link)\">bem-estar e saúde</em>",
+    "texto": [
+      "O Goat Muay Thai Studio fica no Boqueirão, em Santos, e é conduzido pelo Professor Alex com uma proposta clara: Muay Thai voltado à saúde e ao bem-estar, com experiência personalizada.",
+      "As turmas são reduzidas, o ambiente é arejado e limpo, os equipamentos são de qualidade e cada aula respeita a capacidade de cada aluno."
+    ],
+    "imagem": "g8.jpg",
+    "imagem_alt": "Professores do Goat Muay Thai Studio",
+    "badge_valor": "5,0",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {
+        "t": "Turmas reduzidas",
+        "d": "Nenhum aluno escapa aos olhos do professor."
+      },
+      {
+        "t": "Aulas adaptadas",
+        "d": "Ritmo e intensidade de acordo com cada aluno."
+      },
+      {
+        "t": "Estrutura premium",
+        "d": "Espaço arejado, limpo e bem equipado."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Alívio do stress",
+      "icone": "brain"
+    },
+    {
+      "t": "Condicionamento",
+      "icone": "bolt"
+    },
+    {
+      "t": "Saúde",
+      "icone": "heart"
+    },
+    {
+      "t": "Técnica",
+      "icone": "target"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Muay Thai",
+      "icone": "kick",
+      "desc": "Técnica, condicionamento e intensidade em aulas dinâmicas para todos os níveis.",
+      "tag": "Carro-chefe",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Experiência personalizada",
+      "icone": "user",
+      "desc": "Aulas focadas nos objetivos de cada aluno, em turmas reduzidas.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Muay Thai para iniciantes",
+      "icone": "heart",
+      "desc": "Movimentos bem explicados e corrigidos desde a primeira aula.",
+      "tag": "Comece aqui",
+      "horarios": "Consulte os horários no WhatsApp"
+    }
+  ],
+  "equipe": [
+    {
+      "nome": "Prof. Alex",
+      "cargo": "Professor",
+      "desc": "À frente do studio, lembrado pelos alunos pela atenção e pela dinâmica das aulas.",
+      "foto": null,
+      "iniciais": "A"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g0.jpg",
+      "legenda": "Área de sacos"
+    },
+    {
+      "img": "g2.jpg",
+      "legenda": "Treino de Muay Thai"
+    },
+    {
+      "img": "g5.jpg",
+      "legenda": "Identidade do studio"
+    },
+    {
+      "img": "g6.jpg",
+      "legenda": "Preparação para o treino"
+    },
+    {
+      "img": "g7.jpg",
+      "legenda": "Sacos de pancada"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Colette H.",
+      "texto": "Melhor Studio de Muay Thai de Santos. O Alex é extremamente atencioso, as aulas vão de acordo com a capacidade de cada aluno, além de ter uma dinâmica muito bacana!"
+    },
+    {
+      "nome": "Debora N.",
+      "texto": "Minha experiência foi excepcional! Os professores são atenciosos, as aulas são voltadas para a necessidade de cada um, além de terem um número reduzido de alunos. O espaço também é incrível."
+    },
+    {
+      "nome": "Leandro F.",
+      "texto": "Excelente Studio para prática de Muay Thai. As aulas se adaptam bem ao desenvolvimento do aluno. Ambiente arejado e limpo. Nota mil!"
+    },
+    {
+      "nome": "Amanda O.",
+      "texto": "O espaço é muito bom, com equipamentos de qualidade, mas o melhor são os professores. Muito atenciosos, ensinam a técnica e se preocupam com a execução. Você sai do treino exausto, mas com as energias renovadas!"
+    },
+    {
+      "nome": "Joao B.",
+      "texto": "Os professores são incríveis, altamente qualificados, horários flexíveis e aulas focadas nos objetivos de cada aluno! Sem dúvida a melhor escolha que já fiz."
+    },
+    {
+      "nome": "Beatriz O.",
+      "texto": "Ambiente acolhedor, professores dedicados, estrutura excelente e aulas que unem técnica e intensidade. Me sinto evoluindo a cada treino!"
+    }
+  ],
+  "cta": {
+    "titulo": "Aqui seu stress<br>vira suor.",
+    "texto": "Agende sua aula experimental no Goat Muay Thai Studio."
+  },
+  "rodape_texto": "Goat Muay Thai Studio: Muay Thai personalizado no Boqueirão, em Santos/SP.",
+  "referencia": "No Mercure Santos Hotel, no Canal 3.",
+  "logo_chip": true
+}

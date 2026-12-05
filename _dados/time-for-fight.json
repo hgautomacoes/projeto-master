@@ -1,0 +1,181 @@
+{
+  "slug": "time-for-fight",
+  "nivel": 2,
+  "nome": "Time For Fight",
+  "nome_curto": "Time For Fight",
+  "titulo_seo": "Muay Thai, Boxe e Jiu-Jitsu no Boqueirão, em Praia Grande",
+  "meta_descricao": "Time For Fight: Muay Thai, Boxe e Jiu-Jitsu no Boqueirão, em Praia Grande/SP, com professores atenciosos e preço justo. Agende sua aula experimental.",
+  "logo": "logo-time-for-fight.png",
+  "marca_texto": [
+    "Time For",
+    "Fight"
+  ],
+  "cores": {
+    "primary": "#E3262E",
+    "bright": "#FF4D55",
+    "dark": "#A3121A",
+    "tema": "escuro"
+  },
+  "telefone": "(13) 98835-5631",
+  "whatsapp": "5513988355631",
+  "instagram": "time.forfight",
+  "endereco": "Av. São Paulo, 1122 – Boqueirão",
+  "cidade": "Praia Grande/SP",
+  "cep": "11701-380",
+  "maps_query": "Time For Fight, Av. São Paulo, 1122 - Boqueirão, Praia Grande - SP",
+  "nota": "5,0",
+  "avaliacoes": 15,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental na Time For Fight.",
+  "hero": {
+    "imagem": "g0.jpg",
+    "titulo": "Chegou a hora <span class=\"hl\">de lutar</span>",
+    "subtitulo": "Muay Thai, Boxe e Jiu-Jitsu no Boqueirão, com professores atenciosos e pacientes com iniciantes, ótimos horários e valores justos.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": [
+    "Nota 5,0 no Google",
+    "Ideal para iniciantes",
+    "Ótimos horários e valores"
+  ],
+  "stats": [
+    {
+      "valor": 5.0,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 15,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 3,
+      "rotulo": "modalidades"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Três artes, <em>uma equipe</em>",
+    "modalidades_sub": "Treino sério para quem quer aprender, evoluir ou competir.",
+    "equipe_titulo": "Quem conduz <em>os treinos</em>",
+    "galeria_titulo": "O dia a dia <em>da equipe</em>",
+    "beneficios_titulo": "O que se aprende <em>aqui</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre a academia",
+    "titulo": "Disciplina e respeito <em style=\"font-style:normal;color:var(--link)\">acima de tudo</em>",
+    "texto": [
+      "A Time For Fight é uma academia de lutas no Boqueirão, em Praia Grande, com aulas de Muay Thai, Boxe e Jiu-Jitsu e foco total em ensinar bem cada aluno.",
+      "Os alunos destacam os professores atenciosos, profissionais e pacientes com quem está começando, além do ótimo espaço para treino e do preço justo."
+    ],
+    "imagem": "g4.jpg",
+    "imagem_alt": "Turma da Time For Fight",
+    "badge_valor": "5,0",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {
+        "t": "Foco no aluno",
+        "d": "Academia dedicada a ensinar de verdade."
+      },
+      {
+        "t": "Para iniciantes",
+        "d": "Professores pacientes com quem está começando."
+      },
+      {
+        "t": "Preço justo",
+        "d": "Ótimos horários e valores, segundo os alunos."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    },
+    {
+      "t": "Respeito",
+      "icone": "heart"
+    },
+    {
+      "t": "Condicionamento",
+      "icone": "bolt"
+    },
+    {
+      "t": "Autoconfiança",
+      "icone": "shield"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Muay Thai",
+      "icone": "kick",
+      "desc": "Chutes, joelhadas e cotoveladas com técnica e condicionamento.",
+      "tag": "Mais procurado",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Boxe",
+      "icone": "glove",
+      "desc": "Fundamentos, esquivas e combinações para treinar ou competir.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Jiu-Jitsu",
+      "icone": "belt",
+      "desc": "A arte suave para evoluir no solo com estratégia.",
+      "horarios": "Consulte os horários no WhatsApp"
+    }
+  ],
+  "equipe": [
+    {
+      "nome": "Prof. Aleff",
+      "cargo": "Professor",
+      "desc": "Lembrado pelos alunos como excelente profissional, muito atencioso.",
+      "foto": null,
+      "iniciais": "A"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g1.jpg",
+      "legenda": "Turma da equipe"
+    },
+    {
+      "img": "g2.jpg",
+      "legenda": "Alunos após o treino"
+    },
+    {
+      "img": "g3.jpg",
+      "legenda": "Treino de agilidade"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Carla B.",
+      "texto": "Melhor academia de Boxe da Praia Grande. Me apaixonei pelo boxe desde que comecei a treinar com eles."
+    },
+    {
+      "nome": "Marcelo T.",
+      "texto": "Professores excelentes, Time For Fight onde aprendi a arte de lutar e acima de tudo disciplina e respeito."
+    },
+    {
+      "nome": "Rafael B.",
+      "texto": "Ambiente incrível, ótimos horários e valores. Professor Aleff muito atencioso, recomendo!"
+    },
+    {
+      "nome": "Tais B.",
+      "texto": "Ótimo espaço para treino, professores super profissionais e preço justo."
+    },
+    {
+      "nome": "Keline O.",
+      "texto": "Professores muito atenciosos e profissionais, e pacientes. Já que muitos são iniciantes e necessitamos."
+    },
+    {
+      "nome": "Janaina B.",
+      "texto": "Academia focada em ensinar seus alunos. Recomendo de olhos fechados. Amei treinar lá."
+    }
+  ],
+  "cta": {
+    "titulo": "Disciplina, respeito<br>e muito treino.",
+    "texto": "Agende sua aula experimental na Time For Fight."
+  },
+  "rodape_texto": "Time For Fight: Muay Thai, Boxe e Jiu-Jitsu no Boqueirão, em Praia Grande/SP."
+}

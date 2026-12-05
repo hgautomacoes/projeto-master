@@ -1,0 +1,201 @@
+{
+  "slug": "ct-supremacia",
+  "nivel": 2,
+  "nome": "CT Supremacia",
+  "nome_curto": "Supremacia",
+  "titulo_seo": "Cross Combat, Boxe, Muay Thai e Funcional no Saboó, em Santos",
+  "meta_descricao": "CT Supremacia (antigo Studio Supremacia): Cross Combat, Boxe, Muay Thai e Funcional no Saboó, em Santos/SP. Grade ampla de horários. Agende sua aula experimental.",
+  "logo": "logo-ct-supremacia.png",
+  "marca_texto": [
+    "Supremacia",
+    "Centro de Treinamento"
+  ],
+  "cores": {
+    "primary": "#C9A227",
+    "bright": "#E6C14F",
+    "dark": "#8C6F12",
+    "tema": "escuro"
+  },
+  "telefone": "(13) 99138-6180",
+  "whatsapp": "5513991386180",
+  "instagram": "studiosupremacia",
+  "endereco": "R. São Sebastião, 84 – Loja – Saboó",
+  "cidade": "Santos/SP",
+  "cep": "11085-270",
+  "maps_query": "Studio Supremacia, R. São Sebastião, 84 - Saboó, Santos - SP",
+  "nota": "5,0",
+  "avaliacoes": 54,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental no CT Supremacia.",
+  "hero": {
+    "imagem": "g1.jpg",
+    "titulo": "Evoluir juntos é a <span class=\"hl\">nossa supremacia</span>",
+    "subtitulo": "Cross Combat, Boxe, Muay Thai e Funcional no Saboó, com estrutura limpa e bem equipada, ringue, professores técnicos e uma grade de horários ampla e flexível.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": [
+    "Nota 5,0 no Google",
+    "Ringue e estrutura completa",
+    "Grade ampla de horários"
+  ],
+  "stats": [
+    {
+      "valor": 5.0,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 54,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 4,
+      "rotulo": "modalidades"
+    },
+    {
+      "valor": 2.3,
+      "decimais": 1,
+      "sufixo": " mil",
+      "rotulo": "seguidores no Instagram"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Quatro caminhos para <em>evoluir</em>",
+    "modalidades_sub": "Método próprio que une técnica, condicionamento e muita energia.",
+    "equipe_titulo": "Quem comanda <em>o treino</em>",
+    "galeria_titulo": "Por dentro <em>do CT</em>",
+    "beneficios_titulo": "O que o CT <em>entrega</em>"
+  },
+  "sobre": {
+    "eyebrow": "O studio cresceu",
+    "titulo": "Agora é <em style=\"font-style:normal;color:var(--link)\">CT Supremacia</em>",
+    "texto": [
+      "O antigo Studio Supremacia cresceu e virou CT Supremacia: um centro de treinamento no Saboó, Zona Noroeste de Santos, com ringue, estrutura bem equipada e método exclusivo de treino.",
+      "Além das aulas, o CT mantém um projeto social que leva o esporte a crianças da região, com uniformes, lanche e luvas para todos treinarem."
+    ],
+    "imagem": "g3.jpg",
+    "imagem_alt": "Turma do CT Supremacia",
+    "badge_valor": "5,0",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {
+        "t": "Método exclusivo",
+        "d": "Aulas dinâmicas e eficientes, do iniciante ao avançado."
+      },
+      {
+        "t": "Estrutura completa",
+        "d": "Espaço limpo, bem equipado e com ringue."
+      },
+      {
+        "t": "Projeto social",
+        "d": "Esporte, disciplina e respeito para as crianças da região."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Condicionamento",
+      "icone": "bolt"
+    },
+    {
+      "t": "Emagrecimento",
+      "icone": "heart"
+    },
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    },
+    {
+      "t": "Defesa pessoal",
+      "icone": "shield"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Cross Combat",
+      "icone": "bolt",
+      "desc": "Treino que mistura golpes de luta e condicionamento em alta intensidade.",
+      "tag": "Método exclusivo",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Boxe",
+      "icone": "glove",
+      "desc": "Fundamentos, esquivas e combinações com o Prof. Andrey, no ringue e no saco.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Muay Thai",
+      "icone": "kick",
+      "desc": "A arte das oito armas: chutes, joelhadas, cotoveladas e socos.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Funcional",
+      "icone": "heart",
+      "desc": "Força, mobilidade e resistência, inclusive com aulões ao ar livre.",
+      "horarios": "Consulte os horários no WhatsApp"
+    }
+  ],
+  "equipe": [
+    {
+      "nome": "Prof. Andrey",
+      "cargo": "Professor de Boxe",
+      "desc": "Reconhecido pelos alunos pelo conhecimento do método e pelos resultados, como alunos que emagreceram treinando boxe.",
+      "foto": null,
+      "iniciais": "A"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g8.jpg",
+      "legenda": "Treino no saco de pancada"
+    },
+    {
+      "img": "g11.jpg",
+      "legenda": "Sparring no ringue"
+    },
+    {
+      "img": "g5.jpg",
+      "legenda": "Muay Thai"
+    },
+    {
+      "img": "g12.jpg",
+      "legenda": "Treino de luta"
+    },
+    {
+      "img": "g10.jpg",
+      "legenda": "Fachada do CT"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Bruno S.",
+      "texto": "Aulas super dinâmicas e eficientes, comecei a treinar boxe com o professor Andrey há 5 meses e além de uma melhora na saúde e qualidade de vida, emagreci 27kg e sigo perdendo mais!"
+    },
+    {
+      "nome": "John W.",
+      "texto": "A estrutura é muito boa, limpa e bem equipada. Os professores são extremamente técnicos, focados e prestativos. A grade de horários é bem ampla e flexível."
+    },
+    {
+      "nome": "Denize S.",
+      "texto": "Espaço super harmônico e professores excelentes, um diferencial de estrutura e projeto aqui para a ZN."
+    },
+    {
+      "nome": "Henrique G.",
+      "texto": "Treinos excelentes, aulas boas e bastante explicativas, ótimos professores. Além de treino, ensina a ter mais disciplina e respeitar a todos."
+    },
+    {
+      "nome": "Guilherme G.",
+      "texto": "Muito boa a experiência, professores atenciosos e espaço muito bonito."
+    },
+    {
+      "nome": "Kevin W.",
+      "texto": "Ótima aula, recomendo. Pessoal atencioso e simpático."
+    }
+  ],
+  "cta": {
+    "titulo": "Seu stress fica<br>no ringue.",
+    "texto": "Agende sua aula experimental no CT Supremacia e descubra o treino certo para o seu objetivo."
+  },
+  "rodape_texto": "CT Supremacia: Cross Combat, Boxe, Muay Thai e Funcional no Saboó, em Santos/SP."
+}

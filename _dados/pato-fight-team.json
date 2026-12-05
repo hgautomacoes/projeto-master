@@ -1,0 +1,179 @@
+{
+  "slug": "pato-fight-team",
+  "nivel": 2,
+  "nome": "Pato Fight Team",
+  "nome_curto": "Pato Fight Team",
+  "titulo_seo": "Jiu-Jitsu com inclusão para crianças e adultos em Morrinhos, no Guarujá",
+  "meta_descricao": "Pato Fight Team: escola de artes marciais em Morrinhos, no Guarujá/SP, especializada no trabalho com crianças com TEA, com respeito, disciplina, educação e inclusão.",
+  "logo": "logo-pato-fight-team.png",
+  "marca_texto": [
+    "Pato",
+    "Fight Team"
+  ],
+  "cores": {
+    "primary": "#1F4FA8",
+    "bright": "#4A7BD6",
+    "dark": "#123272",
+    "accent": "#F5C518",
+    "tema": "escuro"
+  },
+  "telefone": "(13) 98170-4893",
+  "whatsapp": "5513981704893",
+  "instagram": "patofightteam.oficial",
+  "endereco": "Av. Marcos Antônio Ogiano, 483 – Morrinhos 1",
+  "cidade": "Guarujá/SP",
+  "cep": "11495-038",
+  "maps_query": "Pato Fight Team, Avenida Marcos Antônio Ogiano, 483 - Morrinhos, Guarujá - SP",
+  "nota": "5,0",
+  "avaliacoes": 40,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental na Pato Fight Team.",
+  "hero": {
+    "imagem": "g0.jpg",
+    "titulo": "Artes marciais <span class=\"hl\">com inclusão</span>",
+    "subtitulo": "Escola de artes marciais em Morrinhos, no Guarujá, que leva respeito, disciplina, educação e inclusão aos alunos, com professores treinados para o trabalho com crianças com TEA.",
+    "cta": "Agende uma aula experimental"
+  },
+  "selos": [
+    "Especialistas em TEA",
+    "Horários flexíveis",
+    "Mensalidade acessível"
+  ],
+  "stats": [
+    {
+      "valor": 5.0,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 40,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 4,
+      "rotulo": "pilares da escola"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Um tatame <em>para todos</em>",
+    "modalidades_sub": "Turmas que respeitam as particularidades de cada aluno.",
+    "equipe_titulo": "Quem conduz <em>as aulas</em>",
+    "galeria_titulo": "Nossa <em>turma</em>",
+    "beneficios_titulo": "Pilares <em>da escola</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre a escola",
+    "titulo": "Esporte e ações sociais que <em style=\"font-style:normal;color:var(--link)\">transformam</em>",
+    "texto": [
+      "A Pato Fight Team é uma escola de artes marciais em Morrinhos, no Guarujá, que usa o esporte e ações sociais para levar aos alunos princípios como respeito, disciplina, educação e inclusão.",
+      "A escola é especializada no trabalho com crianças com TEA: o acolhimento de pais e crianças atípicas é humano, e a equipe conhece a história e o perfil de cada aluno."
+    ],
+    "imagem": "g7.jpg",
+    "imagem_alt": "Professor com a turma da Pato Fight Team",
+    "badge_valor": "5,0",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {
+        "t": "Inclusão de verdade",
+        "d": "Professores treinados para crianças com TEA."
+      },
+      {
+        "t": "Acolhimento",
+        "d": "Pais e alunos tratados com atenção e respeito."
+      },
+      {
+        "t": "Acessível",
+        "d": "Horários flexíveis e mensalidade em conta."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Respeito",
+      "icone": "heart"
+    },
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    },
+    {
+      "t": "Educação",
+      "icone": "brain"
+    },
+    {
+      "t": "Inclusão",
+      "icone": "user"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Jiu-Jitsu Kids",
+      "icone": "kids",
+      "desc": "Disciplina, responsabilidade e convívio em um ambiente seguro.",
+      "tag": "Destaque",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Turmas com inclusão",
+      "icone": "heart",
+      "desc": "Acolhimento e comunicação para crianças atípicas e suas famílias.",
+      "tag": "TEA",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Jiu-Jitsu Teens e Adulto",
+      "icone": "belt",
+      "desc": "Técnica, condicionamento e alívio do estresse, com horários flexíveis.",
+      "horarios": "Consulte os horários no WhatsApp"
+    }
+  ],
+  "equipe": [
+    {
+      "nome": "Prof. Nilson Loura",
+      "cargo": "Professor",
+      "desc": "À frente da Pato Fight Team, conduz as aulas com paciência e carinho com cada aluno.",
+      "foto": null,
+      "iniciais": "NL"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g4.jpg",
+      "legenda": "Turma kids"
+    },
+    {
+      "img": "g7.jpg",
+      "legenda": "Professor e alunos"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Elaine S.",
+      "texto": "Academia de artes marciais top do Guarujá. Espaço familiar e acolhedor, com inclusão de crianças atípicas. As crianças não só aprendem com as atividades como desenvolvem disciplina e responsabilidade."
+    },
+    {
+      "nome": "Heder S.",
+      "texto": "Ótimo espaço, ambiente seguro e acima de todas as expectativas, professor atencioso e didática incrível. Já incluí minha filha nas aulas."
+    },
+    {
+      "nome": "Vitória F.",
+      "texto": "Ótimo local, professores com grande disposição e dedicação, tem flexibilidade de horário, local perfeito para quem quer melhorar a disciplina, o estresse ou até mesmo criar um hobby."
+    },
+    {
+      "nome": "Gerlane S.",
+      "texto": "Tive muitos problemas com meu filho em disciplina e seguir regras, o jiu-jitsu ajudou muito ele. O acolhimento com as crianças e com os pais é diferenciado, recomendo de olhos fechados."
+    },
+    {
+      "nome": "Valeska L.",
+      "texto": "Local acolhedor, professores pacientes, tem inclusão. Meu filho está gostando bastante, se desenvolvendo a cada dia mais."
+    },
+    {
+      "nome": "Solange M.",
+      "texto": "Projeto que beneficia muito crianças e adolescentes na prática de atividades físicas, com interação no convívio e mudanças de comportamento."
+    }
+  ],
+  "cta": {
+    "titulo": "Respeito, disciplina,<br>educação e inclusão.",
+    "texto": "Agende uma aula experimental na Pato Fight Team."
+  },
+  "rodape_texto": "Pato Fight Team: escola de artes marciais com inclusão em Morrinhos, no Guarujá/SP."
+}

@@ -1,0 +1,213 @@
+{
+  "slug": "seikan-artes-marciais",
+  "nivel": 2,
+  "nome": "SEIKAN Artes Marciais",
+  "nome_curto": "Seikan",
+  "titulo_seo": "Karatê, Jiu-Jitsu, MMA, Boxe e Kudo no Boqueirão, em Praia Grande",
+  "meta_descricao": "SEIKAN Artes Marciais: Karatê, Jiu-Jitsu, MMA, Boxe e Kudo com Sensei Márcio Papi e Sensei Carla, no Boqueirão, em Praia Grande/SP. Agende sua aula experimental.",
+  "logo": "logo-seikan-artes-marciais.png",
+  "marca_texto": [
+    "Seikan",
+    "Artes Marciais"
+  ],
+  "cores": {
+    "primary": "#F28C1B",
+    "bright": "#FFA94D",
+    "dark": "#B35E05",
+    "tema": "claro",
+    "footer_bg": "#120D08"
+  },
+  "telefone": "(13) 98803-8801",
+  "whatsapp": "5513988038801",
+  "instagram": "seikanartesmarciais",
+  "endereco": "Av. Pres. Costa e Silva, 1115 – Boqueirão",
+  "cidade": "Praia Grande/SP",
+  "cep": "11701-005",
+  "maps_query": "SEIKAN Artes Marciais, Av. Pres. Costa e Silva, 1115 - Boqueirão, Praia Grande - SP",
+  "nota": "5,0",
+  "avaliacoes": 170,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental na Seikan.",
+  "hero": {
+    "imagem": "g4.jpg",
+    "titulo": "Disciplina no treino. <span class=\"hl\">Vitória na vida.</span>",
+    "subtitulo": "Um dojô no Boqueirão com Karatê, Jiu-Jitsu, MMA, Boxe e Kudo, conduzido pelos senseis Márcio Papi e Carla, onde respeito, integridade e paz fazem parte de cada aula.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": [
+    "Nota 5,0 com 170 avaliações",
+    "5 artes marciais",
+    "Crianças, adultos e 50+"
+  ],
+  "stats": [
+    {
+      "valor": 5.0,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 170,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 5,
+      "rotulo": "artes marciais"
+    },
+    {
+      "valor": 2,
+      "rotulo": "senseis à frente do dojô"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Cinco artes, <em>um só dojô</em>",
+    "modalidades_sub": "Tradição e técnica para todas as idades, do iniciante ao faixa preta.",
+    "equipe_titulo": "Os senseis <em>do dojô</em>",
+    "galeria_titulo": "O dojô <em>em ação</em>",
+    "beneficios_titulo": "Valores do <em>Seikan Dojô</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre o dojô",
+    "titulo": "Onde o <em style=\"font-style:normal;color:var(--link)\">Budô floresce</em>",
+    "texto": [
+      "A SEIKAN Artes Marciais é um dojô no Boqueirão, em Praia Grande, conduzido pelo Sensei Márcio Papi e pela Sensei Carla, com turmas de Karatê, Jiu-Jitsu, MMA, Boxe e Kudo.",
+      "O ambiente é sereno e acolhedor, com atenção dos faixas graduados aos iniciantes, participação em campeonatos e alunos de todas as idades, de crianças a praticantes acima dos 50 anos."
+    ],
+    "imagem": "g7.jpg",
+    "imagem_alt": "Senseis da Seikan Artes Marciais",
+    "badge_valor": "170",
+    "badge_texto": "avaliações nota 5,0",
+    "itens": [
+      {
+        "t": "Tradição",
+        "d": "Filosofia e prática do Karatê-Do no dia a dia do dojô."
+      },
+      {
+        "t": "Acolhimento",
+        "d": "Ambiente familiar, do iniciante ao faixa preta."
+      },
+      {
+        "t": "Competição",
+        "d": "Alunos presentes em campeonatos da região e do estado."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Respeito",
+      "icone": "heart"
+    },
+    {
+      "t": "Integridade",
+      "icone": "shield"
+    },
+    {
+      "t": "Paz",
+      "icone": "brain"
+    },
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Karatê",
+      "icone": "kick",
+      "desc": "Karatê tradicional com técnica, kata e a filosofia do Karatê-Do.",
+      "tag": "Tradição",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Jiu-Jitsu",
+      "icone": "belt",
+      "desc": "Arte suave com técnica, estratégia e respeito.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "MMA",
+      "icone": "cage",
+      "desc": "Artes marciais mistas, com striking e luta agarrada.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Boxe",
+      "icone": "glove",
+      "desc": "Fundamentos, movimentação e condicionamento.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Kudo",
+      "icone": "target",
+      "desc": "Arte marcial japonesa de contato, completa e dinâmica.",
+      "horarios": "Consulte os horários no WhatsApp"
+    }
+  ],
+  "equipe": [
+    {
+      "nome": "Sensei Márcio Papi",
+      "cargo": "Sensei",
+      "desc": "Faixa preta, conduz o dojô com paciência, didática e dedicação à filosofia das artes marciais.",
+      "foto": null,
+      "iniciais": "MP"
+    },
+    {
+      "nome": "Sensei Carla",
+      "cargo": "Sensei",
+      "desc": "Ao lado do Sensei Márcio, lembrada pelos alunos pelo acolhimento e pela dedicação.",
+      "foto": null,
+      "iniciais": "C"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g1.jpg",
+      "legenda": "Aula de Karatê"
+    },
+    {
+      "img": "g2.jpg",
+      "legenda": "Treino de kata"
+    },
+    {
+      "img": "g6.jpg",
+      "legenda": "Campeões do dojô"
+    },
+    {
+      "img": "g8.jpg",
+      "legenda": "Pódio em campeonato"
+    },
+    {
+      "img": "g0.jpg",
+      "legenda": "O dojô"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Jeferson S.",
+      "texto": "Sem sombra de dúvidas, o melhor dojô da região! Valores como respeito, integridade, paz e disciplina fazem parte do Seikan Dojô, conduzido magistralmente pelo sensei Marcio Papi. Oss!"
+    },
+    {
+      "nome": "Fabia G.",
+      "texto": "O Sensei Márcio ensina com amor e disciplina, estamos extremamente satisfeitos com a evolução do nosso filho. A academia possui um ambiente sereno e acolhedor."
+    },
+    {
+      "nome": "Daniel W.",
+      "texto": "Há uns 8 anos estava à procura de uma academia de artes marciais, foi quando encontrei a SEIKAN com Sensei Márcio e Sensei Carla. Estou até hoje e indico a todos."
+    },
+    {
+      "nome": "Vitória A.",
+      "texto": "Desde o primeiro dia fui muito bem acolhida! O ambiente é super familiar, todos são atenciosos e me fizeram sentir em casa."
+    },
+    {
+      "nome": "André S.",
+      "texto": "O dojô é incrível! O sensei é muito dedicado, paciente e ensina com muita sabedoria. O ambiente é respeitoso, motivador e cheio de aprendizado."
+    },
+    {
+      "nome": "Jean M.",
+      "texto": "Treinamento de primeira linha. Tenho 50 anos e iniciei agora meu treinamento, e mudou meu ritmo de vida, minha disposição, concentração e coordenação motora."
+    }
+  ],
+  "cta": {
+    "titulo": "Foco na mente.<br>Vitória na vida.",
+    "texto": "Agende sua aula experimental na Seikan e conheça o dojô."
+  },
+  "rodape_texto": "SEIKAN Artes Marciais: Karatê, Jiu-Jitsu, MMA, Boxe e Kudo no Boqueirão, em Praia Grande/SP."
+}

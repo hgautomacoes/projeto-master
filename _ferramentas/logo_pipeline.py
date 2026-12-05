@@ -3,8 +3,7 @@ uso: logo_pipeline.py <entrada> <saida_base> --modo circulo|rembg|cor [--web 512
 """
 import sys, argparse, numpy as np, cv2
 from PIL import Image, ImageFilter, ImageDraw
-import os
-M=os.environ.get('SR_MODELS', os.path.expanduser('~/models/'))
+M='/home/user/models/'
 ap=argparse.ArgumentParser();ap.add_argument('src');ap.add_argument('out');ap.add_argument('--modo',default='circulo');ap.add_argument('--web',type=int,default=512);ap.add_argument('--alvo',type=int,default=3840)
 a=ap.parse_args()
 img=cv2.imread(a.src)
@@ -37,6 +36,29 @@ elif a.modo=='disco':
 elif a.modo=='quadrado':
     m=Image.new('L',(W,H),0);d=ImageDraw.Draw(m);d.rounded_rectangle((0,0,W-1,H-1),radius=int(min(W,H)*0.16),fill=255)
     rgba=im.convert('RGBA');rgba.putalpha(m)
+elif a.modo=='branco':
+    arr=np.asarray(im.convert('RGB')).astype(np.float32)/255.
+    wmin=arr.min(axis=2)
+    alpha=np.clip((1-wmin)/0.12,0,1)  # quase branco -> transparente
+    # remove fundo branco conectado apenas nas bordas: mantém branco interno via flood fill
+    import cv2 as _cv
+    bg=(wmin>0.94).astype(np.uint8)
+    n,lab=_cv.connectedComponents(bg)
+    edge=set(np.unique(np.concatenate([lab[0],lab[-1],lab[:,0],lab[:,-1]])))-{0}
+    outside=np.isin(lab,list(edge))
+    outside=_cv.dilate(outside.astype(np.uint8),np.ones((5,5),np.uint8))>0
+    a2=np.where(outside,alpha,1.0)
+    a2=_cv.GaussianBlur(a2,(0,0),1.2)
+    rgb=np.clip((arr-(1-a2[...,None]))/np.maximum(a2[...,None],1e-3),0,1)
+    rgba=Image.fromarray(np.dstack([rgb*255,a2*255]).astype(np.uint8),'RGBA')
+elif a.modo=='preto':
+    import cv2 as _cv
+    arr=np.asarray(im.convert('RGB')).astype(np.float32)/255.
+    vmax=arr.max(axis=2)
+    alpha=np.clip(vmax/0.18,0,1)
+    alpha=_cv.GaussianBlur(alpha,(0,0),1.0)
+    rgb=np.clip(arr/np.maximum(alpha[...,None],1e-3),0,1)
+    rgba=Image.fromarray(np.dstack([rgb*255,alpha*255]).astype(np.uint8),'RGBA')
 elif a.modo=='rembg':
     from rembg import remove, new_session
     rgba=remove(im,session=new_session('isnet-general-use'),alpha_matting=False)
