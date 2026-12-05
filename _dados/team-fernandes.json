@@ -1,0 +1,93 @@
+{
+  "slug": "team-fernandes",
+  "nivel": 2,
+  "nome": "Team Fernandes",
+  "nome_curto": "Team Fernandes",
+  "titulo_seo": "Muay Thai, Kickboxing, Jiu-Jitsu e Boxe em São Vicente",
+  "meta_descricao": "Team Fernandes Fight Gym: Muay Thai, Kickboxing, Muay Thai Feminino, Thai Kids, Jiu-Jitsu e Boxe no Centro de São Vicente/SP, com o Mestre Newton Fernandes.",
+  "logo": "logo-team-fernandes.png",
+  "marca_texto": ["Team Fernandes", "Fight Gym"],
+  "cores": {"primary": "#5DBB2E", "bright": "#7ED957", "dark": "#2F7A12", "tema": "claro", "footer_bg": "#0F1410"},
+  "telefone": "(13) 99686-4402",
+  "whatsapp": "5513996864402",
+  "instagram": "team.fernandes.ofc",
+  "endereco": "R. Ipiranga, 76 – 3º andar – Centro",
+  "cidade": "São Vicente/SP",
+  "cep": "11310-420",
+  "maps_query": "Team Fernandes, R. Ipiranga, 76 - Centro, São Vicente - SP",
+  "nota": "5,0",
+  "avaliacoes": 51,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental na Team Fernandes.",
+  "hero": {
+    "imagem": "g0.jpg",
+    "titulo": "Muay Thai de verdade no <span class=\"hl\">Centro de São Vicente</span>",
+    "subtitulo": "Aulas conduzidas pelo Mestre Newton Fernandes, atleta profissional e professor exemplar. Muay Thai, Kickboxing, Thai Feminino, Thai Kids, Jiu-Jitsu e Boxe.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": ["Nota 5,0 no Google", "Turmas feminina e kids", "Para iniciantes e atletas"],
+  "stats": [
+    {"valor": 5.0, "decimais": 1, "rotulo": "nota no Google"},
+    {"valor": 51, "rotulo": "avaliações no Google"},
+    {"valor": 6, "rotulo": "modalidades"},
+    {"valor": 1.3, "decimais": 1, "sufixo": " mil", "rotulo": "seguidores no Instagram"}
+  ],
+  "textos": {
+    "modalidades_titulo": "Encontre o <em>seu treino</em>",
+    "modalidades_sub": "Aulas de bom entendimento tanto para quem está começando quanto para quem já tem experiência.",
+    "equipe_titulo": "O mestre <em>por trás do time</em>",
+    "galeria_titulo": "O dia a dia <em>da Team</em>",
+    "beneficios_titulo": "Valores que <em>guiam o treino</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre a Team Fernandes",
+    "titulo": "Respeito, disciplina e <em style=\"font-style:normal;color:var(--link)\">amor ao esporte</em>",
+    "texto": [
+      "A Team Fernandes Fight Gym é uma academia de Muay Thai no Centro de São Vicente, com a maioria das aulas conduzidas pelo próprio Mestre Newton Fernandes.",
+      "O espaço é amplo e arejado, com treinos dinâmicos e eficientes que respeitam o limite de cada aluno e acolhem desde a primeira aula até a graduação."
+    ],
+    "imagem": "g9.jpg",
+    "imagem_alt": "Atleta ao lado do logo da Team Fernandes Fight Gym",
+    "badge_valor": "5,0",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {"t": "Mestre presente nas aulas", "d": "A maioria dos treinos é ministrada pelo Mestre Newton."},
+      {"t": "Espaço amplo", "d": "Tatame grande, sacos de pancada e ambiente bem ventilado."},
+      {"t": "Graduação com certificado", "d": "Evolução reconhecida em cerimônias de troca de grau."}
+    ]
+  },
+  "beneficios": [
+    {"t": "Respeito", "icone": "heart"},
+    {"t": "Disciplina", "icone": "target"},
+    {"t": "Dedicação", "icone": "bolt"},
+    {"t": "Superação", "icone": "shield"}
+  ],
+  "modalidades": [
+    {"nome": "Muay Thai", "icone": "kick", "tag": "Carro-chefe", "desc": "Técnica tradicional da arte das oito armas, com treino dinâmico e foco na evolução de cada aluno."},
+    {"nome": "Kickboxing", "icone": "glove", "desc": "Socos e chutes combinados para ganhar condicionamento, coordenação e confiança."},
+    {"nome": "Muay Thai Feminino", "icone": "women", "desc": "Turma exclusiva para mulheres treinarem com liberdade, segurança e muita energia."},
+    {"nome": "Thai Kids", "icone": "kids", "desc": "Muay Thai para crianças, com disciplina, respeito e desenvolvimento de forma divertida."},
+    {"nome": "Jiu-Jitsu", "icone": "belt", "desc": "A arte suave para quem quer evoluir no solo, com técnica, estratégia e controle."},
+    {"nome": "Boxe", "icone": "target", "desc": "Fundamentos de socos, esquivas e movimentação em um treino intenso e bem orientado."}
+  ],
+  "equipe": [
+    {"nome": "Mestre Newton Fernandes", "cargo": "Mestre e professor", "desc": "Atleta profissional, grau preto por mérito e com várias lutas no currículo. Ensina técnica e parte física sempre respeitando o limite dos alunos.", "foto": null, "iniciais": "NF"}
+  ],
+  "galeria": [
+    {"img": "g3.jpg", "legenda": "Cerimônia de graduação"},
+    {"img": "g14.jpg", "legenda": "Vitória no ringue"},
+    {"img": "g1.jpg", "legenda": "Área de sacos e equipamentos"},
+    {"img": "g13.jpg", "legenda": "Time Team Fernandes"},
+    {"img": "g0.jpg", "legenda": "Aula no espaço amplo"},
+    {"img": "g9.jpg", "legenda": "Team Fernandes Fight Gym"}
+  ],
+  "depoimentos": [
+    {"nome": "Mariana C.", "texto": "Incrível! A maioria das aulas são ministradas pelo mestre Newton, atleta profissional e professor exemplar! Sempre preza pelo respeito a todos, disciplina, dedicação e amor ao esporte."},
+    {"nome": "Sara F.", "texto": "CT excelente, local ótimo! Newton é o melhor mestre pra treinar Muay Thai! Sério e respeitoso, ensina com qualidade!"},
+    {"nome": "Jefferson K.", "texto": "Treino junto com minha filha, ela é autista e o esporte tem sido maravilhoso para ela. Excepcional, o mestre explica muito bem e sempre motiva os alunos."},
+    {"nome": "Herick F.", "texto": "O professor é um ótimo profissional e o local tem um amplo espaço, as aulas são de bom entendimento tanto pra quem está começando quanto pra quem já tem mais experiência!"},
+    {"nome": "Fernanda S.", "texto": "O melhor professor... dedicado e paciente. Não tem quem não faça a primeira aula e não queira continuar com o Newton... super indico!"},
+    {"nome": "Fernanda P.", "texto": "Professor com alto nível de conhecimento e qualidade. Profissionalismo e competência. Fiz uma aula e nunca mais saí de lá... Super indico!"}
+  ],
+  "cta": {"titulo": "Faça uma aula<br>e sinta a diferença", "texto": "Quem faz a primeira aula com o Mestre Newton quer continuar. Agende a sua experimental pelo WhatsApp."},
+  "rodape_texto": "Team Fernandes Fight Gym: Muay Thai, Kickboxing, Thai Feminino, Thai Kids, Jiu-Jitsu e Boxe no Centro de São Vicente/SP."
+}

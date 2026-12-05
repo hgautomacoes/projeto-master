@@ -1,0 +1,119 @@
+{
+  "slug": "terrier-fighter-team",
+  "nivel": 3,
+  "nome": "Terrier Fighter Team",
+  "nome_curto": "Terrier",
+  "titulo_seo": "Muay Thai, Kickboxing, Boxe e MMA em São Vicente",
+  "meta_descricao": "CT Terrier: Muay Thai, Kickboxing, Boxe, MMA, Terrier Kids e Personal Fight na Rua Frei Gaspar, 2336, em São Vicente/SP. Agende sua aula experimental.",
+  "logo": null,
+  "marca_texto": ["Terrier", "Fighter Team"],
+  "cores": {"primary": "#D7141A", "bright": "#FF3B3F", "dark": "#9E0E12", "tema": "escuro"},
+  "telefone": "(13) 98149-6000",
+  "whatsapp": "5513981496000",
+  "instagram": "terrier.oficial",
+  "endereco": "R. Frei Gaspar, 2336 – Parque São Vicente (Beira Mar)",
+  "cidade": "São Vicente/SP",
+  "cep": "11340-000",
+  "maps_query": "Terrier Fighter Team, R. Frei Gaspar, 2336 - Parque São Vicente, São Vicente - SP",
+  "referencia": "No mesmo espaço funciona o Bar da Luta.",
+  "nota": "5,0",
+  "avaliacoes": 49,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental no CT Terrier.",
+  "aceita": ["TotalPass", "Wellhub (Gympass)"],
+  "hero": {
+    "imagem": "g6.jpg",
+    "titulo": "Treine como um <span class=\"hl\">guerreiro</span>",
+    "subtitulo": "Há 20 anos formando vencedores dentro e fora dos ringues. Muay Thai, Kickboxing, Boxe, MMA e turmas Terrier Kids na Beira Mar de São Vicente.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": ["20 anos de tradição", "Aulas para todas as idades", "Aceita TotalPass e Wellhub"],
+  "stats": [
+    {"valor": 20, "rotulo": "anos formando vencedores", "sufixo": "+"},
+    {"valor": 5.0, "decimais": 1, "rotulo": "nota no Google"},
+    {"valor": 16, "sufixo": " mil", "rotulo": "seguidores no Instagram"},
+    {"valor": 5, "rotulo": "modalidades"}
+  ],
+  "textos": {
+    "modalidades_titulo": "Escolha a sua <em>luta</em>",
+    "modalidades_sub": "Turmas para quem está começando e para quem quer competir, com professores que acompanham cada aluno de perto.",
+    "planos_titulo": "Mensalidades <em>claras</em>",
+    "planos_sub": "Valores divulgados pelo próprio CT. Agende uma aula experimental antes de decidir.",
+    "planos_nota": "Valores conforme tabela publicada pelo CT Terrier. Confirme condições atualizadas pelo WhatsApp.",
+    "horarios_titulo": "Grade de <em>aulas</em>",
+    "horarios_sub": "Turmas em vários horários do dia para encaixar o treino na sua rotina.",
+    "equipe_titulo": "Liderança <em>de quem vive a luta</em>",
+    "galeria_titulo": "Por dentro do <em>CT</em>",
+    "beneficios_titulo": "Muito além <em>do treino</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre o CT",
+    "titulo": "Specialized Training Center <em style=\"font-style:normal;color:var(--link)\">há 20 anos</em>",
+    "texto": [
+      "O CT Terrier é um centro de treinamento especializado em lutas e artes marciais na Beira Mar de São Vicente. São 20 anos formando vencedores dentro e fora dos ringues, sob o comando do head coach Luiz Paulo.",
+      "Ringue, área de sacos e tatame completos recebem desde quem quer condicionamento e defesa pessoal até atletas que sobem no ringue para competir."
+    ],
+    "imagem": "g0.jpg",
+    "imagem_alt": "Área de sacos de pancada do CT Terrier",
+    "badge_valor": "20 anos",
+    "badge_texto": "formando vencedores",
+    "itens": [
+      {"t": "Aula para todas as idades", "d": "Turmas adultas e Terrier Kids, para crianças de 5 a 11 anos."},
+      {"t": "Estrutura completa", "d": "Ringue, sacos de pancada e tatame em um só espaço."},
+      {"t": "Bar da Luta no local", "d": "Lanche e conversa com a equipe depois do treino."}
+    ]
+  },
+  "beneficios": [
+    {"t": "Condicionamento físico", "icone": "bolt"},
+    {"t": "Defesa pessoal", "icone": "shield"},
+    {"t": "Disciplina e foco", "icone": "brain"},
+    {"t": "Saúde e confiança", "icone": "heart"}
+  ],
+  "modalidades": [
+    {"nome": "Muay Thai / Kickboxing", "icone": "kick", "tag": "Mais procurada", "desc": "A arte das oito armas para ganhar condicionamento, técnica e confiança.", "dias": "Segunda, quarta e sexta", "horarios": "09h, 11h, 16h, 19h, 20h, 21h ou 22h", "preco": "145", "msg": "Olá! Vi o site e quero agendar uma aula experimental de Muay Thai / Kickboxing no CT Terrier."},
+    {"nome": "Muay Thai Terrier Kids", "icone": "kids", "desc": "Turma especial para crianças de 5 a 11 anos, com disciplina, respeito e muita energia.", "dias": "Segunda, quarta e sexta", "horarios": "10h ou 18h", "preco": "145", "msg": "Olá! Vi o site e quero saber sobre a turma Terrier Kids."},
+    {"nome": "Boxe", "icone": "glove", "desc": "Técnica de socos, esquivas e movimentação, com treino intenso e bem orientado.", "dias": "Terça e quinta", "horarios": "20h", "preco": "110", "msg": "Olá! Vi o site e quero agendar uma aula experimental de Boxe no CT Terrier."},
+    {"nome": "Personal Fight", "icone": "user", "desc": "Aula particular com atenção total ao seu objetivo, ritmo e evolução.", "dias": "Terça e quinta", "horarios": "Horário a combinar", "preco": "400", "msg": "Olá! Vi o site e quero saber sobre o Personal Fight no CT Terrier."},
+    {"nome": "MMA", "icone": "cage", "desc": "Treinamento de artes marciais mistas para quem quer evoluir em pé e no chão.", "dias": "", "horarios": "Consulte os horários no WhatsApp", "msg": "Olá! Vi o site e quero saber os horários de MMA no CT Terrier."}
+  ],
+  "grade": [
+    {"quando": "Seg · Qua<br>Sex", "modalidade": "Muay Thai / Kickboxing", "horarios": ["09h", "11h", "16h", "19h", "20h", "21h", "22h"]},
+    {"quando": "Seg · Qua<br>Sex", "modalidade": "Muay Thai Terrier Kids (5 a 11 anos)", "horarios": ["10h", "18h"]},
+    {"quando": "Ter · Qui", "modalidade": "Boxe", "horarios": ["20h"]},
+    {"quando": "Ter · Qui", "modalidade": "Personal Fight (aula particular)", "horarios": ["A combinar"]}
+  ],
+  "grade_nota": "Grade conforme tabela divulgada pelo CT. Para MMA e horários especiais, consulte pelo WhatsApp.",
+  "planos": [
+    {"nome": "Muay Thai / Kickboxing", "desc": "Segunda, quarta e sexta, em 7 opções de horário.", "preco": "145", "tag": "Popular"},
+    {"nome": "Muay Thai Kids", "desc": "Para crianças de 5 a 11 anos. Segunda, quarta e sexta.", "preco": "145"},
+    {"nome": "Boxe", "desc": "Terça e quinta, às 20h.", "preco": "110"},
+    {"nome": "Personal Fight", "desc": "Aula particular. Terça e quinta, horário a combinar.", "preco": "400"}
+  ],
+  "equipe": [
+    {"nome": "Luiz Paulo", "cargo": "Head coach", "desc": "Responsável pelo CT Terrier e pela formação da equipe que leva o nome Terrier aos ringues.", "foto": null, "iniciais": "LP"}
+  ],
+  "galeria": [
+    {"img": "g6.jpg", "legenda": "Ringue oficial do CT", "cls": "wide tall"},
+    {"img": "g4.jpg", "legenda": "Fachada na Rua Frei Gaspar", "cls": "wide"},
+    {"img": "g15.jpg", "legenda": "Treino na área de sacos"},
+    {"img": "g10.jpg", "legenda": "Turma Terrier"},
+    {"img": "g21.jpg", "legenda": "Ringue pronto para o treino", "cls": "wide"},
+    {"img": "foto-equipe-cage.jpg", "legenda": "Equipe Terrier em evento", "cls": "tall"},
+    {"img": "g0.jpg", "legenda": "Estrutura de treino", "cls": "wide"}
+  ],
+  "depoimentos": [
+    {"nome": "Andreia S.", "texto": "Maravilhoso, amo. Melhor academia de artes da baixada. Competência e ensino exemplar. Super indico."},
+    {"nome": "Thiago N.", "texto": "Equipe bacana, trata todo mundo igual e sempre estão à procura de melhorar o ambiente e as aulas."},
+    {"nome": "Webert C.", "texto": "Aulas top, professores atenciosos e equipe aplicada. Nota 1000."},
+    {"nome": "Alexandre A.", "texto": "Academia super completa para quem é amante de luta, tem aula de luta para todas as idades."},
+    {"nome": "FL F.", "texto": "Aprendi muito com todos os professores de Muay Thai, excelente lugar. Eu recomendo."},
+    {"nome": "Wagner R.", "texto": "Espaço top para praticar esporte, conversar com os amigos e comer um lanche no Bar da Luta."}
+  ],
+  "cta": {"titulo": "Faça parte do time.<br>Seja sua melhor versão.", "texto": "Agende sua aula experimental no CT Terrier e sinta na prática o treino que forma vencedores há 20 anos."},
+  "rodape_texto": "Specialized Training Center em São Vicente/SP. Muay Thai, Kickboxing, Boxe, MMA, Terrier Kids e Personal Fight.",
+  "paginas": {
+    "modalidades": {"titulo": "Nossas <span class=\"hl\">modalidades</span>", "subtitulo": "Muay Thai, Kickboxing, Boxe, MMA, Kids e Personal Fight, com dias e horários de cada turma.", "imagem": "g0.jpg", "titulo_aba": "Modalidades"},
+    "horarios": {"titulo": "Grade de <span class=\"hl\">horários</span>", "subtitulo": "Turmas de manhã, à tarde e à noite para o treino caber na sua rotina.", "imagem": "g21.jpg", "titulo_aba": "Horários"},
+    "planos": {"titulo": "Planos e <span class=\"hl\">valores</span>", "subtitulo": "Mensalidades publicadas pelo próprio CT, sem letras miúdas.", "imagem": "g6.jpg", "titulo_aba": "Planos"},
+    "contato": {"titulo": "Fale com o <span class=\"hl\">CT Terrier</span>", "subtitulo": "Rua Frei Gaspar, 2336, Beira Mar de São Vicente. Atendimento pelo WhatsApp.", "imagem": "g4.jpg", "titulo_aba": "Contato"}
+  }
+}
