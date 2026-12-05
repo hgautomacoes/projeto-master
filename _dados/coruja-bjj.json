@@ -1,0 +1,188 @@
+{
+  "slug": "coruja-bjj",
+  "nivel": 2,
+  "nome": "Escola de Artes Marciais Coruja BJJ",
+  "nome_curto": "Coruja BJJ",
+  "titulo_seo": "Jiu-Jitsu adulto, kids e feminino na Vila Zilda, no Guarujá",
+  "meta_descricao": "Coruja BJJ: Jiu-Jitsu adulto, kids e feminino na Vila Zilda, no Guarujá/SP. Desenvolvimento pessoal através do Jiu-Jitsu. Agende sua aula gratuita.",
+  "logo": "logo-coruja-bjj.png",
+  "marca_texto": [
+    "Coruja",
+    "BJJ"
+  ],
+  "cores": {
+    "primary": "#C1121F",
+    "bright": "#E63946",
+    "dark": "#7F0B14",
+    "tema": "claro",
+    "footer_bg": "#0F0B0B"
+  },
+  "telefone": "(13) 98883-0897",
+  "whatsapp": "5513988830897",
+  "instagram": "ctcoruja_bjj",
+  "endereco": "Av. Pref. Raphael Vitiello, 12 – Vila Zilda",
+  "cidade": "Guarujá/SP",
+  "cep": "11436-000",
+  "maps_query": "Escola de artes Marciais Coruja BJJ, Av. Pref. Raphael Vitiello, 12 - Vila Zilda, Guarujá - SP",
+  "nota": "5,0",
+  "avaliacoes": 14,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental na Coruja BJJ.",
+  "hero": {
+    "imagem": "g4.jpg",
+    "titulo": "Sou o que sou, <span class=\"hl\">porque somos todos nós</span>",
+    "subtitulo": "Desenvolvimento pessoal através do Jiu-Jitsu na Vila Zilda, com turmas adulto, kids e feminino, atendimento personalizado e formação de futuros atletas.",
+    "cta": "Agende sua aula gratuita"
+  },
+  "selos": [
+    "Aula gratuita para conhecer",
+    "Adulto, kids e feminino",
+    "Formação de atletas"
+  ],
+  "stats": [
+    {
+      "valor": 5.0,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 14,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 3,
+      "rotulo": "turmas: adulto, kids e feminino"
+    },
+    {
+      "valor": 2.4,
+      "decimais": 1,
+      "sufixo": " mil",
+      "rotulo": "seguidores no Instagram"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Jiu-Jitsu para <em>todos os públicos</em>",
+    "modalidades_sub": "Do infantil ao adulto, com horários flexíveis.",
+    "galeria_titulo": "A família <em>Coruja</em>",
+    "beneficios_titulo": "O que o Jiu-Jitsu <em>desenvolve</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre a escola",
+    "titulo": "Desenvolvimento pessoal <em style=\"font-style:normal;color:var(--link)\">através do Jiu-Jitsu</em>",
+    "texto": [
+      "A Escola de Artes Marciais Coruja BJJ fica na Vila Zilda, no Guarujá, e atende todos os públicos, do infantil ao adulto, com professores habilidosos e atendimento personalizado.",
+      "Inspirada na filosofia Ubuntu, a escola investe em inclusão, turma feminina, competições e na formação de futuros atletas, em um ambiente familiar."
+    ],
+    "imagem": "g5.jpg",
+    "imagem_alt": "Professores da Coruja BJJ",
+    "badge_valor": "5,0",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {
+        "t": "Atendimento personalizado",
+        "d": "Professores atentos a cada aluno."
+      },
+      {
+        "t": "Inclusão",
+        "d": "Projeto de inclusão e ambiente familiar."
+      },
+      {
+        "t": "Competição",
+        "d": "Formação de futuros atletas."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Respeito",
+      "icone": "heart"
+    },
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    },
+    {
+      "t": "Coletividade",
+      "icone": "user"
+    },
+    {
+      "t": "Autoconfiança",
+      "icone": "shield"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Jiu-Jitsu Adulto",
+      "icone": "belt",
+      "desc": "Técnica e condicionamento para iniciantes e graduados.",
+      "tag": "Mais procurado",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Jiu-Jitsu Kids",
+      "icone": "kids",
+      "desc": "Cuidado, respeito e disciplina para as crianças.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Jiu-Jitsu Feminino",
+      "icone": "women",
+      "desc": "Turma para mulheres treinarem em um ambiente acolhedor.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Competição",
+      "icone": "target",
+      "desc": "Preparação para campeonatos e formação de atletas.",
+      "horarios": "Consulte os horários no WhatsApp"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g6.jpg",
+      "legenda": "Equipe de professores"
+    },
+    {
+      "img": "g0.jpg",
+      "legenda": "Turma kids"
+    },
+    {
+      "img": "g2.jpg",
+      "legenda": "Tatame"
+    },
+    {
+      "img": "g3.jpg",
+      "legenda": "Emblema da escola"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Cida S.",
+      "texto": "Professores habilidosos, atendimento personalizado e ambiente familiar. Atendem todos os públicos, desde o infantil ao adulto."
+    },
+    {
+      "nome": "Diogenis S.",
+      "texto": "Escola com ótima qualidade, com profissionais qualificados e horários flexíveis. Você que quer treinar com qualidade e ótima estrutura, vem para o CT Coruja!"
+    },
+    {
+      "nome": "Bethy P.",
+      "texto": "Escola top, organizada, ótimos professores, principalmente com as crianças, muito cuidado e respeito. Oss!"
+    },
+    {
+      "nome": "Jairo A.",
+      "texto": "Profissionalismo, boa qualidade, bom custo-benefício. Se você quer qualidade de vida, vem para o CT Coruja, você vai ser bem recebido."
+    },
+    {
+      "nome": "Lucilene S.",
+      "texto": "Meu filho iniciou jiu-jitsu na academia há 2 semanas e está adorando, todos muito atenciosos com as crianças!"
+    },
+    {
+      "nome": "Sergio L.",
+      "texto": "Uma das melhores escolas de jiu jitsu do Guarujá."
+    }
+  ],
+  "cta": {
+    "titulo": "A primeira aula<br>é por nossa conta.",
+    "texto": "Agende sua aula gratuita na Coruja BJJ pelo WhatsApp."
+  },
+  "rodape_texto": "Escola de Artes Marciais Coruja BJJ: Jiu-Jitsu adulto, kids e feminino na Vila Zilda, no Guarujá/SP."
+}

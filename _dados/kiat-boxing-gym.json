@@ -1,0 +1,190 @@
+{
+  "slug": "kiat-boxing-gym",
+  "nivel": 2,
+  "nome": "Kiat Boxing Gym",
+  "nome_curto": "Kiat",
+  "titulo_seo": "Muay Thai para adultos e kids no Boqueirão, em Praia Grande",
+  "meta_descricao": "Kiat Boxing Gym: Muay Thai para adultos e crianças no Boqueirão, em Praia Grande/SP, com aulas de segunda a segunda e 2 aulas experimentais. Aceita TotalPass.",
+  "logo": "logo-kiat-boxing-gym.png",
+  "marca_texto": [
+    "Kiat",
+    "Boxing Gym"
+  ],
+  "cores": {
+    "primary": "#F47B20",
+    "bright": "#FF9A4D",
+    "dark": "#B4520A",
+    "tema": "escuro"
+  },
+  "telefone": "(13) 99193-0013",
+  "whatsapp": "5513991930013",
+  "instagram": "kiatboxinggympg",
+  "endereco": "R. Dr. Roberto Shoji, 668 – Boqueirão",
+  "cidade": "Praia Grande/SP",
+  "cep": "11701-030",
+  "maps_query": "Kiat Boxing Gym, R. Dr. Roberto Shoji, 668 - Boqueirão, Praia Grande - SP",
+  "nota": "5,0",
+  "avaliacoes": 68,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental na Kiat Boxing Gym.",
+  "aceita": [
+    "TotalPass"
+  ],
+  "hero": {
+    "imagem": "g0.jpg",
+    "titulo": "Força. Técnica. <span class=\"hl\">Superação.</span>",
+    "subtitulo": "Muay Thai para adultos e crianças no Boqueirão, com treinos bem estruturados, professores atentos à técnica e à segurança e aulas de segunda a segunda.",
+    "cta": "Agende suas aulas experimentais"
+  },
+  "selos": [
+    "Aulas de segunda a segunda",
+    "2 aulas experimentais",
+    "Aceita TotalPass"
+  ],
+  "stats": [
+    {
+      "valor": 5.0,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 68,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 7,
+      "rotulo": "dias de aula por semana"
+    },
+    {
+      "valor": 3.9,
+      "decimais": 1,
+      "sufixo": " mil",
+      "rotulo": "seguidores no Instagram"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Muay Thai <em>para todos</em>",
+    "modalidades_sub": "Turmas para quem está começando e para quem quer evoluir de verdade.",
+    "galeria_titulo": "Por dentro <em>da Kiat</em>",
+    "beneficios_titulo": "O que o treino <em>entrega</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre a Kiat",
+    "titulo": "Uma família para <em style=\"font-style:normal;color:var(--link)\">chamar de sua</em>",
+    "texto": [
+      "A Kiat Boxing Gym é uma academia de Muay Thai no Boqueirão, em Praia Grande, com espaço novo, bem arrumado e bem localizado.",
+      "Os treinos são bem estruturados e os professores são experientes, atentos à técnica e à segurança, e simpáticos principalmente com quem está começando."
+    ],
+    "imagem": "g3.jpg",
+    "imagem_alt": "Recepção da Kiat Boxing Gym",
+    "badge_valor": "5,0",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {
+        "t": "Segunda a segunda",
+        "d": "Só fica sem treinar quem quer."
+      },
+      {
+        "t": "Técnica e segurança",
+        "d": "Professores atentos a cada movimento."
+      },
+      {
+        "t": "Experimente antes",
+        "d": "Duas aulas experimentais para conhecer a academia."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Força",
+      "icone": "bolt"
+    },
+    {
+      "t": "Técnica",
+      "icone": "target"
+    },
+    {
+      "t": "Superação",
+      "icone": "shield"
+    },
+    {
+      "t": "Bem-estar",
+      "icone": "heart"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Muay Thai Adulto",
+      "icone": "kick",
+      "desc": "Treinos estruturados para iniciantes e praticantes, com evolução garantida.",
+      "tag": "Mais procurado",
+      "dias": "Segunda a domingo",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Muay Thai Kids",
+      "icone": "kids",
+      "desc": "Disciplina, coordenação e confiança para as crianças.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Aulas experimentais",
+      "icone": "calendar",
+      "desc": "Duas aulas para conhecer a academia antes de decidir.",
+      "tag": "Comece aqui",
+      "horarios": "Agende pelo WhatsApp"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g1.jpg",
+      "legenda": "Área de treino"
+    },
+    {
+      "img": "g4.jpg",
+      "legenda": "Aluna da Kiat"
+    },
+    {
+      "img": "g5.jpg",
+      "legenda": "Sala de treino"
+    },
+    {
+      "img": "g2.jpg",
+      "legenda": "Fachada"
+    },
+    {
+      "img": "g6.jpg",
+      "legenda": "Treino"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Gilson L.",
+      "texto": "Academia sensacional! Treinos bem estruturados, professores experientes e sempre atentos à técnica e segurança dos alunos. Ambiente acolhedor, motivador e respeitoso."
+    },
+    {
+      "nome": "Gabriel F.",
+      "texto": "Melhor academia da Baixada Santista disparado. Fiz as 2 aulas experimentais pra ver se gostava, acabou que já estou lá há 3 meses treinando todo dia."
+    },
+    {
+      "nome": "Rafael G.",
+      "texto": "Espaço maravilhoso, profissionais super atenciosos e qualificados. Aulas de segunda a segunda, só fica sem treinar quem quer!"
+    },
+    {
+      "nome": "Nayla M.",
+      "texto": "O lugar é ótimo, bem arrumado e bem localizado. Os professores são super simpáticos e atenciosos, principalmente com quem tá começando."
+    },
+    {
+      "nome": "Simony S.",
+      "texto": "Um lugar maravilhoso para treinar, uma família para chamar de sua, eu amo..."
+    },
+    {
+      "nome": "Leo C.",
+      "texto": "Academia excelente, com treino muito bem estruturado e bem profissional. Recomendo muito! Ótimos professores."
+    }
+  ],
+  "cta": {
+    "titulo": "Duas aulas experimentais<br>esperando por você.",
+    "texto": "Agende pelo WhatsApp e treine Muay Thai na Kiat Boxing Gym."
+  },
+  "rodape_texto": "Kiat Boxing Gym: Muay Thai para adultos e crianças no Boqueirão, em Praia Grande/SP."
+}

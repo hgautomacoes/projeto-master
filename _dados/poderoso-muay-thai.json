@@ -1,0 +1,209 @@
+{
+  "slug": "poderoso-muay-thai",
+  "nivel": 2,
+  "nome": "Poderoso Muay Thai",
+  "nome_curto": "Poderoso",
+  "titulo_seo": "Muay Thai Kids, Feminino e Misto na Aviação, em Praia Grande",
+  "meta_descricao": "Poderoso Muay Thai: Muay Thai para iniciantes e atletas com o Mestre Rodrigo, turmas Kids, Feminino e Misto e Personal Fight na Aviação, em Praia Grande/SP.",
+  "logo": "logo-poderoso-muay-thai.png",
+  "marca_texto": [
+    "Poderoso",
+    "Muay Thai"
+  ],
+  "cores": {
+    "primary": "#F2C811",
+    "bright": "#FFD93D",
+    "dark": "#B39200",
+    "tema": "escuro"
+  },
+  "telefone": "(13) 99681-3155",
+  "whatsapp": "5513996813155",
+  "instagram": "poderosomuaythai",
+  "endereco": "Av. Antônio Severiano de Andrade e Silva, 70 – Aviação",
+  "cidade": "Praia Grande/SP",
+  "cep": "11702-400",
+  "maps_query": "Poderoso Muay Thai, Av. Antônio Severiano de Andrade e Silva, 70 - Aviação, Praia Grande - SP",
+  "nota": "5,0",
+  "avaliacoes": 157,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental no Poderoso Muay Thai.",
+  "hero": {
+    "imagem": "g0.jpg",
+    "titulo": "Muay Thai de verdade, <span class=\"hl\">do jeito poderoso</span>",
+    "subtitulo": "Muay Thai para iniciantes e atletas na Aviação, com o Mestre Rodrigo, turmas Kids, Feminino e Misto, Personal Fight e um ambiente super familiar.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": [
+    "Nota 5,0 com 157 avaliações",
+    "Kids, Feminino e Misto",
+    "Organizador do Super Desafio"
+  ],
+  "stats": [
+    {
+      "valor": 5.0,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 157,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 23.9,
+      "decimais": 1,
+      "sufixo": " mil",
+      "rotulo": "seguidores no Instagram"
+    },
+    {
+      "valor": 6,
+      "sufixo": "ª",
+      "rotulo": "edição do Super Desafio"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Turmas para <em>cada objetivo</em>",
+    "modalidades_sub": "Da primeira aula ao ringue, com técnica e paciência em cada treino.",
+    "equipe_titulo": "Quem comanda <em>o CT</em>",
+    "galeria_titulo": "A energia <em>do Poderoso</em>",
+    "beneficios_titulo": "O que o Muay Thai <em>constrói</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre o CT",
+    "titulo": "Uma família <em style=\"font-style:normal;color:var(--link)\">dentro e fora do ringue</em>",
+    "texto": [
+      "O Poderoso Muay Thai é um centro de treinamento na Aviação, em Praia Grande, conduzido pelo Mestre Rodrigo com dedicação ao ensino da arte marcial tailandesa.",
+      "Além das aulas para todas as idades, o CT organiza o Super Desafio Muay Thai, evento que já chegou à 6ª edição e movimenta atletas de toda a região."
+    ],
+    "imagem": "g3.jpg",
+    "imagem_alt": "Mestre Rodrigo do Poderoso Muay Thai",
+    "badge_valor": "5,0",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {
+        "t": "Para iniciantes e atletas",
+        "d": "Quem nunca lutou aprende a cada treino."
+      },
+      {
+        "t": "Ambiente familiar",
+        "d": "Pais, filhos e amigos treinando juntos."
+      },
+      {
+        "t": "Eventos próprios",
+        "d": "Organizador do Super Desafio Muay Thai."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Condicionamento",
+      "icone": "bolt"
+    },
+    {
+      "t": "Autoconfiança",
+      "icone": "shield"
+    },
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    },
+    {
+      "t": "Saúde mental",
+      "icone": "brain"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Muay Thai Misto",
+      "icone": "kick",
+      "desc": "Aulas para todos os níveis, com técnica, condicionamento e respeito.",
+      "tag": "Mais procurado",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Muay Thai Feminino",
+      "icone": "women",
+      "desc": "Turma exclusiva para mulheres treinarem com segurança e confiança.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Muay Thai Kids",
+      "icone": "kids",
+      "desc": "Disciplina, coordenação e foco para as crianças.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Personal Fight",
+      "icone": "target",
+      "desc": "Treino individual, focado no seu objetivo e no seu ritmo.",
+      "horarios": "Consulte os horários no WhatsApp"
+    }
+  ],
+  "equipe": [
+    {
+      "nome": "Mestre Rodrigo",
+      "cargo": "Mestre",
+      "desc": "À frente do CT, reconhecido pelos alunos pelo conhecimento técnico e pela paciência ao ensinar.",
+      "foto": null,
+      "iniciais": "R"
+    },
+    {
+      "nome": "Prof.ª Débora",
+      "cargo": "Professora",
+      "desc": "Lembrada pelos alunos pela paciência e pela dedicação nos treinos.",
+      "foto": null,
+      "iniciais": "D"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g5.jpg",
+      "legenda": "Aula de Muay Thai"
+    },
+    {
+      "img": "g6.jpg",
+      "legenda": "Estrutura do CT"
+    },
+    {
+      "img": "g7.jpg",
+      "legenda": "Treino de manopla"
+    },
+    {
+      "img": "g1.jpg",
+      "legenda": "Evento no ringue"
+    },
+    {
+      "img": "g2.jpg",
+      "legenda": "Área de sacos"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Renata L.",
+      "texto": "Vale a pena conhecer este excelente CT. Eu nunca havia treinado muay thai e tenho aprendido a cada treino graças ao Mestre Rodrigo. Treinos diferenciados e ambiente super familiar. É viciante!"
+    },
+    {
+      "nome": "Fernando G.",
+      "texto": "Melhor lugar da Baixada Santista... Mestre top e equipe de treino nota 1000... Moro longe, mas ando 20km para treinar no Poderoso Muay Thai."
+    },
+    {
+      "nome": "Jessica C.",
+      "texto": "Comecei no Poderoso Muay Thai sem nunca ter lutado, e hoje posso dizer que eles me transformaram. Os professores Rodrigo e Débora são excelentes."
+    },
+    {
+      "nome": "Acacio N.",
+      "texto": "Nunca pensei em lutar Muay Thai, hoje me arrependo de não ter iniciado antes. Pessoal muito top, Mestre Rodrigo é fera."
+    },
+    {
+      "nome": "Diana G.",
+      "texto": "Se quer treinar de verdade, aprender a arte marcial tailandesa, o lugar certo é aqui!"
+    },
+    {
+      "nome": "Ana Júlia M.",
+      "texto": "Uma ótima academia, super acolhedora e o mestre Rodrigo ensina melhor que todo mundo."
+    }
+  ],
+  "cta": {
+    "titulo": "Nunca lutou?<br>Comece hoje.",
+    "texto": "Agende sua aula experimental no Poderoso Muay Thai e descubra por que tantos alunos não trocam o CT por nada."
+  },
+  "rodape_texto": "Poderoso Muay Thai: Muay Thai Kids, Feminino, Misto e Personal Fight na Aviação, em Praia Grande/SP."
+}

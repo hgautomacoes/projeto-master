@@ -29,3 +29,8 @@ Dependências: `pip install "opencv-contrib-python-headless<5" "rembg[cpu]"` e o
 
 ## 3. Conferência
 Antes de publicar, conferir a logo sobre fundo claro e sobre fundo escuro, com o topo normal, o topo rolado, a versão mobile e o rodapé. O `rembg` falha em logos-ilustração com fundo detalhado; nesse caso, use `quadrado`.
+
+## Atualização (lote 2)
+- `logo_pipeline.py` ganhou os modos `branco` (logo escura em fundo branco) e `preto` (logo clara em fundo preto).
+- `finalize_logo.py <in-4k> <master> <web> [--limiar-preto N]`: recorta bordas transparentes, remove fundo escuro residual e gera master 4K + versão web (600 px).
+- Logos escuras em header transparente: usar `"logo_chip": true` no JSON (fundo branco arredondado atrás da logo no topo e no rodapé).

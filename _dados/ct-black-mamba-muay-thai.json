@@ -1,0 +1,208 @@
+{
+  "slug": "ct-black-mamba-muay-thai",
+  "nivel": 2,
+  "nome": "CT Black Mamba Muay Thai",
+  "nome_curto": "Black Mamba",
+  "titulo_seo": "Muay Thai para crianças e adultos na Cidade Ocian, em Praia Grande",
+  "meta_descricao": "CT Black Mamba Muay Thai: Muay Thai para crianças e adultos com o Grão-mestre Edvor Dias e o mestre Carlos Cyborg Dias, na Cidade Ocian, em Praia Grande/SP.",
+  "logo": "logo-ct-black-mamba-muay-thai.png",
+  "marca_texto": [
+    "Black Mamba",
+    "Muay Thai"
+  ],
+  "cores": {
+    "primary": "#D62828",
+    "bright": "#FF4D4D",
+    "dark": "#1F2A5A",
+    "accent": "#1F2A5A",
+    "tema": "escuro"
+  },
+  "telefone": "(13) 99156-6501",
+  "whatsapp": "5513991566501",
+  "instagram": "blackmambamuaythai",
+  "endereco": "Av. Pres. Kennedy, 5800 – Cidade Ocian",
+  "cidade": "Praia Grande/SP",
+  "cep": "11704-100",
+  "maps_query": "CT Black Mamba Muay Thai, Av. Pres. Kennedy, 5800 - Cidade Ocian, Praia Grande - SP",
+  "nota": "4,9",
+  "avaliacoes": 66,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental no CT Black Mamba.",
+  "hero": {
+    "imagem": "g0.jpg",
+    "titulo": "Nossa força <span class=\"hl\">vem do respeito</span>",
+    "subtitulo": "Muay Thai para crianças e adultos na Cidade Ocian, liderado pelo Grão-mestre Edvor Dias e pelo mestre Carlos Cyborg Dias, com técnica de excelência e ótimos equipamentos.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": [
+    "Desde 2014",
+    "Crianças e adultos",
+    "Estrutura completa"
+  ],
+  "stats": [
+    {
+      "valor": 4.9,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 66,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 2014,
+      "rotulo": "ano de fundação"
+    },
+    {
+      "valor": 2,
+      "rotulo": "mestres à frente do CT"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Muay Thai para <em>todas as idades</em>",
+    "modalidades_sub": "Técnica, condicionamento e disciplina com quem é referência no esporte.",
+    "equipe_titulo": "Referências <em>no Muay Thai</em>",
+    "galeria_titulo": "A estrutura <em>do CT</em>",
+    "beneficios_titulo": "Valores para <em>a vida</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre o CT",
+    "titulo": "Mais que um CT, <em style=\"font-style:normal;color:var(--link)\">uma família</em>",
+    "texto": [
+      "O CT Black Mamba Muay Thai está na Cidade Ocian, em Praia Grande, desde 2014, sob a liderança do Grão-mestre Edvor Dias e do mestre Carlos Cyborg Dias.",
+      "O CT ensina muito mais do que Muay Thai: disciplina, respeito, confiança e valores para a vida, com área funcional, lanchonete, loja e espaço de descanso."
+    ],
+    "imagem": "g8.jpg",
+    "imagem_alt": "Área de treino do CT Black Mamba",
+    "badge_valor": "2014",
+    "badge_texto": "desde",
+    "itens": [
+      {
+        "t": "Mestres de referência",
+        "d": "Liderança do Grão-mestre Edvor e do mestre Carlos Cyborg."
+      },
+      {
+        "t": "Ótimos equipamentos",
+        "d": "Sacos, área funcional e estrutura completa."
+      },
+      {
+        "t": "Para toda a família",
+        "d": "Turmas para crianças e adultos."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Respeito",
+      "icone": "heart"
+    },
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    },
+    {
+      "t": "Confiança",
+      "icone": "shield"
+    },
+    {
+      "t": "Condicionamento",
+      "icone": "bolt"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Muay Thai Adulto",
+      "icone": "kick",
+      "desc": "Técnica, condicionamento e disciplina para iniciantes e atletas.",
+      "tag": "Mais procurado",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Muay Thai Kids",
+      "icone": "kids",
+      "desc": "Disciplina e valores que contribuem para a educação dos pequenos.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Funcional",
+      "icone": "bolt",
+      "desc": "Área funcional equipada para complementar o treino de luta.",
+      "horarios": "Consulte os horários no WhatsApp"
+    }
+  ],
+  "equipe": [
+    {
+      "nome": "Grão-mestre Edvor Dias",
+      "cargo": "Grão-mestre",
+      "desc": "Referência no Muay Thai e líder do CT Black Mamba.",
+      "foto": null,
+      "iniciais": "ED"
+    },
+    {
+      "nome": "Mestre Carlos Cyborg Dias",
+      "cargo": "Mestre",
+      "desc": "Referência no Muay Thai, à frente dos treinos ao lado do Grão-mestre Edvor.",
+      "foto": null,
+      "iniciais": "CC"
+    },
+    {
+      "nome": "Treinador Henrique",
+      "cargo": "Treinador",
+      "desc": "Lembrado pelos alunos pelo treino de verdade e pelo ambiente acolhedor.",
+      "foto": null,
+      "iniciais": "H"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g2.jpg",
+      "legenda": "Treino de Muay Thai"
+    },
+    {
+      "img": "g1.jpg",
+      "legenda": "Área funcional"
+    },
+    {
+      "img": "g4.jpg",
+      "legenda": "Lanchonete"
+    },
+    {
+      "img": "g5.jpg",
+      "legenda": "Loja do CT"
+    },
+    {
+      "img": "g7.jpg",
+      "legenda": "Recepção"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Talita B.",
+      "texto": "Melhor escola de lutas! Faço parte deste CT há 3 anos e não tem igual. Máximo cuidado com os alunos, ensino e técnica de extrema excelência. Mestre Edvor e professor Carlos Cyborg são referência no Muay Thai."
+    },
+    {
+      "nome": "Débora A.",
+      "texto": "Experiência incrível. Professores excelentes e verdadeiras referências dentro e fora do esporte. Uma escola que tem como lema “Nossa força vem do respeito” soma demais com todos os aspectos da vida."
+    },
+    {
+      "nome": "Renato G.",
+      "texto": "Treino no Black Mamba há mais de 1 ano e tenho certeza que é o melhor lugar que já treinei. Equipe preparada demais, ensinam técnica, condicionamento, disciplina e possuem ótimos equipamentos."
+    },
+    {
+      "nome": "Cynthia G.",
+      "texto": "Melhor centro de treinamento em todos os sentidos, tanto para crianças quanto para adultos. Não é só sobre o treino, é sobre a família que te acolhe."
+    },
+    {
+      "nome": "Daylima B.",
+      "texto": "Um lugar que ensina muito mais do que Muay Thai: ensina disciplina, respeito, confiança e valores para a vida."
+    },
+    {
+      "nome": "Rafael S.",
+      "texto": "Matriculei meu filho de 6 anos e ele está adorando. Gosto muito da postura de disciplina adotada pelos professores, isso contribui muito para a educação dos nossos pequenos."
+    }
+  ],
+  "cta": {
+    "titulo": "Nossa força<br>vem do respeito.",
+    "texto": "Agende sua aula experimental no CT Black Mamba Muay Thai."
+  },
+  "rodape_texto": "CT Black Mamba Muay Thai: Muay Thai para crianças e adultos na Cidade Ocian, em Praia Grande/SP."
+}

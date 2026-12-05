@@ -1,0 +1,208 @@
+{
+  "slug": "rhino-jiu-jitsu-academy",
+  "nivel": 2,
+  "nome": "RHINO Jiu Jitsu Academy",
+  "nome_curto": "Rhino",
+  "titulo_seo": "Jiu-Jitsu para crianças, adolescentes e adultos no Boqueirão, em Praia Grande",
+  "meta_descricao": "RHINO Jiu Jitsu Academy: Jiu-Jitsu do Baby Champs ao Master, turma Ladies e Totalfit no Boqueirão, em Praia Grande/SP. Agende sua aula experimental.",
+  "logo": "logo-rhino-jiu-jitsu-academy.png",
+  "marca_texto": [
+    "Rhino",
+    "Jiu Jitsu Academy"
+  ],
+  "cores": {
+    "primary": "#A7A9AC",
+    "bright": "#D0D2D5",
+    "dark": "#1A1A1A",
+    "tema": "claro",
+    "footer_bg": "#0A0A0A",
+    "band": "#111111"
+  },
+  "telefone": "(13) 99155-9363",
+  "whatsapp": "5513991559363",
+  "instagram": "rhinojja",
+  "endereco": "R. Cidade de Santos, 284 – Boqueirão",
+  "cidade": "Praia Grande/SP",
+  "cep": "11701-280",
+  "maps_query": "RHINO Jiu Jitsu Academy, R. Cidade de Santos, 284 - Boqueirão, Praia Grande - SP",
+  "nota": "4,8",
+  "avaliacoes": 82,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental na Rhino.",
+  "hero": {
+    "imagem": "g6.jpg",
+    "titulo": "Transformando <span class=\"hl\">através do esporte</span>",
+    "subtitulo": "Jiu-Jitsu para toda a família no Boqueirão: turmas do Baby Champs ao Master, Ladies e Totalfit, com estrutura moderna e espaço aberto para os pais acompanharem as aulas.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": [
+    "Turmas a partir dos pequenos",
+    "Pais acompanham as aulas",
+    "Estrutura moderna"
+  ],
+  "stats": [
+    {
+      "valor": 4.8,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 82,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 9,
+      "rotulo": "programas de treino"
+    },
+    {
+      "valor": 6.6,
+      "decimais": 1,
+      "sufixo": " mil",
+      "rotulo": "seguidores no Instagram"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Um programa para <em>cada fase</em>",
+    "modalidades_sub": "Do primeiro contato com o tatame ao treino de faixa preta.",
+    "equipe_titulo": "Quem faz <em>a Rhino</em>",
+    "galeria_titulo": "A academia <em>por dentro</em>",
+    "beneficios_titulo": "O que a Rhino <em>desenvolve</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre a Rhino",
+    "titulo": "Princípios e valores como <em style=\"font-style:normal;color:var(--link)\">base forte</em>",
+    "texto": [
+      "A RHINO Jiu Jitsu Academy é uma escola de Jiu-Jitsu no Boqueirão, em Praia Grande, com estrutura moderna, limpa e organizada, e professores especialistas na modalidade.",
+      "O cuidado com as crianças é um dos destaques: as famílias acompanham as aulas em um espaço aberto e relatam evolução na disciplina, na escola e na forma de resolver conflitos."
+    ],
+    "imagem": "g7.jpg",
+    "imagem_alt": "Estrutura da Rhino com área para os pais",
+    "badge_valor": "4,8",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {
+        "t": "Para toda a família",
+        "d": "Programas para bebês, crianças, adolescentes, adultos e masters."
+      },
+      {
+        "t": "Estrutura moderna",
+        "d": "Tatame amplo, área para os pais e loja."
+      },
+      {
+        "t": "Valores no tatame",
+        "d": "Respeito, disciplina e desenvolvimento pessoal."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    },
+    {
+      "t": "Respeito",
+      "icone": "heart"
+    },
+    {
+      "t": "Autoconfiança",
+      "icone": "shield"
+    },
+    {
+      "t": "Foco",
+      "icone": "brain"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Baby Champs e Little Champs",
+      "icone": "kids",
+      "desc": "Primeiro contato com o Jiu-Jitsu de forma lúdica, com coordenação e respeito.",
+      "tag": "Kids",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Juniors e Teens",
+      "icone": "belt",
+      "desc": "Técnica, disciplina e confiança para crianças e adolescentes.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Fundamentals",
+      "icone": "user",
+      "desc": "A base do Jiu-Jitsu para adultos iniciantes.",
+      "tag": "Comece aqui",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Master",
+      "icone": "shield",
+      "desc": "Treino técnico para adultos experientes e graduados.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Ladies",
+      "icone": "women",
+      "desc": "Turma feminina em um ambiente acolhedor e seguro.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Totalfit adulto",
+      "icone": "bolt",
+      "desc": "Condicionamento físico para complementar o treino.",
+      "horarios": "Consulte os horários no WhatsApp"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g8.jpg",
+      "legenda": "Turma no tatame"
+    },
+    {
+      "img": "g9.jpg",
+      "legenda": "Faixas pretas da equipe"
+    },
+    {
+      "img": "g11.jpg",
+      "legenda": "Aula em andamento"
+    },
+    {
+      "img": "g12.jpg",
+      "legenda": "Turma kids"
+    },
+    {
+      "img": "g10.jpg",
+      "legenda": "Professores"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Nivea M.",
+      "texto": "A Academia Rhino é, sem dúvida, o melhor lugar para aprender jiu-jítsu em Praia Grande! A estrutura é moderna e bem equipada, e os professores são verdadeiros especialistas na modalidade. Meus três filhos são alunos lá."
+    },
+    {
+      "nome": "Élcio & Ana Paula",
+      "texto": "Ambiente, estrutura, atendimento, são ótimos. Nossa pequena é outra criança, sua capacidade de resolver conflitos melhorou muito. Seu desenvolvimento na escola evoluiu muito."
+    },
+    {
+      "nome": "Rodrigo N.",
+      "texto": "Academia de primeira! Sem dúvida a melhor escola de lutas da Baixada Santista. Excelente método de ensino, mestres capacitados e um cuidado excepcional com as crianças."
+    },
+    {
+      "nome": "Renata N.",
+      "texto": "Melhor lugar para fazer atividade em família. Lugar acolhedor, professores capacitados e atenciosos, principalmente com as crianças."
+    },
+    {
+      "nome": "Adriana B.",
+      "texto": "Academia muito profissional, bonita, limpa, organizada! Os professores são excepcionais e competentes!"
+    },
+    {
+      "nome": "Érica S.",
+      "texto": "Lugar aconchegante e aberto, conseguimos acompanhar as crianças enquanto fazem a aula."
+    }
+  ],
+  "cta": {
+    "titulo": "Não pergunte do que somos capazes.<br>Dê a missão.",
+    "texto": "Agende uma aula experimental na Rhino para você ou para seus filhos."
+  },
+  "rodape_texto": "RHINO Jiu Jitsu Academy: Jiu-Jitsu para toda a família no Boqueirão, em Praia Grande/SP.",
+  "logo_chip": true
+}

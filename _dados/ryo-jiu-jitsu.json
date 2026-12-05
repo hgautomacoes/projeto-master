@@ -1,0 +1,246 @@
+{
+  "slug": "ryo-jiu-jitsu",
+  "nivel": 2,
+  "nome": "Ryo Jiu-Jitsu",
+  "nome_curto": "Ryo",
+  "titulo_seo": "Jiu-Jitsu com e sem kimono no Embaré, em Santos",
+  "meta_descricao": "Ryo Jiu-Jitsu: aulas de Jiu-Jitsu com e sem kimono no Embaré, em Santos/SP. Turmas para iniciantes e avançados, de manhã e à noite. Agende sua aula experimental.",
+  "logo": "logo-ryo-jiu-jitsu.png",
+  "marca_texto": [
+    "Ryo",
+    "Jiu-Jitsu"
+  ],
+  "cores": {
+    "primary": "#8E1B1B",
+    "bright": "#C0392B",
+    "dark": "#5E1010",
+    "tema": "claro",
+    "footer_bg": "#120B0B"
+  },
+  "telefone": "(13) 99680-3855",
+  "whatsapp": "5513996803855",
+  "instagram": "ryojiujitsu",
+  "endereco": "Av. Dr. Pedro Lessa, 2698 – Sala 21 – Embaré",
+  "cidade": "Santos/SP",
+  "cep": "11025-016",
+  "maps_query": "Ryo Jiu-Jitsu, Av. Dr. Pedro Lessa, 2698 - Embaré, Santos - SP",
+  "nota": "5,0",
+  "avaliacoes": 18,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental na Ryo Jiu-Jitsu.",
+  "hero": {
+    "imagem": "g0.jpg",
+    "titulo": "Jiu-Jitsu que <span class=\"hl\">muda a rotina</span>",
+    "subtitulo": "Aulas com e sem kimono no Embaré, em Santos, com método de ensino eficaz, professor atento a cada aluno e um ambiente acolhedor para quem está começando ou quer competir.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": [
+    "Nota 5,0 no Google",
+    "Com e sem kimono",
+    "Turmas de manhã e à noite"
+  ],
+  "stats": [
+    {
+      "valor": 5.0,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 18,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 2,
+      "rotulo": "estilos: gi e no-gi"
+    },
+    {
+      "valor": 5,
+      "rotulo": "turmas por semana"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Escolha <em>o seu treino</em>",
+    "modalidades_sub": "Do primeiro dia no tatame ao treino avançado, com acompanhamento de perto.",
+    "horarios_titulo": "Grade de <em>horários</em>",
+    "horarios_sub": "Turmas de segunda a sexta, de manhã e à noite.",
+    "equipe_titulo": "Quem conduz <em>o tatame</em>",
+    "galeria_titulo": "O dia a dia <em>na Ryo</em>",
+    "beneficios_titulo": "O que o tatame <em>ensina</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre a Ryo",
+    "titulo": "Uma comunidade que faz <em style=\"font-style:normal;color:var(--link)\">sentir em casa</em>",
+    "texto": [
+      "A Ryo Jiu-Jitsu é uma escola de Jiu-Jitsu no Embaré, em Santos, conduzida pelo Professor Rodrigo, reconhecido pelos alunos pela técnica e pela atenção com os iniciantes.",
+      "As aulas acontecem com e sem kimono, em um ambiente respeitoso e acolhedor, inclusive para mulheres, ideal tanto para quem está começando quanto para quem quer competir."
+    ],
+    "imagem": "g3.jpg",
+    "imagem_alt": "Professores da Ryo Jiu-Jitsu",
+    "badge_valor": "5,0",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {
+        "t": "Método eficaz",
+        "d": "Didática organizada, do fundamento ao avançado."
+      },
+      {
+        "t": "Professor atencioso",
+        "d": "Acompanhamento de perto, principalmente com iniciantes."
+      },
+      {
+        "t": "Ambiente acolhedor",
+        "d": "Respeito no tatame e espaço confortável para mulheres."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    },
+    {
+      "t": "Respeito",
+      "icone": "heart"
+    },
+    {
+      "t": "Qualidade de vida",
+      "icone": "bolt"
+    },
+    {
+      "t": "Autoconfiança",
+      "icone": "shield"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Jiu-Jitsu com kimono",
+      "icone": "belt",
+      "desc": "A base da arte suave: técnica, posições e estratégia com o kimono.",
+      "tag": "Mais procurado",
+      "dias": "Segunda a sexta",
+      "horarios": "17h (seg, qua e sex) e 19h"
+    },
+    {
+      "nome": "Jiu-Jitsu sem kimono",
+      "icone": "target",
+      "desc": "No-gi para treinar pegadas, ritmo e transições com mais velocidade.",
+      "dias": "Segunda a sexta",
+      "horarios": "18h"
+    },
+    {
+      "nome": "Iniciantes",
+      "icone": "user",
+      "desc": "Turma com kimono pensada para quem está dando os primeiros passos.",
+      "tag": "Comece aqui",
+      "dias": "Segunda, quarta e sexta",
+      "horarios": "20h"
+    },
+    {
+      "nome": "Avançado sem kimono",
+      "icone": "bolt",
+      "desc": "Treino técnico e intenso para quem já tem base no Jiu-Jitsu.",
+      "dias": "Segunda, quarta e sexta",
+      "horarios": "09h"
+    }
+  ],
+  "equipe": [
+    {
+      "nome": "Prof. Rodrigo",
+      "cargo": "Professor",
+      "desc": "À frente das aulas, lembrado pelos alunos pela técnica e pela paciência com iniciantes.",
+      "foto": null,
+      "iniciais": "R"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g15.jpg",
+      "legenda": "Turma Ryo reunida"
+    },
+    {
+      "img": "g1.jpg",
+      "legenda": "Treino no tatame"
+    },
+    {
+      "img": "g14.jpg",
+      "legenda": "Conquistas em campeonatos"
+    },
+    {
+      "img": "g2.jpg",
+      "legenda": "Espaço de treino"
+    },
+    {
+      "img": "g8.jpg",
+      "legenda": "Atleta da equipe"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Felipe B.",
+      "texto": "Local excelente! O ambiente é respeitoso e acolhedor, ideal tanto para quem está começando agora quanto para quem quer competir. Treinar jiu-jitsu aqui mudou totalmente minha rotina e qualidade de vida."
+    },
+    {
+      "nome": "Thiago K.",
+      "texto": "Academia muito boa, o Professor Rodrigo, muito técnico e atencioso. Principalmente com os iniciantes."
+    },
+    {
+      "nome": "Laura A.",
+      "texto": "A Ryo me ensina diariamente o jiu jitsu, dentro de um espaço e de uma comunidade que faz me sentir em casa! A melhor da baixada, sem dúvidas."
+    },
+    {
+      "nome": "Stephany N.",
+      "texto": "Ótimo método de ensino, professor muito paciente. O ambiente é excelente e muito acolhedor para mulheres treinarem."
+    },
+    {
+      "nome": "Raphaella A.",
+      "texto": "Lugar incrível, clima agradável entre os alunos. Método de ensino muito eficaz."
+    },
+    {
+      "nome": "Tainara L.",
+      "texto": "Sensacional, aulas da melhor qualidade, professor super atencioso!"
+    }
+  ],
+  "cta": {
+    "titulo": "O primeiro treino<br>começa com uma mensagem.",
+    "texto": "Agende sua aula experimental na Ryo Jiu-Jitsu e conheça o tatame mais acolhedor do Embaré."
+  },
+  "rodape_texto": "Ryo Jiu-Jitsu: Jiu-Jitsu com e sem kimono no Embaré, em Santos/SP.",
+  "grade": [
+    {
+      "quando": "Manhã",
+      "modalidade": "Avançado sem kimono",
+      "horarios": [
+        "09h (seg, qua, sex)"
+      ]
+    },
+    {
+      "quando": "Tarde",
+      "modalidade": "Com kimono",
+      "horarios": [
+        "17h (seg, qua, sex)"
+      ]
+    },
+    {
+      "quando": "Noite",
+      "modalidade": "Sem kimono",
+      "horarios": [
+        "18h (seg a sex)"
+      ]
+    },
+    {
+      "quando": "Noite",
+      "modalidade": "Com kimono",
+      "horarios": [
+        "19h (seg a qui)"
+      ]
+    },
+    {
+      "quando": "Noite",
+      "modalidade": "Iniciantes com kimono",
+      "horarios": [
+        "20h (seg, qua, sex)"
+      ]
+    }
+  ],
+  "grade_nota": "Horários conforme grade divulgada pela academia. Confirme vagas pelo WhatsApp.",
+  "logo_chip": true
+}

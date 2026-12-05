@@ -1,0 +1,183 @@
+{
+  "slug": "ctc-moica",
+  "nivel": 2,
+  "nome": "CTC Moica Muay Thai Gym",
+  "nome_curto": "CTC Moica",
+  "titulo_seo": "Muay Thai no Jardim Glória, em Praia Grande",
+  "meta_descricao": "CTC Moica Muay Thai Gym: Muay Thai para crianças e adultos com o Mestre Moica no Jardim Glória, em Praia Grande/SP. Chuveiro, ringue e Wellhub.",
+  "logo": "logo-ctc-moica.png",
+  "marca_texto": [
+    "CTC Moica",
+    "Muay Thai Gym"
+  ],
+  "cores": {
+    "primary": "#1E6FD9",
+    "bright": "#4D94F0",
+    "dark": "#0F4699",
+    "accent": "#F5C518",
+    "tema": "escuro"
+  },
+  "telefone": "(13) 97401-5008",
+  "whatsapp": "5513974015008",
+  "instagram": "ctcmoica",
+  "endereco": "R. Manuel Francisco Guerreiro Carlos, 28 – Jardim Glória",
+  "cidade": "Praia Grande/SP",
+  "cep": "11724-255",
+  "maps_query": "CTC MOICA, R. Manuel Francisco Guerreiro Carlos, 28 - Jardim Gloria, Praia Grande - SP",
+  "nota": "5,0",
+  "avaliacoes": 66,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental no CTC Moica.",
+  "aceita": [
+    "Wellhub (Gympass)"
+  ],
+  "hero": {
+    "imagem": "g8.jpg",
+    "titulo": "Supere suas metas <span class=\"hl\">a cada treino</span>",
+    "subtitulo": "Muay Thai para crianças e adultos no Jardim Glória, com o Mestre Moica, aulas dinâmicas, estrutura completa e uma turma que acolhe todos os alunos.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": [
+    "Nota 5,0 no Google",
+    "Chuveiro e vestiário",
+    "Sede do Super Desafio Muay Thai"
+  ],
+  "stats": [
+    {
+      "valor": 5.0,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 66,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 2,
+      "rotulo": "turmas: kids e adulto"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Muay Thai <em>de verdade</em>",
+    "modalidades_sub": "Aulas dinâmicas, com técnica e seriedade, para todas as idades.",
+    "equipe_titulo": "Quem comanda <em>o CT</em>",
+    "galeria_titulo": "A turma <em>do Moica</em>",
+    "beneficios_titulo": "O que o treino <em>desenvolve</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre o CT",
+    "titulo": "Forte no físico, <em style=\"font-style:normal;color:var(--link)\">forte na mente</em>",
+    "texto": [
+      "O CTC Moica Muay Thai Gym é um centro de treinamento no Jardim Glória, em Praia Grande, conduzido pelo Mestre Moica, reconhecido pelos alunos pelo profissionalismo e pela dedicação.",
+      "O CT é sede do Super Desafio Muay Thai, marcado para 10 de abril de 2027, e reúne alunos de todas as idades em um ambiente acolhedor."
+    ],
+    "imagem": "g7.jpg",
+    "imagem_alt": "Alunos do CTC Moica",
+    "badge_valor": "5,0",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {
+        "t": "Aulas dinâmicas",
+        "d": "Técnica ensinada da melhor forma possível."
+      },
+      {
+        "t": "Estrutura completa",
+        "d": "Ringue, chuveiro e banheiro."
+      },
+      {
+        "t": "Eventos",
+        "d": "Sede do Super Desafio Muay Thai."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Força física",
+      "icone": "bolt"
+    },
+    {
+      "t": "Força mental",
+      "icone": "brain"
+    },
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    },
+    {
+      "t": "Superação",
+      "icone": "shield"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Muay Thai Adulto",
+      "icone": "kick",
+      "desc": "Técnica, condicionamento e disciplina, do iniciante ao avançado.",
+      "tag": "Mais procurado",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Muay Thai Kids",
+      "icone": "kids",
+      "desc": "Benefícios físicos, emocionais e sociais para as crianças.",
+      "horarios": "Consulte os horários no WhatsApp"
+    }
+  ],
+  "equipe": [
+    {
+      "nome": "Mestre Moica",
+      "cargo": "Mestre",
+      "desc": "À frente do CT, lembrado pelos alunos pelo profissionalismo, pela técnica e pela atenção com todos.",
+      "foto": null,
+      "iniciais": "M"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g3.jpg",
+      "legenda": "Turma reunida"
+    },
+    {
+      "img": "g5.jpg",
+      "legenda": "Equipe do CT"
+    },
+    {
+      "img": "g1.jpg",
+      "legenda": "Graduação"
+    },
+    {
+      "img": "g6.jpg",
+      "legenda": "Turma feminina"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Laiza G.",
+      "texto": "As aulas de Muay Thai são incríveis! O professor é extremamente profissional, dedicado e domina muito bem as técnicas, sempre preocupado em ensinar da melhor forma possível."
+    },
+    {
+      "nome": "Nicolas F.",
+      "texto": "Tudo bem estruturado, aulas excelentes e o Mestre Moica sempre muito atencioso com todos!"
+    },
+    {
+      "nome": "Ravena C.",
+      "texto": "Melhor CT que tá tendo! Aprendi muito nesses últimos 6 meses com o mestre, todo mundo bem atencioso, recomendo demais."
+    },
+    {
+      "nome": "Régis H.",
+      "texto": "Local acolhedor, treino de muay thai top, que faz você superar suas metas a cada dia e te deixa forte fisicamente e mentalmente."
+    },
+    {
+      "nome": "Luiz S.",
+      "texto": "Excelente mestre de Muay Thai! Se você sempre teve vontade de aprender a arte marcial, este é o lugar."
+    },
+    {
+      "nome": "Rayssa B.",
+      "texto": "Melhor da região, ensina muito bem, aula top!"
+    }
+  ],
+  "cta": {
+    "titulo": "Sua melhor versão<br>começa no tatame.",
+    "texto": "Agende sua aula experimental no CTC Moica Muay Thai Gym."
+  },
+  "rodape_texto": "CTC Moica Muay Thai Gym: Muay Thai para crianças e adultos no Jardim Glória, em Praia Grande/SP."
+}

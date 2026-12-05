@@ -1,0 +1,205 @@
+{
+  "slug": "ct-brutus-fighter-team",
+  "nivel": 2,
+  "nome": "C.T Brutus Fighter Team",
+  "nome_curto": "Brutus",
+  "titulo_seo": "Boxe, Muay Thai, MMA, Jiu-Jitsu e Taekwondo em São Vicente",
+  "meta_descricao": "C.T Brutus Fighter Team: Boxe, Muay Thai, MMA, Jiu-Jitsu e Taekwondo na Vila Nossa Senhora de Fátima, em São Vicente/SP. Do iniciante ao profissional.",
+  "logo": "logo-ct-brutus-fighter-team.png",
+  "marca_texto": [
+    "Brutus",
+    "Fighter Team"
+  ],
+  "cores": {
+    "primary": "#E07A1F",
+    "bright": "#FF9A45",
+    "dark": "#A3520C",
+    "tema": "escuro"
+  },
+  "telefone": "(13) 97418-5986",
+  "whatsapp": "5513974185986",
+  "instagram": "ctbrutusfighterteam",
+  "endereco": "R. Walt Disney, 34 (altos) – Vila Nossa Sra. de Fátima",
+  "cidade": "São Vicente/SP",
+  "cep": "11355-010",
+  "maps_query": "C.T Brutus Fighter team, R. Walt Disney, 34 - Vila Nossa Sra. de Fatima, São Vicente - SP",
+  "nota": "4,9",
+  "avaliacoes": 36,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental no CT Brutus.",
+  "aceita": [
+    "Wellhub (Gympass)"
+  ],
+  "hero": {
+    "imagem": "g0.jpg",
+    "titulo": "Do iniciante <span class=\"hl\">ao profissional</span>",
+    "subtitulo": "Boxe, Muay Thai, MMA, Jiu-Jitsu e Taekwondo em São Vicente, com octógono, estrutura completa e método de ensino especializado em esportes de contato.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": [
+    "5 modalidades",
+    "Octógono para treino",
+    "Eventos Batalha Brutus"
+  ],
+  "stats": [
+    {
+      "valor": 4.9,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 36,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 5,
+      "rotulo": "modalidades"
+    },
+    {
+      "valor": 2018,
+      "rotulo": "desde"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Cinco modalidades, <em>uma equipe</em>",
+    "modalidades_sub": "Treino de qualidade em todas as modalidades, para todas as idades.",
+    "galeria_titulo": "O dia a dia <em>do CT</em>",
+    "beneficios_titulo": "O que o CT <em>desenvolve</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre o CT",
+    "titulo": "Esporte de contato <em style=\"font-style:normal;color:var(--link)\">com método</em>",
+    "texto": [
+      "O C.T Brutus Fighter Team é uma escola de artes marciais em São Vicente especializada em esportes de contato para todos os níveis: iniciante, amador e profissional.",
+      "O CT conta com octógono, estrutura bem aparelhada e organiza os eventos Batalha Brutus, que colocam os atletas da equipe para competir."
+    ],
+    "imagem": "g1.jpg",
+    "imagem_alt": "Turma no octógono do CT Brutus",
+    "badge_valor": "4,9",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {
+        "t": "Todos os níveis",
+        "d": "Do primeiro treino à carreira profissional."
+      },
+      {
+        "t": "Estrutura completa",
+        "d": "Octógono, sacos e área ampla."
+      },
+      {
+        "t": "Eventos próprios",
+        "d": "Batalha Brutus para atletas da equipe."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    },
+    {
+      "t": "Comprometimento",
+      "icone": "bolt"
+    },
+    {
+      "t": "Respeito",
+      "icone": "heart"
+    },
+    {
+      "t": "Defesa pessoal",
+      "icone": "shield"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Boxe",
+      "icone": "glove",
+      "desc": "Fundamentos, movimentação e combinações.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Muay Thai",
+      "icone": "kick",
+      "desc": "A arte das oito armas, com técnica e condicionamento.",
+      "tag": "Destaque",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "MMA",
+      "icone": "cage",
+      "desc": "Artes marciais mistas no octógono, do básico ao profissional.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Jiu-Jitsu",
+      "icone": "belt",
+      "desc": "A arte suave para evoluir no solo.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Taekwondo",
+      "icone": "kick",
+      "desc": "Chutes, agilidade e disciplina da arte coreana.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Personal",
+      "icone": "target",
+      "desc": "Treino individual focado no seu objetivo.",
+      "horarios": "Consulte os horários no WhatsApp"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g2.jpg",
+      "legenda": "Aula em andamento"
+    },
+    {
+      "img": "g8.jpg",
+      "legenda": "Equipe do CT"
+    },
+    {
+      "img": "g4.jpg",
+      "legenda": "Faixas do Jiu-Jitsu"
+    },
+    {
+      "img": "g6.jpg",
+      "legenda": "Turma de Muay Thai"
+    },
+    {
+      "img": "g3.jpg",
+      "legenda": "Estrutura do CT"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Alice L.",
+      "texto": "Centro de treinamento com qualidade para todas as idades, disciplina, comprometimento e respeito."
+    },
+    {
+      "nome": "Edgar S.",
+      "texto": "Foi onde me encontrei: um ambiente muito familiar, exercícios excelentes, mestre, instrutores e instrutora maravilhosos. É onde aprendo a me defender e manter meu corpo em dia."
+    },
+    {
+      "nome": "Gustavo T.",
+      "texto": "Academia bem aparelhada, um ótimo professor, além de boa pessoa tem uma bagagem no esporte, super indico!"
+    },
+    {
+      "nome": "Cinthia M.",
+      "texto": "Melhor opção para quem quer treinar e ter um condicionamento físico melhor. A galera é top e os professores são fora de série."
+    },
+    {
+      "nome": "Denis V.",
+      "texto": "Treino com qualidade em todas as modalidades! Indico sem dúvida nenhuma."
+    },
+    {
+      "nome": "Len R.",
+      "texto": "Ambiente familiar, grupo acolhedor e excelente professor."
+    }
+  ],
+  "cta": {
+    "titulo": "Seu treino começa<br>no octógono.",
+    "texto": "Agende sua aula experimental no C.T Brutus Fighter Team."
+  },
+  "rodape_texto": "C.T Brutus Fighter Team: Boxe, Muay Thai, MMA, Jiu-Jitsu e Taekwondo em São Vicente/SP.",
+  "logo_chip": true
+}

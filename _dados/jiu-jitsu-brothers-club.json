@@ -1,0 +1,183 @@
+{
+  "slug": "jiu-jitsu-brothers-club",
+  "nivel": 2,
+  "nome": "Jiu-Jitsu Brothers Club",
+  "nome_curto": "Brothers Club",
+  "titulo_seo": "Jiu-Jitsu de domingo a domingo no Centro do Guarujá",
+  "meta_descricao": "Jiu-Jitsu Brothers Club: escola de Jiu-Jitsu no Centro do Guarujá/SP, com treino de domingo a domingo, estrutura ampla e professores qualificados.",
+  "logo": "logo-jiu-jitsu-brothers-club.png",
+  "marca_texto": [
+    "Brothers",
+    "Club"
+  ],
+  "cores": {
+    "primary": "#D7263D",
+    "bright": "#F04A5E",
+    "dark": "#9B1426",
+    "tema": "escuro"
+  },
+  "telefone": "(13) 99770-4452",
+  "whatsapp": "5513997704452",
+  "instagram": "brothersclubjj.matriz",
+  "endereco": "R. Benjamin Constant, 524 – Centro",
+  "cidade": "Guarujá/SP",
+  "cep": "11410-010",
+  "maps_query": "Jiu-Jitsu Brothers Club, R. Benjamin Constant, 524 - Centro, Guarujá - SP",
+  "nota": "5,0",
+  "avaliacoes": 19,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental no Brothers Club.",
+  "hero": {
+    "imagem": "g3.jpg",
+    "titulo": "O melhor tatame <span class=\"hl\">do Guarujá</span>",
+    "subtitulo": "Jiu-Jitsu com treino de domingo a domingo no Centro do Guarujá, estrutura ampla, professores qualificados e uma equipe que trata cada aluno como família.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": [
+    "Treino de domingo a domingo",
+    "Receptivo para iniciantes",
+    "Turmas adulto e kids"
+  ],
+  "stats": [
+    {
+      "valor": 5.0,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 19,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 7,
+      "rotulo": "dias de treino por semana"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Jiu-Jitsu <em>todos os dias</em>",
+    "modalidades_sub": "Treinos bem organizados, do primeiro dia ao faixa preta.",
+    "galeria_titulo": "A estrutura <em>do Brothers</em>",
+    "beneficios_titulo": "O que o tatame <em>ensina</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre o Brothers",
+    "titulo": "Aqui você é tratado <em style=\"font-style:normal;color:var(--link)\">como família</em>",
+    "texto": [
+      "O Jiu-Jitsu Brothers Club é uma escola de Jiu-Jitsu no Centro do Guarujá, com tatame amplo, recepção e estrutura considerada pelos alunos a melhor da cidade.",
+      "Os horários são concorridos, os professores são qualificados e o ambiente é muito receptivo para quem está começando."
+    ],
+    "imagem": "g4.jpg",
+    "imagem_alt": "Tatame do Brothers Club",
+    "badge_valor": "5,0",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {
+        "t": "Domingo a domingo",
+        "d": "Treino todos os dias da semana."
+      },
+      {
+        "t": "Estrutura ampla",
+        "d": "Tatame grande, recepção e espaço confortável."
+      },
+      {
+        "t": "Professores de ponta",
+        "d": "Treinos organizados e equipe qualificada."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    },
+    {
+      "t": "Respeito",
+      "icone": "heart"
+    },
+    {
+      "t": "Autoconfiança",
+      "icone": "shield"
+    },
+    {
+      "t": "Condicionamento",
+      "icone": "bolt"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Jiu-Jitsu com kimono",
+      "icone": "belt",
+      "desc": "Técnica e estratégia da arte suave, para todos os níveis.",
+      "tag": "Mais procurado",
+      "dias": "Domingo a domingo",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Jiu-Jitsu sem kimono",
+      "icone": "target",
+      "desc": "No-gi com ritmo, pegadas e transições.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Jiu-Jitsu Kids",
+      "icone": "kids",
+      "desc": "Disciplina, respeito e coordenação para as crianças.",
+      "horarios": "Consulte os horários no WhatsApp"
+    },
+    {
+      "nome": "Iniciantes",
+      "icone": "user",
+      "desc": "Ambiente receptivo para quem nunca treinou.",
+      "tag": "Comece aqui",
+      "horarios": "Consulte os horários no WhatsApp"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g5.jpg",
+      "legenda": "Turma reunida"
+    },
+    {
+      "img": "g6.jpg",
+      "legenda": "Turma kids"
+    },
+    {
+      "img": "g1.jpg",
+      "legenda": "Recepção"
+    },
+    {
+      "img": "g0.jpg",
+      "legenda": "Corredor de acesso ao tatame"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Emilin S.",
+      "texto": "A melhor escola do Guarujá, espaço ótimo, professores excelentes!!! Pessoal trata você como família!"
+    },
+    {
+      "nome": "Henrique A.",
+      "texto": "Ambiente sensacional e muito receptivo para iniciantes. Ótimos professores e treinos bem organizados."
+    },
+    {
+      "nome": "Vitor M.",
+      "texto": "Melhor estrutura do Guarujá, treino de domingo a domingo. Recomendo demais."
+    },
+    {
+      "nome": "Sandro J.",
+      "texto": "A academia tem uma estrutura excelente, os professores e as recepcionistas são muito atenciosos e profissionais."
+    },
+    {
+      "nome": "Marcio B.",
+      "texto": "Melhor tatame da Baixada Santista! Com professores de ponta!"
+    },
+    {
+      "nome": "Erik J.",
+      "texto": "Melhor equipe do Guarujá, todos os horários são lotados e todos os professores são bem qualificados."
+    }
+  ],
+  "cta": {
+    "titulo": "Seu lugar no tatame<br>está esperando.",
+    "texto": "Agende sua aula experimental no Jiu-Jitsu Brothers Club."
+  },
+  "rodape_texto": "Jiu-Jitsu Brothers Club: Jiu-Jitsu de domingo a domingo no Centro do Guarujá/SP."
+}
