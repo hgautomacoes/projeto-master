@@ -1,0 +1,384 @@
+{#- Template-mestre: academia de luta (HG Automações)
+    Nível 1: one-page enxuta | Nível 2: one-page robusta | Nível 3: multi-página.
+    Toda seção só é renderizada se houver conteúdo real no JSON. -#}
+{%- import '_icons.j2' as ic -%}
+{%- set wa_base = 'https://wa.me/' ~ d.whatsapp ~ '?text=' -%}
+{%- macro wa(msg) -%}{{ wa_base }}{{ msg | urlencode }}{%- endmacro -%}
+{%- macro link(section) -%}{%- if d.nivel == 3 -%}{{ pages_map[section] }}{%- else -%}#{{ section }}{%- endif -%}{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>{{ page_title }}</title>
+<meta name="description" content="{{ d.meta_descricao }}">
+<meta name="theme-color" content="{{ d.cores.primary }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="header" id="topo">
+  <div class="container">
+    <a href="{{ 'index.html' if d.nivel == 3 else '#inicio' }}" class="brand" aria-label="{{ d.nome }}">
+      {%- if d.logo %}<img src="img/{{ d.logo }}" alt="Logo {{ d.nome }}">{% endif %}
+      {%- if d.marca_texto %}<span class="brand-text"><b>{{ d.marca_texto[0] }}</b>{% if d.marca_texto[1] %}<small>{{ d.marca_texto[1] }}</small>{% endif %}</span>{% endif %}
+    </a>
+    <nav class="nav" aria-label="Menu principal">
+      {%- for item in nav %}<a href="{{ item.href }}"{% if item.active %} class="active"{% endif %}>{{ item.label }}</a>{% endfor %}
+    </nav>
+    <a class="btn btn-primary header-cta" href="{{ wa(d.msg_padrao) }}" target="_blank" rel="noopener">{{ ic.whatsapp() }} Aula experimental</a>
+    <button class="menu-toggle" aria-label="Abrir menu" data-menu-open>{{ ic.menu() }}</button>
+  </div>
+</header>
+<div class="mobile-nav" data-menu>
+  <button class="close" aria-label="Fechar menu" data-menu-close>&times;</button>
+  {%- for item in nav %}<a href="{{ item.href }}" data-menu-close>{{ item.label }}</a>{% endfor %}
+  <a class="btn btn-primary" href="{{ wa(d.msg_padrao) }}" target="_blank" rel="noopener">{{ ic.whatsapp() }} Chamar no WhatsApp</a>
+</div>
+
+<main>
+{%- for s in sections %}
+{%- if s == 'hero' %}
+<section class="hero" id="inicio">
+  <div class="hero-bg" data-parallax style="background-image:url('img/{{ d.hero.imagem }}')"></div>
+  <div class="container">
+    <div class="hero-content">
+      <span class="badge intro d1"><span class="stars">★★★★★</span> {{ d.nota }} no Google · {{ d.avaliacoes }} avaliações</span>
+      <h1 class="intro d2">{{ d.hero.titulo | safe }}</h1>
+      <p class="lead intro d3">{{ d.hero.subtitulo }}</p>
+      <div class="hero-actions intro d4">
+        <a class="btn btn-primary" href="{{ wa(d.msg_padrao) }}" target="_blank" rel="noopener">{{ ic.whatsapp() }} {{ d.hero.cta | default('Agende sua aula experimental') }}</a>
+        <a class="btn btn-ghost" href="{{ link('modalidades') }}">Conheça as modalidades</a>
+      </div>
+      {%- if d.selos %}
+      <div class="hero-seals intro d5">
+        {%- for selo in d.selos %}<span class="seal">{{ ic.check() }} {{ selo }}</span>{% endfor %}
+      </div>
+      {%- endif %}
+    </div>
+  </div>
+  <span class="scroll-hint" aria-hidden="true"></span>
+</section>
+
+{%- elif s == 'page-hero' %}
+<section class="hero compact" id="inicio">
+  <div class="hero-bg" data-parallax style="background-image:url('img/{{ page.imagem or d.hero.imagem }}')"></div>
+  <div class="container">
+    <div class="hero-content">
+      <span class="badge intro d1">{{ d.nome }}</span>
+      <h1 class="intro d2">{{ page.titulo | safe }}</h1>
+      <p class="lead intro d3">{{ page.subtitulo }}</p>
+    </div>
+  </div>
+</section>
+
+{%- elif s == 'stats' and d.stats %}
+<div class="stats">
+  <div class="container">
+    <div class="stats-grid" data-anim="up">
+      {%- for st in d.stats %}
+      <div class="stat"><b><span data-count="{{ st.valor }}" data-decimals="{{ st.decimais | default(0) }}">{{ st.valor | string | replace('.', ',') }}</span>{{ st.sufixo | default('') }}</b><span>{{ st.rotulo }}</span></div>
+      {%- endfor %}
+    </div>
+  </div>
+</div>
+
+{%- elif s == 'modalidades' and d.modalidades %}
+<section class="section{{ ' alt' if loop.index is even }}" id="modalidades">
+  <div class="container">
+    <div class="section-head center" data-anim="up">
+      <span class="eyebrow">{{ d.textos.modalidades_eyebrow | default('Modalidades') }}</span>
+      <h2>{{ d.textos.modalidades_titulo | safe }}</h2>
+      {%- if d.textos.modalidades_sub %}<p>{{ d.textos.modalidades_sub }}</p>{% endif %}
+    </div>
+    {%- if d.nivel == 1 %}
+    <div class="mosaic">
+      {%- for m in d.modalidades %}
+      <div class="tile" data-anim="zoom" style="--d:{{ (loop.index0 * 0.08) | round(2) }}s">
+        <div class="icon">{{ ic.get(m.icone) }}</div>
+        <h3>{{ m.nome }}</h3>
+        {%- if m.desc %}<p>{{ m.desc }}</p>{% endif %}
+      </div>
+      {%- endfor %}
+    </div>
+    {%- else %}
+    <div class="grid grid-3{{ ' few' if d.modalidades|length < 3 }}">
+      {%- for m in d.modalidades %}
+      <article class="card" data-anim="up" style="--d:{{ (loop.index0 % 3 * 0.12) | round(2) }}s">
+        {%- if m.tag %}<span class="tag">{{ m.tag }}</span>{% endif %}
+        <div class="icon">{{ ic.get(m.icone) }}</div>
+        <h3>{{ m.nome }}</h3>
+        <p>{{ m.desc }}</p>
+        {%- if m.dias or m.horarios %}
+        <div class="meta">
+          {%- if m.dias %}<span>{{ ic.calendar() }} {{ m.dias }}</span>{% endif %}
+          {%- if m.horarios %}<span>{{ ic.clock() }} {{ m.horarios }}</span>{% endif %}
+        </div>
+        {%- endif %}
+        {%- if m.preco and show_prices_in_cards %}<div class="price">R$ {{ m.preco }}<small> /mês</small></div>{% endif %}
+        <a class="card-link" href="{{ wa(m.msg | default('Olá! Vi o site e quero saber mais sobre as aulas de ' ~ m.nome ~ '.')) }}" target="_blank" rel="noopener">Quero fazer uma aula {{ ic.arrow() }}</a>
+      </article>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+    {%- if d.nivel == 3 and page_key == 'index' %}
+    <div style="text-align:center;margin-top:36px" data-anim="up"><a class="btn btn-outline" href="modalidades.html">Ver detalhes das modalidades</a></div>
+    {%- endif %}
+  </div>
+</section>
+
+{%- elif s == 'sobre' and d.sobre %}
+<section class="section{{ ' alt' if loop.index is even }}" id="sobre">
+  <div class="container about">
+    <div class="about-media" data-anim="left">
+      <img src="img/{{ d.sobre.imagem }}" alt="{{ d.sobre.imagem_alt }}" loading="lazy">
+      {%- if d.sobre.badge_valor %}<div class="float-badge"><b>{{ d.sobre.badge_valor }}</b><span>{{ d.sobre.badge_texto }}</span></div>{% endif %}
+    </div>
+    <div data-anim="right">
+      <span class="eyebrow">{{ d.sobre.eyebrow | default('Sobre') }}</span>
+      <h2 style="font-size:clamp(2rem,4.4vw,3rem)">{{ d.sobre.titulo | safe }}</h2>
+      {%- for par in d.sobre.texto %}<p style="color:var(--muted)">{{ par }}</p>{% endfor %}
+      {%- if d.sobre.itens %}
+      <ul class="checks">
+        {%- for it in d.sobre.itens %}<li><span class="ck">{{ ic.check() }}</span><div><b>{{ it.t }}</b>{% if it.d %}<span>{{ it.d }}</span>{% endif %}</div></li>{% endfor %}
+      </ul>
+      {%- endif %}
+      <a class="btn btn-primary" href="{{ wa(d.msg_padrao) }}" target="_blank" rel="noopener">{{ ic.whatsapp() }} Falar com a equipe</a>
+    </div>
+  </div>
+</section>
+
+{%- elif s == 'beneficios' and d.beneficios %}
+<section class="section{{ ' alt' if loop.index is even }}" id="beneficios" style="padding:64px 0">
+  <div class="container">
+    <div class="section-head center" data-anim="up" style="margin-bottom:30px">
+      <span class="eyebrow">Por que treinar</span>
+      <h2>{{ d.textos.beneficios_titulo | default('O que o treino entrega') | safe }}</h2>
+    </div>
+    <div class="benefits">
+      {%- for b in d.beneficios %}<div class="benefit" data-anim="zoom" style="--d:{{ (loop.index0 * 0.1) | round(2) }}s">{{ ic.get(b.icone) }} {{ b.t }}</div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+{%- elif s == 'horarios' and d.grade %}
+<section class="section{{ ' alt' if loop.index is even }}" id="horarios">
+  <div class="container">
+    <div class="section-head center" data-anim="up">
+      <span class="eyebrow">Grade de aulas</span>
+      <h2>{{ d.textos.horarios_titulo | default('Encontre o <em>seu horário</em>') | safe }}</h2>
+      {%- if d.textos.horarios_sub %}<p>{{ d.textos.horarios_sub }}</p>{% endif %}
+    </div>
+    <div class="schedule">
+      {%- for g in d.grade %}
+      <div class="sched-item" data-anim="{{ 'left' if loop.index is odd else 'right' }}" style="--d:{{ (loop.index0 // 2 * 0.1) | round(2) }}s">
+        <div class="when">{{ g.quando | safe }}</div>
+        <div><h4>{{ g.modalidade }}</h4><div class="times">{% for h in g.horarios %}<span>{{ h }}</span>{% endfor %}</div></div>
+      </div>
+      {%- endfor %}
+    </div>
+    {%- if d.grade_nota %}<p class="note" style="text-align:center">{{ d.grade_nota }}</p>{% endif %}
+  </div>
+</section>
+
+{%- elif s == 'planos' and d.planos %}
+<section class="section{{ ' alt' if loop.index is even }}" id="planos">
+  <div class="container">
+    <div class="section-head center" data-anim="up">
+      <span class="eyebrow">Planos</span>
+      <h2>{{ d.textos.planos_titulo | default('Mensalidades <em>sem complicação</em>') | safe }}</h2>
+      {%- if d.textos.planos_sub %}<p>{{ d.textos.planos_sub }}</p>{% endif %}
+    </div>
+    <div class="grid grid-3" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      {%- for p in d.planos %}
+      <article class="card" data-anim="up" style="--d:{{ (loop.index0 * 0.1) | round(2) }}s;text-align:center">
+        {%- if p.tag %}<span class="tag">{{ p.tag }}</span>{% endif %}
+        <h3 style="margin-top:6px">{{ p.nome }}</h3>
+        <p style="min-height:3em">{{ p.desc }}</p>
+        <div class="price" style="font-size:2.6rem;margin:6px 0 4px">R$ {{ p.preco }}<small> {{ p.periodo | default('/mês') }}</small></div>
+        <a class="btn btn-outline" style="margin-top:16px" href="{{ wa('Olá! Vi o site e quero saber mais sobre o plano de ' ~ p.nome ~ '.') }}" target="_blank" rel="noopener">Quero esse plano</a>
+      </article>
+      {%- endfor %}
+    </div>
+    {%- if d.textos.planos_nota %}<p class="note" style="text-align:center">{{ d.textos.planos_nota }}</p>{% endif %}
+  </div>
+</section>
+
+{%- elif s == 'equipe' and d.equipe %}
+<section class="section{{ ' alt' if loop.index is even }}" id="equipe">
+  <div class="container">
+    <div class="section-head center" data-anim="up">
+      <span class="eyebrow">Professores</span>
+      <h2>{{ d.textos.equipe_titulo | default('Quem conduz <em>o seu treino</em>') | safe }}</h2>
+    </div>
+    <div class="team{{ ' single' if d.equipe|length == 1 }}">
+      {%- for p in d.equipe %}
+      <article class="coach" data-anim="up" style="--d:{{ (loop.index0 * 0.12) | round(2) }}s">
+        {%- if p.foto %}<div class="ph"><img src="img/{{ p.foto }}" alt="{{ p.nome }}" loading="lazy"></div>
+        {%- else %}<div class="ph initials">{{ p.iniciais }}</div>{% endif %}
+        <div class="info"><span class="role">{{ p.cargo }}</span><h3>{{ p.nome }}</h3>{% if p.desc %}<p>{{ p.desc }}</p>{% endif %}</div>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{%- elif s == 'galeria' and d.galeria %}
+<section class="section{{ ' alt' if loop.index is even }}" id="galeria">
+  <div class="container">
+    <div class="section-head center" data-anim="up">
+      <span class="eyebrow">Nosso espaço</span>
+      <h2>{{ d.textos.galeria_titulo | default('Por dentro do <em>tatame</em>') | safe }}</h2>
+    </div>
+    <div class="gallery">
+      {%- for g in d.galeria %}
+      <figure class="{{ g.cls | default('') }}" data-anim="zoom" style="--d:{{ (loop.index0 % 4 * 0.08) | round(2) }}s"><img src="img/{{ g.img }}" alt="{{ g.legenda }}" loading="lazy"><figcaption>{{ g.legenda }}</figcaption></figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{%- elif s == 'depoimentos' and d.depoimentos %}
+<section class="section{{ ' alt' if loop.index is even }}" id="depoimentos">
+  <div class="container">
+    <div class="section-head center" data-anim="up">
+      <span class="eyebrow">Avaliações reais do Google</span>
+      <h2>{{ d.textos.depoimentos_titulo | default('Quem treina, <em>recomenda</em>') | safe }}</h2>
+      <div class="rating-summary"><span class="big">{{ d.nota }}</span><span><span style="color:#F5B301">★★★★★</span><br><small style="color:var(--muted);font-weight:600">{{ d.avaliacoes }} avaliações no Google</small></span></div>
+    </div>
+    <div class="reviews">
+      {%- for r in d.depoimentos %}
+      <article class="review" data-anim="up" style="--d:{{ (loop.index0 % 3 * 0.12) | round(2) }}s">
+        <div class="stars">★★★★★</div>
+        <p>“{{ r.texto }}”</p>
+        <div class="who"><span class="avatar">{{ r.nome[0] }}</span><div><b>{{ r.nome }}</b><small>Avaliação no Google</small></div></div>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{%- elif s == 'cta' %}
+<section class="section" style="padding:70px 0">
+  <div class="container">
+    <div class="cta-band" data-anim="zoom">
+      <span class="eyebrow" style="color:inherit;justify-content:center">{{ d.cta.eyebrow | default('Primeiro passo') }}</span>
+      <h2>{{ d.cta.titulo | safe }}</h2>
+      <p>{{ d.cta.texto }}</p>
+      <a class="btn btn-primary" href="{{ wa(d.msg_padrao) }}" target="_blank" rel="noopener">{{ ic.whatsapp() }} Agendar pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+{%- elif s == 'contato' %}
+<section class="section{{ ' alt' if loop.index is even }}" id="contato">
+  <div class="container">
+    <div class="section-head" data-anim="up">
+      <span class="eyebrow">Localização e contato</span>
+      <h2>Venha <em style="font-style:normal;color:var(--link)">treinar com a gente</em></h2>
+    </div>
+    <div class="contact">
+      <div class="contact-list">
+        <div class="contact-item" data-anim="left"><span class="ic">{{ ic.pin() }}</span><div><b>Endereço</b><span>{{ d.endereco }}<br>{{ d.cidade }}{% if d.cep %} · CEP {{ d.cep }}{% endif %}</span>{% if d.referencia %}<br><span style="font-size:.88rem">{{ d.referencia }}</span>{% endif %}</div></div>
+        <div class="contact-item" data-anim="left" style="--d:.1s"><span class="ic">{{ ic.whatsapp() }}</span><div><b>WhatsApp</b><a href="{{ wa(d.msg_padrao) }}" target="_blank" rel="noopener">{{ d.telefone }}</a></div></div>
+        {%- if d.funcionamento %}
+        <div class="contact-item" data-anim="left" style="--d:.2s"><span class="ic">{{ ic.clock() }}</span><div><b>Funcionamento</b>{% for f in d.funcionamento %}<span>{{ f }}</span><br>{% endfor %}</div></div>
+        {%- endif %}
+        {%- if d.instagram %}
+        <div class="contact-item" data-anim="left" style="--d:.3s"><span class="ic">{{ ic.instagram() }}</span><div><b>Instagram</b><a href="https://www.instagram.com/{{ d.instagram }}/" target="_blank" rel="noopener">@{{ d.instagram }}</a></div></div>
+        {%- endif %}
+        {%- if d.aceita %}
+        <div class="contact-item" data-anim="left" style="--d:.4s"><span class="ic">{{ ic.card() }}</span><div><b>Aceita</b><span>{{ d.aceita | join(' · ') }}</span></div></div>
+        {%- endif %}
+      </div>
+      <div class="map" data-anim="right">
+        <iframe title="Mapa: {{ d.nome }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q={{ d.maps_query | urlencode }}&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+{%- endif %}
+{%- endfor %}
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="{{ 'index.html' if d.nivel == 3 else '#inicio' }}" class="brand" style="margin-bottom:14px">
+          {%- if d.logo %}<img src="img/{{ d.logo }}" alt="Logo {{ d.nome }}" style="height:56px">{% endif %}
+          {%- if d.marca_texto %}<span class="brand-text"><b>{{ d.marca_texto[0] }}</b>{% if d.marca_texto[1] %}<small>{{ d.marca_texto[1] }}</small>{% endif %}</span>{% endif %}
+        </a>
+        <p style="font-size:.93rem;max-width:360px">{{ d.rodape_texto }}</p>
+        <div class="socials">
+          {%- if d.instagram %}<a href="https://www.instagram.com/{{ d.instagram }}/" target="_blank" rel="noopener" aria-label="Instagram">{{ ic.instagram() }}</a>{% endif %}
+          <a href="{{ wa(d.msg_padrao) }}" target="_blank" rel="noopener" aria-label="WhatsApp">{{ ic.whatsapp() }}</a>
+        </div>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>{% for item in nav %}<li><a href="{{ item.href }}">{{ item.label }}</a></li>{% endfor %}</ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li>{{ d.endereco }}</li>
+          <li>{{ d.cidade }}</li>
+          <li><a href="{{ wa(d.msg_padrao) }}" target="_blank" rel="noopener">WhatsApp {{ d.telefone }}</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© {{ ano }} {{ d.nome }}</span>
+      <span class="hg">Proposta de site desenvolvida por HG Automações</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="{{ wa(d.msg_padrao) }}" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">{{ ic.whatsapp() }}</a>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var header = document.querySelector('.header');
+  function onScroll(){ header.classList.toggle('scrolled', window.scrollY > 40); }
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+  var menu = document.querySelector('[data-menu]');
+  document.querySelectorAll('[data-menu-open]').forEach(function(b){ b.addEventListener('click', function(){ menu.classList.add('open'); }); });
+  document.querySelectorAll('[data-menu-close]').forEach(function(b){ b.addEventListener('click', function(){ menu.classList.remove('open'); }); });
+
+  var els = document.querySelectorAll('[data-anim]');
+  if (reduce || !('IntersectionObserver' in window)) { els.forEach(function(e){ e.classList.add('in'); }); }
+  else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold:.14, rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(e){ io.observe(e); });
+  }
+
+  var counters = document.querySelectorAll('[data-count]');
+  function runCounter(el){
+    var target = parseFloat(el.getAttribute('data-count')), dec = parseInt(el.getAttribute('data-decimals')||'0',10), t0 = null, dur = 1400;
+    function step(ts){ if(!t0) t0 = ts; var p = Math.min((ts - t0)/dur, 1), v = target * (1 - Math.pow(1 - p, 3));
+      el.textContent = v.toFixed(dec).replace('.', ','); if(p < 1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }
+  if (!reduce && 'IntersectionObserver' in window) {
+    var co = new IntersectionObserver(function(entries){ entries.forEach(function(en){ if(en.isIntersecting){ runCounter(en.target); co.unobserve(en.target); } }); }, {threshold:.6});
+    counters.forEach(function(c){ co.observe(c); });
+  }
+
+  var px = document.querySelector('[data-parallax]');
+  if (px && !reduce) {
+    window.addEventListener('scroll', function(){ var y = window.scrollY; if (y < window.innerHeight) px.style.transform = 'translateY(' + (y * 0.25) + 'px)'; }, {passive:true});
+  }
+})();
+</script>
+</body>
+</html>

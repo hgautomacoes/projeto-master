@@ -1,0 +1,191 @@
+{
+  "slug": "escola-de-jiu-jitsu-dsteam",
+  "nivel": 2,
+  "nome": "Escola de Jiu-Jitsu DSTEAM",
+  "nome_curto": "DSTEAM",
+  "titulo_seo": "Jiu-Jitsu em São Vicente",
+  "meta_descricao": "Escola de Jiu-Jitsu DSTEAM: jiu-jitsu adulto e infantil na Rua Frei Gaspar, 1682, em São Vicente/SP. Agende sua aula experimental grátis.",
+  "logo": null,
+  "marca_texto": [
+    "DSTEAM",
+    "Escola de Jiu-Jitsu"
+  ],
+  "cores": {
+    "primary": "#F5C400",
+    "bright": "#FFD83A",
+    "dark": "#C99E00",
+    "tema": "escuro"
+  },
+  "telefone": "(13) 98845-1938",
+  "whatsapp": "5513988451938",
+  "instagram": "dsteam.bjj",
+  "endereco": "R. Frei Gaspar, 1682 – Parque São Vicente",
+  "cidade": "São Vicente/SP",
+  "cep": "11340-000",
+  "maps_query": "Escola de Jiu-Jitsu DSTEAM, R. Frei Gaspar, 1682 - Parque São Vicente, São Vicente - SP",
+  "referencia": "Em frente à Smart Fit, a cerca de 500 m da estação Mascarenhas do VLT.",
+  "nota": "4,9",
+  "avaliacoes": 68,
+  "msg_padrao": "Olá! Vi o site e quero agendar minha aula experimental grátis na DSTEAM.",
+  "hero": {
+    "imagem": "g19.jpg",
+    "titulo": "Sua melhor versão começa no <span class=\"hl\">tatame</span>",
+    "subtitulo": "Usando o esporte para desenvolvimento de pessoas. Jiu-jitsu para adultos e crianças em uma estrutura nova, ampla e acolhedora no coração de São Vicente.",
+    "cta": "Agende sua aula experimental grátis"
+  },
+  "selos": [
+    "Aula experimental grátis",
+    "Turmas adulto e kids",
+    "Estrutura nova e ampla"
+  ],
+  "stats": [
+    {
+      "valor": 4.9,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 68,
+      "rotulo": "avaliações reais"
+    },
+    {
+      "valor": 6.2,
+      "decimais": 1,
+      "sufixo": " mil",
+      "rotulo": "seguidores no Instagram"
+    }
+  ],
+  "textos": {
+    "modalidades_eyebrow": "Programas",
+    "modalidades_titulo": "Jiu-jitsu para <em>toda a família</em>",
+    "modalidades_sub": "Turmas para quem nunca pisou no tatame e para quem já treina, com professores atentos a cada aluno.",
+    "equipe_titulo": "Quem conduz <em>o seu treino</em>",
+    "galeria_titulo": "Uma escola <em>feita para evoluir</em>",
+    "beneficios_titulo": "O que o jiu-jitsu <em>desenvolve</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre a DSTEAM",
+    "titulo": "Mais que um esporte, <em style=\"font-style:normal;color:var(--link)\">um estilo de vida</em>",
+    "texto": [
+      "Na DSTEAM, o jiu-jitsu é mais que um esporte: é estilo de vida. Aqui se encontra treino de qualidade, ambiente acolhedor e uma equipe pronta para receber cada aluno.",
+      "A escola funciona em sede nova na Rua Frei Gaspar, com amplo espaço de treino e um ambiente familiar que acolhe adultos e crianças."
+    ],
+    "imagem": "g8.jpg",
+    "imagem_alt": "Professor acompanhando o treino no tatame da DSTEAM",
+    "badge_valor": "Grátis",
+    "badge_texto": "aula experimental",
+    "itens": [
+      {
+        "t": "Ambiente familiar",
+        "d": "Pais e filhos treinando no mesmo lugar, com respeito e acolhimento."
+      },
+      {
+        "t": "Professores qualificados",
+        "d": "Atenção à técnica, à segurança e à evolução de cada aluno."
+      },
+      {
+        "t": "Estrutura nova",
+        "d": "Tatame amplo, organizado e fácil de chegar, perto do VLT."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    },
+    {
+      "t": "Confiança",
+      "icone": "shield"
+    },
+    {
+      "t": "Controle da ansiedade",
+      "icone": "brain"
+    },
+    {
+      "t": "Saúde e condicionamento",
+      "icone": "heart"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Jiu-Jitsu Adulto",
+      "icone": "belt",
+      "tag": "Aula grátis",
+      "desc": "Do primeiro treino à faixa preta: técnica, condicionamento e disciplina em um ambiente de respeito.",
+      "msg": "Olá! Vi o site e quero agendar minha aula experimental grátis de jiu-jitsu adulto na DSTEAM."
+    },
+    {
+      "nome": "Jiu-Jitsu Kids",
+      "icone": "kids",
+      "desc": "Turmas para crianças, com foco em disciplina, confiança e desenvolvimento motor de forma divertida.",
+      "msg": "Olá! Vi o site e quero saber sobre as turmas de jiu-jitsu kids na DSTEAM."
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g19.jpg",
+      "legenda": "Tatame amplo da nova sede"
+    },
+    {
+      "img": "g6.jpg",
+      "legenda": "Fachada na Rua Frei Gaspar, 1682"
+    },
+    {
+      "img": "g4.jpg",
+      "legenda": "Treino técnico"
+    },
+    {
+      "img": "g3.jpg",
+      "legenda": "Equipe DSTEAM"
+    },
+    {
+      "img": "g10.jpg",
+      "legenda": "Rola no tatame"
+    },
+    {
+      "img": "g8.jpg",
+      "legenda": "Acompanhamento de perto"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Pamela L.",
+      "texto": "Mais que apenas aprender jiu-jítsu, uma escola onde fortalecemos a mente, os princípios e criamos uma rede de apoio familiar com nossos pares de aprendizado."
+    },
+    {
+      "nome": "Luiz M.",
+      "texto": "Professores altamente qualificados e profissionais, academia com uma estrutura lindíssima, dando todo o suporte para o aluno. O jiu-jitsu mudou a minha vida."
+    },
+    {
+      "nome": "Letícia B.",
+      "texto": "Academia incrível. Ambiente acolhedor, professores atenciosos e equipe muito receptiva. Um lugar onde nos sentimos em casa e motivados a evoluir a cada treino."
+    },
+    {
+      "nome": "Paulo C.",
+      "texto": "Meu filho faz há 4 anos, e eu acabei começando… professores maravilhosos, me faz amar essa arte marcial. Valeu, time DSTEAM!"
+    },
+    {
+      "nome": "Julio A.",
+      "texto": "Academia fora do comum, bem localizada, tudo novinho, professores atenciosos e super qualificados para o ensinamento da arte suave."
+    },
+    {
+      "nome": "Caio C.",
+      "texto": "Fui muito bem acolhido pelos alunos e pela equipe, ambiente e estrutura excelentes, treinos com segurança e qualidade, evoluindo um pouco a cada dia!"
+    }
+  ],
+  "equipe": [
+    {
+      "nome": "Mestre David Santos",
+      "cargo": "Mestre",
+      "desc": "Reconhecido pelos alunos pela estrutura e pela qualidade de ensino que oferece na DSTEAM.",
+      "foto": null,
+      "iniciais": "DS"
+    }
+  ],
+  "cta": {
+    "titulo": "Sua primeira aula<br>é por conta da casa",
+    "texto": "Agende sua aula experimental gratuita e conheça de perto o ambiente que os alunos chamam de família."
+  },
+  "rodape_texto": "Escola de jiu-jitsu em São Vicente/SP. Usando o esporte para desenvolvimento de pessoas."
+}

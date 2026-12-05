@@ -1,0 +1,258 @@
+{
+  "slug": "ct-tornado-muaythai-team",
+  "nivel": 2,
+  "nome": "CT Tornado Muaythai Team",
+  "nome_curto": "Tornado",
+  "titulo_seo": "Muay Thai, Boxe, Jiu-Jitsu e Funcional em São Vicente",
+  "meta_descricao": "CT Tornado Muaythai Team: Muay Thai, Boxe, Jiu-Jitsu e Funcional na Náutica III, em São Vicente/SP. Aulas de segunda a sexta. Agende sua aula experimental.",
+  "logo": null,
+  "marca_texto": [
+    "Tornado",
+    "Muay Thai Team"
+  ],
+  "cores": {
+    "primary": "#2340C8",
+    "bright": "#4F6BFF",
+    "dark": "#162A8A",
+    "accent": "#F5B800",
+    "tema": "claro",
+    "footer_bg": "#0B1030"
+  },
+  "telefone": "(13) 98100-7525",
+  "whatsapp": "5513981007525",
+  "instagram": "ct.tornadomuaythaiteam",
+  "endereco": "R. Prof. Antônio Pedro de Jesus, 1046 – Náutica III",
+  "cidade": "São Vicente/SP",
+  "cep": "11340-230",
+  "maps_query": "CT TORNADO Muaythai Team, R. Prof. Antônio Pedro de Jesus, 1046 - Náutica III, São Vicente - SP",
+  "referencia": "Perto do Sest Senat, na Esplanada dos Barreiros.",
+  "nota": "5,0",
+  "avaliacoes": 62,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental no CT Tornado.",
+  "aceita": [
+    "Wellhub (Gympass)",
+    "TotalPass"
+  ],
+  "hero": {
+    "imagem": "g0.jpg",
+    "titulo": "Desistir não é <span class=\"hl\">uma opção!</span>",
+    "subtitulo": "Muay Thai, Boxe, Jiu-Jitsu e Funcional na Náutica III, com aulas de segunda a sexta e professores que se preocupam de verdade com a evolução de cada aluno.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": [
+    "Aulas de segunda a sexta",
+    "Turmas manhã e noite",
+    "Aceita Wellhub e TotalPass"
+  ],
+  "stats": [
+    {
+      "valor": 5.0,
+      "decimais": 1,
+      "rotulo": "nota no Google"
+    },
+    {
+      "valor": 62,
+      "rotulo": "avaliações no Google"
+    },
+    {
+      "valor": 4,
+      "rotulo": "modalidades"
+    },
+    {
+      "valor": 6,
+      "rotulo": "horários de turma"
+    }
+  ],
+  "textos": {
+    "modalidades_titulo": "Quatro formas de <em>evoluir</em>",
+    "modalidades_sub": "Várias modalidades no mesmo CT, com didática inteligente e paciência com quem está começando.",
+    "horarios_titulo": "Turmas que cabem <em>na sua rotina</em>",
+    "horarios_sub": "Aulas de segunda a sexta, de manhã e à noite.",
+    "equipe_titulo": "Quem faz <em>o Tornado girar</em>",
+    "galeria_titulo": "A energia <em>do CT</em>",
+    "beneficios_titulo": "O que se aprende <em>no CT</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre o CT",
+    "titulo": "Um lugar de <em style=\"font-style:normal;color:var(--link)\">respeito e superação</em>",
+    "texto": [
+      "O CT Tornado Muaythai Team é um centro de treinamento na Náutica III, em São Vicente, conduzido pelo Mestre Hettore e por uma equipe de professores dedicados.",
+      "Além de praticar um esporte, os alunos aprendem disciplina, respeito, determinação e superação em um ambiente acolhedor, onde é fácil fazer amigos."
+    ],
+    "imagem": "g5.jpg",
+    "imagem_alt": "Ringue e área de treino do CT Tornado",
+    "badge_valor": "5,0",
+    "badge_texto": "nota no Google",
+    "itens": [
+      {
+        "t": "Didática inteligente",
+        "d": "Treino com responsabilidade e paciência com iniciantes."
+      },
+      {
+        "t": "Professores atenciosos",
+        "d": "Acompanhamento de perto da evolução de cada aluno."
+      },
+      {
+        "t": "Ambiente acolhedor",
+        "d": "Uma turma unida, que motiva a voltar no dia seguinte."
+      }
+    ]
+  },
+  "beneficios": [
+    {
+      "t": "Disciplina",
+      "icone": "target"
+    },
+    {
+      "t": "Respeito",
+      "icone": "heart"
+    },
+    {
+      "t": "Determinação",
+      "icone": "bolt"
+    },
+    {
+      "t": "Superação",
+      "icone": "shield"
+    }
+  ],
+  "modalidades": [
+    {
+      "nome": "Muay Thai",
+      "icone": "kick",
+      "tag": "Carro-chefe",
+      "desc": "Muay Thai tradicional para iniciantes e atletas, com técnica, condicionamento e muita motivação.",
+      "dias": "Segunda a sexta",
+      "horarios": "08h, 09h, 18h e 21h30"
+    },
+    {
+      "nome": "Boxe",
+      "icone": "glove",
+      "desc": "Fundamentos e treino intenso de socos, esquivas e movimentação.",
+      "dias": "Segunda a sexta",
+      "horarios": "20h"
+    },
+    {
+      "nome": "Jiu-Jitsu",
+      "icone": "belt",
+      "desc": "A arte suave com técnica, estratégia e respeito, para evoluir no solo.",
+      "dias": "Segunda a sexta",
+      "horarios": "19h"
+    },
+    {
+      "nome": "Funcional",
+      "icone": "bolt",
+      "desc": "Treino funcional para melhorar o condicionamento físico e complementar a luta.",
+      "horarios": "Consulte os horários no WhatsApp"
+    }
+  ],
+  "grade": [
+    {
+      "quando": "Manhã",
+      "modalidade": "Muay Thai",
+      "horarios": [
+        "08h",
+        "09h"
+      ]
+    },
+    {
+      "quando": "Noite",
+      "modalidade": "Muay Thai",
+      "horarios": [
+        "18h",
+        "21h30"
+      ]
+    },
+    {
+      "quando": "Noite",
+      "modalidade": "Jiu-Jitsu",
+      "horarios": [
+        "19h"
+      ]
+    },
+    {
+      "quando": "Noite",
+      "modalidade": "Boxe",
+      "horarios": [
+        "20h"
+      ]
+    }
+  ],
+  "grade_nota": "Aulas de segunda a sexta, conforme horários divulgados pelo CT. Confirme dias e vagas pelo WhatsApp.",
+  "equipe": [
+    {
+      "nome": "Mestre Hettore",
+      "cargo": "Mestre",
+      "desc": "À frente do CT Tornado, reconhecido pelos alunos pela atenção e pelos ensinamentos.",
+      "foto": null,
+      "iniciais": "H"
+    },
+    {
+      "nome": "Prof.ª Julia",
+      "cargo": "Professora",
+      "desc": "Lembrada pelos alunos pelos ótimos treinos.",
+      "foto": null,
+      "iniciais": "J"
+    },
+    {
+      "nome": "Prof. Hathur",
+      "cargo": "Professor",
+      "desc": "Citado pelos alunos pelo ensino e pelo acolhimento.",
+      "foto": null,
+      "iniciais": "H"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "g17.jpg",
+      "legenda": "Turma Tornado reunida"
+    },
+    {
+      "img": "g0.jpg",
+      "legenda": "Fachada do CT na Náutica III"
+    },
+    {
+      "img": "g5.jpg",
+      "legenda": "Ringue e área de treino"
+    },
+    {
+      "img": "g9.jpg",
+      "legenda": "Alunos do CT"
+    },
+    {
+      "img": "g3.jpg",
+      "legenda": "Treino de chutes"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Gabriela S.",
+      "texto": "Só tenho a agradecer por todo o aprendizado, dedicação e acolhimento. É muito bom encontrar um lugar onde, além de praticarmos um esporte, aprendemos sobre disciplina, respeito, determinação e superação."
+    },
+    {
+      "nome": "Madu",
+      "texto": "Uma academia maravilhosa, com professores muito atenciosos, dedicados e que realmente se preocupam com a evolução dos alunos. O ambiente é acolhedor e tem várias modalidades."
+    },
+    {
+      "nome": "Felipe S.",
+      "texto": "O mestre é super atencioso, as aulas são bem conduzidas e o ambiente é acolhedor e motivador. É um ótimo lugar para aprender, melhorar o condicionamento e evoluir no esporte."
+    },
+    {
+      "nome": "Thais C.",
+      "texto": "O Rafa já completa 1 ano de treino aqui e só tem uma coisa a dizer: esse é sem dúvidas o melhor treino da região!"
+    },
+    {
+      "nome": "Salete N.",
+      "texto": "Lugar maravilhoso, bem acolhedor e com uma didática de treino inteligente e com responsabilidade, os professores bem pacientes com todos, principalmente com quem é iniciante."
+    },
+    {
+      "nome": "William M.",
+      "texto": "Amo cada segundo que estou lá! Ambiente maravilhoso! Recomendo demais para quem quer treinar. Obrigado por cada ensinamento, Mestre Hettore."
+    }
+  ],
+  "cta": {
+    "titulo": "Desistir não é uma opção.<br>Começar é agora.",
+    "texto": "Agende sua aula experimental no CT Tornado e treine em um lugar onde cada aluno é acompanhado de perto."
+  },
+  "rodape_texto": "Centro de Treinamento Tornado Muay Thai Team: Muay Thai, Boxe, Jiu-Jitsu e Funcional em São Vicente/SP."
+}

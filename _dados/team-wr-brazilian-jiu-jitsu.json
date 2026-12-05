@@ -1,0 +1,91 @@
+{
+  "slug": "team-wr-brazilian-jiu-jitsu",
+  "nivel": 2,
+  "nome": "Team WR Brazilian Jiu-Jitsu",
+  "nome_curto": "Team WR",
+  "titulo_seo": "Jiu-Jitsu, MMA e Muay Thai no Centro de São Vicente",
+  "meta_descricao": "Team WR Brazilian Jiu-Jitsu (Team William Ramos): jiu-jitsu adulto e kids, No-Gi, MMA e Muay Thai na Rua Ipiranga, 268, Centro de São Vicente/SP.",
+  "logo": null,
+  "marca_texto": ["Team WR", "Brazilian Jiu-Jitsu"],
+  "cores": {"primary": "#D81F26", "bright": "#FF4A50", "dark": "#9C1218", "tema": "claro", "footer_bg": "#0D0D0F", "band": "#111214"},
+  "telefone": "(13) 99171-0145",
+  "whatsapp": "5513991710145",
+  "instagram": "teamwrbjj",
+  "endereco": "R. Ipiranga, 268 – sala 2 – Centro",
+  "cidade": "São Vicente/SP",
+  "cep": "11310-421",
+  "maps_query": "TEAM WR BRAZILIAN JIU-JITSU, R. Ipiranga, 268 - Centro, São Vicente - SP",
+  "nota": "5,0",
+  "avaliacoes": 102,
+  "msg_padrao": "Olá! Vi o site e quero agendar uma aula experimental na Team WR.",
+  "aceita": ["Wellhub (Gympass)", "TotalPass", "Gurupass"],
+  "hero": {
+    "imagem": "g5.jpg",
+    "titulo": "Disciplina. Respeito. <span class=\"hl\">Foco.</span>",
+    "subtitulo": "Jiu-jitsu, MMA e Muay Thai no Centro de São Vicente, com o Professor William Ramos, faixa preta, e uma equipe que forma um verdadeiro time.",
+    "cta": "Agende sua aula experimental"
+  },
+  "selos": ["102 avaliações nota 5,0", "Turmas adulto e kids", "Aceita Wellhub, TotalPass e Gurupass"],
+  "stats": [
+    {"valor": 5.0, "decimais": 1, "rotulo": "nota no Google"},
+    {"valor": 102, "rotulo": "avaliações no Google"},
+    {"valor": 5, "rotulo": "modalidades e turmas"}
+  ],
+  "textos": {
+    "modalidades_titulo": "Treino para <em>cada objetivo</em>",
+    "modalidades_sub": "Do jiu-jitsu tradicional ao MMA, com turmas para adultos e crianças.",
+    "equipe_titulo": "Quem lidera <em>o time</em>",
+    "galeria_titulo": "Por dentro <em>da Team WR</em>",
+    "beneficios_titulo": "Os pilares <em>da equipe</em>"
+  },
+  "sobre": {
+    "eyebrow": "Sobre a Team WR",
+    "titulo": "Mais que alunos, <em style=\"font-style:normal;color:var(--link)\">uma família</em>",
+    "texto": [
+      "A Team WR (Team William Ramos) é uma academia de jiu-jitsu no Centro de São Vicente, com tatame amplo, boa localização e um ambiente que os alunos descrevem como o mais familiar da cidade.",
+      "Disciplina e respeito mútuo são exigidos em cada treino, com metodologia de ensino detalhista que faz o jiu-jitsu de cada aluno evoluir de verdade."
+    ],
+    "imagem": "g8-prof.jpg",
+    "imagem_alt": "Professor William Ramos, faixa preta, diante do logo da Team William Ramos",
+    "badge_valor": "102",
+    "badge_texto": "avaliações 5,0",
+    "itens": [
+      {"t": "Aulas para crianças autistas", "d": "Turmas pensadas com paciência e cuidado para cada criança."},
+      {"t": "Jiu-jitsu com e sem kimono", "d": "Treinos de Gi e No-Gi para uma formação completa."},
+      {"t": "Academia certificada", "d": "Professor faixa preta com certificações expostas na academia."}
+    ]
+  },
+  "beneficios": [
+    {"t": "Disciplina", "icone": "target"},
+    {"t": "Respeito", "icone": "heart"},
+    {"t": "Foco", "icone": "brain"},
+    {"t": "Evolução técnica", "icone": "bolt"}
+  ],
+  "modalidades": [
+    {"nome": "Jiu-Jitsu Adulto", "icone": "belt", "tag": "Especialidade", "desc": "Técnica, detalhe e disciplina para evoluir do primeiro treino às faixas mais altas."},
+    {"nome": "Jiu-Jitsu Kids", "icone": "kids", "desc": "Turmas infantis com muita paciência e cuidado, incluindo aulas para crianças autistas."},
+    {"nome": "Jiu-Jitsu No-Gi", "icone": "target", "desc": "Treino sem kimono, mais dinâmico, para ampliar o repertório no solo."},
+    {"nome": "MMA", "icone": "cage", "desc": "Artes marciais mistas para quem quer treinar em pé e no chão."},
+    {"nome": "Muay Thai", "icone": "kick", "desc": "Treino em pé com mestres pacientes e atenciosos, focado no desenvolvimento físico e técnico."}
+  ],
+  "equipe": [
+    {"nome": "William Ramos", "cargo": "Professor · Faixa preta", "desc": "Fundador da Team William Ramos. Faixa preta certificada, reconhecido pelos alunos como técnico, detalhista e dedicado.", "foto": "g14.jpg"}
+  ],
+  "galeria": [
+    {"img": "g5.jpg", "legenda": "Equipe Team WR no tatame"},
+    {"img": "g3.jpg", "legenda": "Treino técnico de guarda"},
+    {"img": "g8-cert.jpg", "legenda": "Certificado de faixa preta"},
+    {"img": "g8-prof.jpg", "legenda": "Professor William Ramos"},
+    {"img": "g14.jpg", "legenda": "Tatame da Team WR"}
+  ],
+  "depoimentos": [
+    {"nome": "Raphael S.", "texto": "Rodei todas as academias de SV e encontrei a mais familiar e melhor ambiente de todas. Mestre qualificado e com metodologia de ensino fenomenal."},
+    {"nome": "André L.", "texto": "Excelente profissional. Muito técnico e detalhista. Tenho orgulho em fazer parte desta equipe, meu jiu-jitsu evoluiu absurdamente."},
+    {"nome": "Carla P.", "texto": "Academia de boa localização e estrutura, o professor tem muita paciência e cuidado para ensinar as crianças. Minha filha está amando as aulas."},
+    {"nome": "Gilmar S.", "texto": "Excelente ambiente, o mestre é comprometido com o aprendizado e bem-estar dos alunos, disciplina e respeito mútuo é muito exigido. Recomendo."},
+    {"nome": "Marco R.", "texto": "A oportunidade de ter mestres tão bons, didáticos e dedicados quanto William e Vasquez do Muay Thai é fortemente gratificante."},
+    {"nome": "Leandro F.", "texto": "Ótimo professor e profissional! Academia muito bem localizada e com um excelente espaço! Super recomendo para quem gosta e pratica o jiu-jitsu!"}
+  ],
+  "cta": {"titulo": "Entre para o time<br>Team WR", "texto": "Agende sua aula experimental e treine na academia de jiu-jitsu com 102 avaliações nota 5,0 no Google."},
+  "rodape_texto": "Team William Ramos Brazilian Jiu-Jitsu: jiu-jitsu adulto e kids, No-Gi, MMA e Muay Thai no Centro de São Vicente/SP."
+}
