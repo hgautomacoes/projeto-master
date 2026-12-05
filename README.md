@@ -19,3 +19,6 @@ python3 _templates/academia-luta/build.py _dados/<pasta>.json --fotos <pasta-com
 ```
 
 O nível de robustez (1 a 3), a paleta da marca e todas as seções saem do JSON. Seção sem dado real não é renderizada.
+
+### Logo
+Todo site leva a logo no topo e no rodapé. O método de busca e tratamento (ampliação 4K por IA e PNG sem fundo) está em [`_ferramentas/LOGO.md`](_ferramentas/LOGO.md). Os masters 4K ficam em `_logos/`.

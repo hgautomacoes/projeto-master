@@ -55,8 +55,10 @@ p{margin:0 0 1em}
 .header .container{display:flex;align-items:center;justify-content:space-between;gap:18px}
 .header.scrolled{background:{{ 'rgba(10,10,12,.92)' if c.dark_theme else 'rgba(255,255,255,.94)' }};backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:10px 0;box-shadow:0 10px 30px -18px rgba(0,0,0,.45)}
 .brand{display:flex;align-items:center;gap:12px;min-width:0}
-.brand img{height:52px;width:auto;transition:height .35s ease}
-.header.scrolled .brand img{height:42px}
+.brand img{height:76px;width:auto;object-fit:contain;transition:height .35s ease;filter:drop-shadow(0 2px 6px rgba(0,0,0,.25))}
+.header.scrolled .brand img{height:56px}
+.footer .brand img.footer-logo{height:48px;width:auto;filter:none}
+@media (max-width:760px){.brand img{height:56px}.header.scrolled .brand img{height:46px}}
 .brand-text{font-family:var(--font-head);text-transform:uppercase;line-height:1;color:#fff;transition:color .35s}
 .brand-text b{display:block;font-size:1.45rem;letter-spacing:.04em}
 .brand-text small{display:block;font-size:.72rem;letter-spacing:.28em;opacity:.85;margin-top:3px}
