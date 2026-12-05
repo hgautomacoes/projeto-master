@@ -25,8 +25,8 @@
 <header class="header" id="topo">
   <div class="container">
     <a href="{{ 'index.html' if d.nivel == 3 else '#inicio' }}" class="brand" aria-label="{{ d.nome }}">
-      {%- if d.logo %}<img src="img/{{ d.logo }}" alt="Logo {{ d.nome }}">{% endif %}
-      {%- if d.marca_texto %}<span class="brand-text"><b>{{ d.marca_texto[0] }}</b>{% if d.marca_texto[1] %}<small>{{ d.marca_texto[1] }}</small>{% endif %}</span>{% endif %}
+      {%- if d.logo %}<img src="img/{{ d.logo }}" alt="Logo {{ d.nome }}" width="56" height="56">{% endif %}
+      {%- if d.marca_texto and (not d.logo or d.logo_com_texto) %}<span class="brand-text"><b>{{ d.marca_texto[0] }}</b>{% if d.marca_texto[1] %}<small>{{ d.marca_texto[1] }}</small>{% endif %}</span>{% endif %}
     </a>
     <nav class="nav" aria-label="Menu principal">
       {%- for item in nav %}<a href="{{ item.href }}"{% if item.active %} class="active"{% endif %}>{{ item.label }}</a>{% endfor %}
@@ -311,7 +311,7 @@
     <div class="footer-grid">
       <div>
         <a href="{{ 'index.html' if d.nivel == 3 else '#inicio' }}" class="brand" style="margin-bottom:14px">
-          {%- if d.logo %}<img src="img/{{ d.logo }}" alt="Logo {{ d.nome }}" style="height:56px">{% endif %}
+          {%- if d.logo %}<img class="footer-logo" src="img/{{ d.logo }}" alt="Logo {{ d.nome }}" width="48" height="48" loading="lazy">{% endif %}
           {%- if d.marca_texto %}<span class="brand-text"><b>{{ d.marca_texto[0] }}</b>{% if d.marca_texto[1] %}<small>{{ d.marca_texto[1] }}</small>{% endif %}</span>{% endif %}
         </a>
         <p style="font-size:.93rem;max-width:360px">{{ d.rodape_texto }}</p>

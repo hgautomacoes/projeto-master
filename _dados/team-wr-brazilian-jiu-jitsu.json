@@ -5,7 +5,7 @@
   "nome_curto": "Team WR",
   "titulo_seo": "Jiu-Jitsu, MMA e Muay Thai no Centro de São Vicente",
   "meta_descricao": "Team WR Brazilian Jiu-Jitsu (Team William Ramos): jiu-jitsu adulto e kids, No-Gi, MMA e Muay Thai na Rua Ipiranga, 268, Centro de São Vicente/SP.",
-  "logo": null,
+  "logo": "logo-team-wr-brazilian-jiu-jitsu.png",
   "marca_texto": ["Team WR", "Brazilian Jiu-Jitsu"],
   "cores": {"primary": "#D81F26", "bright": "#FF4A50", "dark": "#9C1218", "tema": "claro", "footer_bg": "#0D0D0F", "band": "#111214"},
   "telefone": "(13) 99171-0145",
