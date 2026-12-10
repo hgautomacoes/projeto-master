@@ -1,0 +1,95 @@
+{
+  "slug": "pousada-vitoria",
+  "tipo": "pousada",
+  "nome": "Pousada Vitória",
+  "titulo_seo": "Pousada familiar a 50 metros da praia, na Guilhermina, em Praia Grande",
+  "meta_descricao": "Pousada Vitória: ambiente familiar a cerca de 50 metros da praia, na Guilhermina, em Praia Grande. Quartos com banheiro privativo, TV, frigobar e Wi-Fi. Reserve direto pelo WhatsApp.",
+  "logo": "logo-pousada-vitoria.png",
+  "logo_chip": false,
+  "cores": {
+    "primary": "#24345A"
+  },
+  "telefone": "(13) 99158-7500",
+  "whatsapp": "5513991587500",
+  "endereco": "R. Haiti, 132 – Guilhermina",
+  "cidade": "Praia Grande/SP",
+  "cep": "11702-050",
+  "maps_query": "Pousada Vitória, R. Haiti, 132 - Guilhermina, Praia Grande - SP",
+  "nota": "4,4",
+  "avaliacoes": 155,
+  "estrelas": 3,
+  "msg_padrao": "Olá! Vi o site da Pousada Vitória e gostaria de consultar disponibilidade.",
+  "hero": {
+    "layout": "split",
+    "imagem": "c8.jpg",
+    "imagem2": "c19.jpg",
+    "eyebrow": "Ambiente familiar · Guilhermina, Praia Grande/SP",
+    "titulo": "A praia <em>na esquina</em>, com cara de casa",
+    "subtitulo": "Pousada familiar a cerca de 50 metros do mar, numa rua tranquila da Guilhermina, com padaria, mercado e restaurantes a poucos passos. Dá para fazer tudo a pé."
+  },
+  "comodidades": [
+    {"icone": "praia", "titulo": "50 m da praia", "texto": "a praia é na esquina"},
+    {"icone": "tv", "titulo": "TV a cabo", "texto": "em todos os quartos"},
+    {"icone": "frigobar", "titulo": "Frigobar", "texto": "e ventilador de teto"},
+    {"icone": "wifi", "titulo": "Wi-Fi", "texto": "disponível"},
+    {"icone": "seguranca", "titulo": "Segurança", "texto": "câmeras e rua tranquila"}
+  ],
+  "quartos": [
+    {
+      "nome": "Quarto Casal",
+      "img": "c19.jpg",
+      "hospedes": 2,
+      "camas": "1 cama de casal",
+      "itens": ["Banheiro privativo", "TV a cabo", "Frigobar", "Ventilador de teto"],
+      "preco": null
+    },
+    {
+      "nome": "Quarto Família",
+      "img": "c10.jpg",
+      "hospedes": 4,
+      "camas": "1 cama de casal e 1 beliche",
+      "itens": ["Banheiro privativo", "TV a cabo", "Frigobar", "Ventilador de teto"],
+      "preco": null,
+      "selo": "Ideal para famílias"
+    }
+  ],
+  "preco_nota": "Valores e disponibilidade sob consulta. Escolha o quarto, informe as datas e o número de hóspedes, e a confirmação chega pelo WhatsApp.",
+  "sobre": {
+    "kicker": "Sobre a Vitória",
+    "titulo": "Simples, limpa e <em>pertinho de tudo</em>",
+    "texto": [
+      "A Pousada Vitória fica na Rua Haiti, na Guilhermina, um dos bairros mais tranquilos de Praia Grande, a cerca de 50 metros da praia. Padaria, mercado, farmácia e restaurante ficam a poucos passos, então o carro pode ficar parado durante toda a estadia.",
+      "Os quartos têm banheiro privativo, TV a cabo, frigobar e ventilador de teto, com opções para casal e para família com beliche. Na área comum há mesa para refeições e micro-ondas. Os hóspedes destacam a limpeza, o clima familiar e a recepção atenciosa do Luiz, o proprietário."
+    ],
+    "imagem": "c3.jpg",
+    "imagem_alt": "Área comum da Pousada Vitória",
+    "itens": [
+      "Rua tranquila e silenciosa",
+      "Área comum com micro-ondas",
+      "Câmeras de segurança",
+      "Tudo a pé"
+    ]
+  },
+  "galeria": [
+    {"img": "c3.jpg", "alt": "Área comum com mesa"},
+    {"img": "c6.jpg", "alt": "Quarto casal"},
+    {"img": "c14.jpg", "alt": "Quarto família com beliche"},
+    {"img": "c12.jpg", "alt": "Área comum"},
+    {"img": "c5.jpg", "alt": "Quarto"},
+    {"img": "c11.jpg", "alt": "Quarto com frigobar"},
+    {"img": "c20.jpg", "alt": "Quarto casal"},
+    {"img": "c1.jpg", "alt": "Quarto com beliche"},
+    {"img": "c34.jpg", "alt": "Praia da Guilhermina"}
+  ],
+  "depoimentos": [
+    {"nome": "Fernanda V.", "texto": "Melhor férias! Pegamos pra ficar 3 dias, porém acabamos estendendo mais um pouco. Lugar agradável, parece que estávamos em casa. O Luiz, dono da pousada, é super atencioso. Pertinho da praia, padaria, restaurantes e mercado, dá pra fazer tudo a pé."},
+    {"nome": "Marcos P.", "texto": "Local super agradável com preço justo, quarto super limpo e organizado, atende bem pra quem pretende passar um final de semana ou uma temporada. A localização é excelente, apenas uns 50 metros da praia! Local super tranquilo."},
+    {"nome": "Akemi S.", "texto": "Fomos recebidos pelo dono da pousada, que é super gente fina. A praia é na esquina. Camas para casal e beliche, banheiro privativo, frigobar, ventilador de teto e TV. O bairro é super tranquilo, ótimo para dormir. Super recomendo!"},
+    {"nome": "Daiane S.", "texto": "Ambiente família, lugar limpo, organizado e próximo da praia, padaria, mercado e restaurante. Fomos bem recebidos pelo dono, super solícito. Com toda certeza voltaremos."}
+  ],
+  "localizacao_texto": "Na Guilhermina, a cerca de 50 metros da praia, com padaria, mercado, farmácia e restaurantes a poucos passos.",
+  "textos": {
+    "cta_titulo": "Praia Grande te espera, <em>com a praia na esquina</em>"
+  },
+  "cta_imagem": "c34.jpg"
+}
