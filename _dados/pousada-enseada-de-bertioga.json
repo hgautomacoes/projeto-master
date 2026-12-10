@@ -1,0 +1,80 @@
+{
+  "slug": "pousada-enseada-de-bertioga",
+  "tipo": "pousada",
+  "nome": "Pousada Enseada de Bertioga",
+  "titulo_seo": "Pousada a um quarteirão da Praia da Enseada, em Bertioga",
+  "meta_descricao": "Pousada Enseada de Bertioga: pousada familiar a cerca de 70 metros da Praia da Enseada, com quartos com ar-condicionado, TV e frigobar, estacionamento no local e atendimento dos proprietários. Reserve direto pelo WhatsApp.",
+  "logo": "logo-pousada-enseada-de-bertioga.png",
+  "logo_chip": true,
+  "cores": {
+    "primary": "#1F4FA0"
+  },
+  "telefone": "(11) 97237-6377",
+  "whatsapp": "5511972376377",
+  "endereco": "R. Gabriel Garcês, 167 – Vila Clais",
+  "cidade": "Bertioga/SP",
+  "cep": "11250-225",
+  "maps_query": "Pousada Enseada De Bertioga, R. Gabriel Garcês, 167 - Vila Clais, Bertioga - SP",
+  "nota": "4,6",
+  "avaliacoes": 326,
+  "estrelas": 3,
+  "msg_padrao": "Olá! Vi o site da Pousada Enseada de Bertioga e gostaria de consultar disponibilidade.",
+  "hero": {
+    "imagem": "c16.jpg",
+    "eyebrow": "Praia da Enseada · Bertioga/SP",
+    "titulo": "A praia a um quarteirão, <em>o sossego a noite toda</em>",
+    "subtitulo": "Pousada familiar a cerca de 70 metros da Praia da Enseada, com quartos confortáveis, estacionamento no local e o atendimento atencioso do José Carlos e da Cristina."
+  },
+  "comodidades": [
+    {"icone": "praia", "titulo": "Perto da praia", "texto": "cerca de 70 m da Enseada"},
+    {"icone": "ar", "titulo": "Ar-condicionado", "texto": "nos quartos"},
+    {"icone": "frigobar", "titulo": "Frigobar e TV", "texto": "em todos os quartos"},
+    {"icone": "estacionamento", "titulo": "Estacionamento", "texto": "no próprio local"},
+    {"icone": "cozinha", "titulo": "Micro-ondas", "texto": "disponível em todos os andares"},
+    {"icone": "wifi", "titulo": "Wi-Fi grátis", "texto": "em toda a pousada"}
+  ],
+  "quartos": [
+    {"nome": "Quarto Casal", "img": "c17.jpg", "hospedes": 2, "camas": "1 cama de casal", "itens": ["Ar-condicionado", "TV", "Frigobar", "Banheiro privativo"], "preco": null},
+    {"nome": "Quarto Triplo", "img": "c19.jpg", "hospedes": 3, "camas": "1 cama de casal e 1 de solteiro", "itens": ["Ar-condicionado", "TV", "Frigobar", "Banheiro privativo"], "preco": null},
+    {"nome": "Quarto Família", "img": "c9.jpg", "hospedes": 4, "camas": "beliches", "itens": ["Ideal para famílias", "TV", "Frigobar", "Banheiro privativo"], "preco": null, "selo": "Famílias"}
+  ],
+  "preco_nota": "Valores e disponibilidade sob consulta. Escolha o quarto, informe as datas e o número de hóspedes, e a confirmação chega pelo WhatsApp.",
+  "sobre": {
+    "kicker": "Sobre a Enseada de Bertioga",
+    "titulo": "Clima de casa, <em>a passos do mar</em>",
+    "texto": [
+      "A Pousada Enseada de Bertioga fica na Rua Gabriel Garcês, na Vila Clais, a apenas um quarteirão da Praia da Enseada e a cerca de 10 minutos a pé do centro, com restaurantes, padaria e mercado por perto.",
+      "A pousada é comandada pelo José Carlos e pela Cristina, que recebem cada hóspede com atenção e cuidado. Os quartos têm ar-condicionado, TV, frigobar e ótimos colchões, há estacionamento no local e micro-ondas em todos os andares. Os hóspedes destacam a limpeza, a segurança e o ambiente familiar, ideal para quem viaja com crianças."
+    ],
+    "imagem": "c37.jpg",
+    "imagem_alt": "Fachada da Pousada Enseada de Bertioga",
+    "itens": [
+      "Um quarteirão da praia",
+      "Atendimento dos proprietários",
+      "Ambiente seguro e familiar",
+      "Estacionamento no local"
+    ]
+  },
+  "galeria": [
+    {"img": "c13.jpg", "alt": "Praia da Enseada"},
+    {"img": "c17.jpg", "alt": "Quarto casal"},
+    {"img": "c18.jpg", "alt": "Fachada e estacionamento"},
+    {"img": "c45.jpg", "alt": "Mar de Bertioga"},
+    {"img": "c11.jpg", "alt": "Área comum"},
+    {"img": "c3.jpg", "alt": "Cantinho das plantas"},
+    {"img": "c19.jpg", "alt": "Quarto triplo"},
+    {"img": "c33.jpg", "alt": "Orla da Enseada"},
+    {"img": "c43.jpg", "alt": "Praia em Bertioga"}
+  ],
+  "depoimentos": [
+    {"nome": "Jorge Luis N.", "texto": "Excelente pousada, nota 10! Tenho negócios em Bertioga, então estou sempre na cidade. Depois que conheci essa pousada, minha estada tem sido somente lá! Ótimos quartos, com ar-condicionado, TV, frigobar, micro-ondas e ótimos colchões!"},
+    {"nome": "Bianca M.", "texto": "Pousada maravilhosa. Fomos muito bem acolhidas e atendidas pela Cris e pelo Zé Carlos! É um lugar super familiar e aconchegante. Fica apenas a um quarteirão da praia e cerca de 10 minutos do centro a pé. Voltaremos com certeza!"},
+    {"nome": "Persianas Florenza", "texto": "José Carlos e Cristina são super atenciosos e se preocupam com a estadia de todos. Lugar super seguro e limpo para curtir com a família, principalmente com crianças. Próximo à praia e com estacionamento no local. Super indico."},
+    {"nome": "Karina A.", "texto": "Fui à praia no começo desse ano com minha mãe e irmã, e que pousada maravilhosa! Tudo foi bem explicado e o pessoal da recepção nos atendeu bem, deu até dicas de lugares para comprar marmitex e lanches de qualidade. Não me arrependo nem um pouco."}
+  ],
+  "localizacao_texto": "Na Vila Clais, a um quarteirão da Praia da Enseada e a cerca de 10 minutos a pé do centro de Bertioga, com restaurantes, padaria e mercado por perto.",
+  "textos": {
+    "cta_titulo": "Bertioga te espera, <em>com a praia logo ali</em>"
+  },
+  "cta_imagem": "c45.jpg"
+}
