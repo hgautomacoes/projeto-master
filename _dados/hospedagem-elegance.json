@@ -1,0 +1,85 @@
+{
+  "slug": "hospedagem-elegance",
+  "tipo": "hospedagem",
+  "nome": "Hospedagem Elegance",
+  "titulo_seo": "Pousada beira-mar com piscina no Centro de Itanhaém",
+  "meta_descricao": "Hospedagem Elegance (Pousada Elegance Beira Mar): pousada de frente para o mar em Itanhaém, com piscina, terraço com vista para a praia, café da manhã e suítes com ar-condicionado. Reserve direto pelo WhatsApp.",
+  "logo": "logo-hospedagem-elegance.png",
+  "logo_chip": false,
+  "cores": {
+    "primary": "#0A8FA8"
+  },
+  "telefone": "(13) 99662-3243",
+  "whatsapp": "5513996623243",
+  "instagram": "pousada_elegance",
+  "endereco": "Av. Pres. Vargas, 1001 – Centro",
+  "cidade": "Itanhaém/SP",
+  "cep": "11740-000",
+  "maps_query": "Hospedagem Elegance, Av. Pres. Vargas, 1001 - Centro, Itanhaém - SP",
+  "nota": "4,3",
+  "avaliacoes": 341,
+  "estrelas": 3,
+  "checkin": "14h",
+  "checkout": "11h",
+  "msg_padrao": "Olá! Vi o site da Hospedagem Elegance e gostaria de consultar disponibilidade.",
+  "hero": {
+    "imagem": "c3.jpg",
+    "eyebrow": "Beira-mar · Centro de Itanhaém/SP",
+    "titulo": "Piscina, terraço e <em>o mar de Itanhaém</em> logo à frente",
+    "subtitulo": "Pousada familiar de frente para a praia, com piscina, terraço com vista para o mar, café da manhã e suítes com ar-condicionado, a poucos passos do centro."
+  },
+  "comodidades": [
+    {"icone": "praia", "titulo": "Beira-mar", "texto": "de frente para a praia"},
+    {"icone": "piscina", "titulo": "Piscina", "texto": "com vista para o mar"},
+    {"icone": "cafe", "titulo": "Café da manhã", "texto": "em estilo buffet"},
+    {"icone": "ar", "titulo": "Ar-condicionado", "texto": "e TV de tela plana"},
+    {"icone": "wifi", "titulo": "Wi-Fi grátis", "texto": "em toda a pousada"},
+    {"icone": "recepcao", "titulo": "Recepção 24h", "texto": "atendimento da família"}
+  ],
+  "quartos": [
+    {"nome": "Suíte Júnior", "img": "r1.jpg", "hospedes": 2, "camas": "1 cama de casal", "itens": ["Ar-condicionado", "TV de tela plana", "Banheiro privativo"], "preco": 251},
+    {"nome": "Suíte Standard", "img": "r2.jpg", "hospedes": 2, "camas": "1 cama de casal", "itens": ["18 m²", "Ar-condicionado", "Frigobar", "TV de tela plana"], "preco": 405},
+    {"nome": "Suíte de 1 Quarto", "img": "r4.jpg", "hospedes": 3, "camas": "1 cama de casal e 1 de solteiro", "itens": ["18 m²", "Ar-condicionado", "Frigobar", "TV de tela plana"], "preco": 585},
+    {"nome": "Suíte Deluxe Vista Mar", "img": "r3.jpg", "hospedes": 2, "camas": "1 cama de casal grande", "itens": ["Vista para o mar", "Ar-condicionado", "Frigobar", "TV de tela plana"], "preco": 617, "selo": "Vista para o mar"},
+    {"nome": "Suíte Família", "img": "r5.jpg", "hospedes": 4, "camas": "1 cama de casal extragrande e 1 beliche", "itens": ["18 m²", "Ar-condicionado", "Frigobar", "TV de tela plana"], "preco": 630, "selo": "Ideal para famílias"}
+  ],
+  "preco_nota": "Tarifas de referência para 2 adultos, pesquisadas em dezembro/2026 em canais de reserva online. Crianças a partir de 4 anos pagam como adulto. O valor final é confirmado pelo WhatsApp.",
+  "sobre": {
+    "kicker": "Sobre a Elegance",
+    "titulo": "Administração familiar, <em>vista para o mar</em>",
+    "texto": [
+      "A Hospedagem Elegance, também conhecida como Pousada Elegance Beira Mar, fica na Avenida Presidente Vargas, no Centro de Itanhaém, de frente para a praia e perto de restaurantes, bares e do centrinho da cidade. Dá para fazer tudo a pé.",
+      "A pousada tem piscina ao ar livre, terraço com espreguiçadeiras e vista para o mar, salão de café da manhã e suítes com ar-condicionado e TV de tela plana. A administração é familiar, e os hóspedes destacam a hospitalidade do Sr. Carlos e da família, a limpeza e a localização."
+    ],
+    "imagem": "c0.jpg",
+    "imagem_alt": "Terraço da Hospedagem Elegance",
+    "itens": [
+      "De frente para a praia",
+      "Piscina e terraço",
+      "Recepção 24 horas",
+      "Estacionamento privativo"
+    ]
+  },
+  "galeria": [
+    {"img": "c14.jpg", "alt": "Piscina com vista para o mar"},
+    {"img": "c12.jpg", "alt": "Piscina iluminada à noite"},
+    {"img": "c9.jpg", "alt": "Café da manhã"},
+    {"img": "c24.jpg", "alt": "Suíte"},
+    {"img": "c6.jpg", "alt": "Piscina e deck"},
+    {"img": "c26.jpg", "alt": "Vista da praia de Itanhaém"},
+    {"img": "c19.jpg", "alt": "Salão do café da manhã"},
+    {"img": "c13.jpg", "alt": "Suíte"},
+    {"img": "c8.jpg", "alt": "Varanda com vista para o mar"}
+  ],
+  "depoimentos": [
+    {"nome": "Andressa D.", "texto": "Tivemos uma experiência muito agradável. O anfitrião, Sr. Carlos, e toda a sua família são extremamente hospitaleiros, nos fizeram sentir em casa desde o início. Tudo limpo, organizado e tranquilo. A localização é excelente, bem próxima ao centro."},
+    {"nome": "Claudio", "texto": "Localização incrível, pousada limpa e agradável e atendimento simpático. Os quartos são limpos, com ar-condicionado novo e camas confortáveis, e a piscina é grande e muito limpa."},
+    {"nome": "Edson P.", "texto": "Excelente pousada, ambiente bem familiar, tudo muito limpo e bem decorado. Área de descanso com vista pro mar, piscina. Excelente recepção e atendimento. Recomendo."},
+    {"nome": "Sandra S.", "texto": "Os anfitriões são educados e prestativos. O Sr. Carlos é uma simpatia. Fui eu e minha filha durante a semana e no fim de semana meu marido se juntou a nós. Todos adoramos. Super recomendo!"}
+  ],
+  "localizacao_texto": "No Centro de Itanhaém, de frente para a praia, com restaurantes, bares e o centrinho da cidade a poucos passos.",
+  "textos": {
+    "cta_titulo": "Itanhaém te espera, <em>de frente para o mar</em>"
+  },
+  "cta_imagem": "c25.jpg"
+}
