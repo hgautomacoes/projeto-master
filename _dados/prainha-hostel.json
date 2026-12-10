@@ -1,0 +1,183 @@
+{
+  "slug": "prainha-hostel",
+  "tipo": "hostel",
+  "nome": "Prainha Hostel",
+  "titulo_seo": "Hostel pé na areia com bar e restaurante, em Itanhaém",
+  "meta_descricao": "Prainha Hostel, Bar e Restaurante: hospedagem pé na areia na Praia dos Pescadores, em Itanhaém, com quartos com ar-condicionado, vista para o mar, café da manhã, restaurante e pets bem-vindos. Reserve direto pelo WhatsApp.",
+  "logo": "logo-prainha-hostel.png",
+  "logo_chip": false,
+  "cores": {
+    "primary": "#C98A00"
+  },
+  "telefone": "(13) 99774-1266",
+  "whatsapp": "5513997741266",
+  "endereco": "Av. Padre Anchieta, 283 – Praia dos Pescadores",
+  "cidade": "Itanhaém/SP",
+  "cep": "11740-000",
+  "maps_query": "Prainha Hostel Bar e Restaurante, Av. Padre Anchieta, 283 - Itanhaém - SP",
+  "nota": "4,7",
+  "avaliacoes": 104,
+  "estrelas": 3,
+  "checkin": "13h30",
+  "checkout": "12h",
+  "msg_padrao": "Olá! Vi o site do Prainha Hostel e gostaria de consultar disponibilidade.",
+  "hero": {
+    "imagem": "c7.jpg",
+    "eyebrow": "Pé na areia · Itanhaém/SP",
+    "titulo": "Pé na areia, <em>comida da Dona Lia</em> e o mar de Itanhaém",
+    "subtitulo": "Hostel, bar e restaurante de frente para a praia, com quartos com ar-condicionado e vista para o mar, café da manhã caprichado e pets bem-vindos."
+  },
+  "comodidades": [
+    {
+      "icone": "praia",
+      "titulo": "Pé na areia",
+      "texto": "de frente para o mar"
+    },
+    {
+      "icone": "restaurante",
+      "titulo": "Bar e restaurante",
+      "texto": "comida caseira"
+    },
+    {
+      "icone": "cafe",
+      "titulo": "Café da manhã",
+      "texto": "avaliado como excepcional"
+    },
+    {
+      "icone": "ar",
+      "titulo": "Ar-condicionado",
+      "texto": "e TV de tela plana"
+    },
+    {
+      "icone": "pet",
+      "titulo": "Pets bem-vindos",
+      "texto": "seu pet também curte"
+    },
+    {
+      "icone": "estacionamento",
+      "titulo": "Estacionamento",
+      "texto": "gratuito"
+    }
+  ],
+  "quartos": [
+    {
+      "nome": "Quarto Quádruplo Vista Mar",
+      "img": "b48.jpg",
+      "hospedes": 4,
+      "camas": "1 cama de casal grande e 1 beliche",
+      "itens": [
+        "Vista para o mar",
+        "Ar-condicionado",
+        "Banheiro privativo",
+        "TV de tela plana"
+      ],
+      "preco": 123,
+      "selo": "Vista para o mar"
+    },
+    {
+      "nome": "Quarto Quádruplo",
+      "img": "b42.jpg",
+      "hospedes": 4,
+      "camas": "1 cama de casal e 1 beliche",
+      "itens": [
+        "Vista para a serra",
+        "Ar-condicionado",
+        "Banheiro privativo",
+        "TV de tela plana"
+      ],
+      "preco": 127
+    },
+    {
+      "nome": "Quarto Família Vista Mar",
+      "img": "b65.jpg",
+      "hospedes": 6,
+      "camas": "1 cama de casal grande e 2 beliches",
+      "itens": [
+        "16 m²",
+        "Vista para o mar",
+        "Ar-condicionado",
+        "Banheiro privativo"
+      ],
+      "preco": 180,
+      "selo": "Ideal para famílias"
+    }
+  ],
+  "preco_nota": "Tarifas de referência para 2 adultos, pesquisadas em dezembro/2026 em canais de reserva online. O valor final para mais hóspedes é confirmado pelo WhatsApp.",
+  "sobre": {
+    "kicker": "Sobre o Prainha",
+    "titulo": "Simples, acolhedor e <em>com vista sem comparação</em>",
+    "texto": [
+      "O Prainha Hostel, Bar e Restaurante fica na Avenida Padre Anchieta, na Praia dos Pescadores, pé na areia e a poucos passos da Praia dos Sonhos, um dos cartões-postais de Itanhaém.",
+      "A casa é tocada pela Dona Lia, pelo filho Marcelo e pelo Mário, e tem clima de família: quartos limpos com ar-condicionado e TV, café da manhã caprichado, restaurante com comida caseira e gramado com mesas de frente para o mar. Os hóspedes destacam o acolhimento, a comida e a vista."
+    ],
+    "imagem": "c6.jpg",
+    "imagem_alt": "Fachada do Prainha Hostel",
+    "itens": [
+      "Restaurante no local",
+      "Recepção 24 horas",
+      "Aceita pets",
+      "Trilhas e praias por perto"
+    ]
+  },
+  "galeria": [
+    {
+      "img": "c31.jpg",
+      "alt": "Gramado com mesas de frente para o mar"
+    },
+    {
+      "img": "c10.jpg",
+      "alt": "Acesso direto à praia"
+    },
+    {
+      "img": "c19.jpg",
+      "alt": "Porção do restaurante"
+    },
+    {
+      "img": "b33.jpg",
+      "alt": "Quarto com beliche"
+    },
+    {
+      "img": "c13.jpg",
+      "alt": "Café da manhã com vista"
+    },
+    {
+      "img": "c61.jpg",
+      "alt": "Praia dos Pescadores"
+    },
+    {
+      "img": "c22.jpg",
+      "alt": "Prato do restaurante"
+    },
+    {
+      "img": "b63.jpg",
+      "alt": "Quarto"
+    },
+    {
+      "img": "c28.jpg",
+      "alt": "Fachada do Prainha"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Daniela S.",
+      "texto": "Lugar maravilhoso, pé na areia! A vista do lugar é fantástica. Acomodações excelentes. Ótimo café da manhã. O melhor de tudo: aceitam pets! Meu doguinho foi super mimado por todos. Para quem quer paz e tranquilidade é o lugar certo!"
+    },
+    {
+      "nome": "Karoline B.",
+      "texto": "Lugar simplesmente maravilhoso! Todos educados, atenciosos e prestativos. Quarto limpinho, bem aconchegante! Comida maravilhosa, café da manhã impecável. Com certeza voltarei mais vezes com a minha família!"
+    },
+    {
+      "nome": "Arnaldo S.",
+      "texto": "Local simples porém acolhedor! Localização melhor impossível, pé na areia. A Dona Lia é um doce de senhora, tipo mãezona mesmo. Comidinha sensacional com valor bem justo. Recomendo!"
+    },
+    {
+      "nome": "Rogerio N.",
+      "texto": "Dona Lia, Marcelo e Mário, pessoas super bacanas. Até emprestaram uma prancha de surf para meu filho de 5 anos brincar na água. Comida muito boa, atendimento nota 10."
+    }
+  ],
+  "localizacao_texto": "Na Praia dos Pescadores, pé na areia, a poucos passos da Praia dos Sonhos e das trilhas de Itanhaém.",
+  "textos": {
+    "cta_titulo": "Itanhaém te espera, <em>pé na areia</em>"
+  },
+  "cta_imagem": "c39.jpg"
+}
