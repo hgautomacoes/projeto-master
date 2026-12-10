@@ -96,7 +96,7 @@
       <h2>{{ d.textos.quartos_titulo | default('Escolha <em>o seu quarto</em>') | safe }}</h2>
       <p>{{ d.textos.quartos_sub | default('Clique em reservar, informe as datas e a quantidade de hóspedes e envie o pedido direto pelo WhatsApp.') }}</p>
     </div>
-    <div class="rooms">
+    <div class="rooms{% if d.quartos|length == 1 %} rooms-1{% elif d.quartos|length == 2 %} rooms-2{% endif %}">
       {%- for q in d.quartos %}
       <article class="room reveal-up" style="--i:{{ loop.index0 }}">
         <div class="room-img">

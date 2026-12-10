@@ -133,6 +133,9 @@ h2 em,h1 em,h1 .hl{font-style:italic;color:var(--link)}
 
 /* quartos */
 .rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.rooms-1{grid-template-columns:minmax(0,520px);justify-content:center}
+.rooms-2{grid-template-columns:repeat(2,minmax(0,460px));justify-content:center}
+@media(max-width:760px){.rooms-2{grid-template-columns:minmax(0,1fr)}}
 .room{background:var(--surface);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;border:1px solid var(--border);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
 .room:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg)}
 .room-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--bg-alt)}
