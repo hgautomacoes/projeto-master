@@ -1,0 +1,81 @@
+{
+  "slug": "pousada-ilha-das-conchas",
+  "tipo": "pousada",
+  "nome": "Pousada Ilha das Conchas",
+  "titulo_seo": "Pousada com piscina e hidromassagem perto da Praia da Enseada, no Guarujá",
+  "meta_descricao": "Pousada Ilha das Conchas: pousada com piscina, hidromassagem, café da manhã com tapioca feita na hora e suítes com ar-condicionado, a 5 minutos a pé da Praia da Enseada, no Guarujá. Reserve direto pelo WhatsApp.",
+  "logo": "logo-pousada-ilha-das-conchas.png",
+  "logo_chip": true,
+  "cores": {
+    "primary": "#1B4D6E"
+  },
+  "telefone": "(13) 99100-6569",
+  "whatsapp": "5513991006569",
+  "endereco": "R. Colômbia, 400 – Praia da Enseada",
+  "cidade": "Guarujá/SP",
+  "cep": "11440-360",
+  "maps_query": "Pousada Ilha das Conchas, R. Colômbia, 400 - Enseada, Guarujá - SP",
+  "nota": "4,8",
+  "avaliacoes": 236,
+  "estrelas": 3,
+  "checkin": "13h30",
+  "checkout": "12h",
+  "msg_padrao": "Olá! Vi o site da Pousada Ilha das Conchas e gostaria de consultar disponibilidade.",
+  "hero": {
+    "imagem": "c22.jpg",
+    "eyebrow": "Praia da Enseada · Guarujá/SP",
+    "titulo": "Piscina, hidromassagem e <em>a Enseada a 5 minutos</em>",
+    "subtitulo": "Pousada nova, limpíssima e acolhedora, com suítes com ar-condicionado, café da manhã com tapioca feita na hora e café da tarde, na rua dos melhores restaurantes da Enseada."
+  },
+  "comodidades": [
+    {"icone": "praia", "titulo": "5 min da praia", "texto": "Praia da Enseada"},
+    {"icone": "piscina", "titulo": "Piscina", "texto": "e hidromassagem"},
+    {"icone": "cafe", "titulo": "Café da manhã", "texto": "com tapioca na hora"},
+    {"icone": "ar", "titulo": "Ar-condicionado", "texto": "e smart TV"},
+    {"icone": "estacionamento", "titulo": "Estacionamento", "texto": "gratuito"},
+    {"icone": "recepcao", "titulo": "Recepção 24h", "texto": "check-in expresso"}
+  ],
+  "quartos": [
+    {"nome": "Suíte Casal", "img": "c34.jpg", "hospedes": 2, "camas": "1 cama de casal", "itens": ["Ar-condicionado", "Smart TV", "Banheiro privativo", "Cofre"], "preco": null},
+    {"nome": "Suíte com Duas Camas", "img": "c24.jpg", "hospedes": 3, "camas": "1 cama de casal e 1 de solteiro", "itens": ["Ar-condicionado", "Smart TV", "Banheiro privativo", "Cofre"], "preco": null}
+  ],
+  "preco_nota": "Valores e disponibilidade sob consulta. Escolha a suíte, informe as datas e o número de hóspedes, e a confirmação chega pelo WhatsApp.",
+  "sobre": {
+    "kicker": "Sobre a Ilha das Conchas",
+    "titulo": "Tudo novinho, limpinho <em>e com cara de casa</em>",
+    "texto": [
+      "A Pousada Ilha das Conchas fica na Rua Colômbia, na Enseada, a cerca de 5 minutos a pé da praia e na mesma rua de dois dos restaurantes mais conhecidos do bairro.",
+      "A pousada tem piscina ao ar livre com hidromassagem, jardim, estacionamento gratuito e suítes com ar-condicionado, smart TV e cofre. O café da manhã tem tapioca e omelete feitos na hora, e à tarde sempre tem bolo. Os hóspedes destacam a limpeza e a atenção do Júlio e da equipe."
+    ],
+    "imagem": "c0.jpg",
+    "imagem_alt": "Fachada da Pousada Ilha das Conchas",
+    "itens": [
+      "Piscina com hidromassagem",
+      "Café da tarde com bolo",
+      "Estacionamento grátis",
+      "Recepção 24 horas"
+    ]
+  },
+  "galeria": [
+    {"img": "c3.jpg", "alt": "Piscina e espreguiçadeiras"},
+    {"img": "c5.jpg", "alt": "Hidromassagem"},
+    {"img": "c48.jpg", "alt": "Café da manhã"},
+    {"img": "c27.jpg", "alt": "Suíte"},
+    {"img": "c13.jpg", "alt": "Drinks na beira da piscina"},
+    {"img": "c25.jpg", "alt": "Orla da Enseada"},
+    {"img": "c38.jpg", "alt": "Café da manhã servido"},
+    {"img": "c21.jpg", "alt": "Suíte casal"},
+    {"img": "c14.jpg", "alt": "Piscina"}
+  ],
+  "depoimentos": [
+    {"nome": "Aline M.", "texto": "A pousada é encantadora! Não temos absolutamente nada a reclamar. O atendimento foi impecável, a limpeza também, e o quarto estava limpo, organizado e muito confortável. O café da manhã é delicioso! Com toda certeza voltaremos."},
+    {"nome": "Beatriz B.", "texto": "A pousada é ótima, já fiquei hospedada lá duas vezes. Tudo novinho e limpinho. Tem smart TV e ótimo ar-condicionado. É bem próxima da praia da Enseada. O café da manhã é muito bom e eles deixam bolo para comer de tarde. Gostamos também da piscina."},
+    {"nome": "Aline R.", "texto": "Já fomos algumas vezes e sempre somos muito bem recebidos. O Júlio, dono da pousada, e as meninas da recepção, cozinha e limpeza são 10! Café da manhã muito bom, o melhor é a tapioca feita na hora. Estrutura e localização ótimas!"},
+    {"nome": "Matheus D.", "texto": "Lugar perfeito para descansar e muito bem localizado. O Júlio e as meninas foram sempre muito atenciosos, fazendo com que a gente se sinta em casa. A limpeza e a organização são pontos de destaque, sem contar o café da manhã."}
+  ],
+  "localizacao_texto": "Na Enseada, a cerca de 5 minutos a pé da praia, na rua de restaurantes conhecidos do bairro e perto do comércio.",
+  "textos": {
+    "cta_titulo": "A Enseada te espera, <em>com piscina e hidro</em>"
+  },
+  "cta_imagem": "c45.jpg"
+}
