@@ -1,0 +1,97 @@
+{
+  "slug": "pousada-aviacao",
+  "tipo": "pousada",
+  "nome": "Pousada Aviação",
+  "titulo_seo": "Pousada na Aviação, perto da praia, em Praia Grande",
+  "meta_descricao": "Pousada Aviação: quartos renovados, café da manhã incluso, Wi-Fi grátis, estacionamento e recepção 24 horas, a 10 minutos a pé da praia da Aviação, em Praia Grande. Reserve direto pelo WhatsApp.",
+  "logo": "logo-pousada-aviacao.png",
+  "logo_chip": false,
+  "cores": {
+    "primary": "#1F4D3A"
+  },
+  "telefone": "(13) 97826-6093",
+  "whatsapp": "5513978266093",
+  "endereco": "Av. Pres. Kennedy, 3404 – Aviação",
+  "cidade": "Praia Grande/SP",
+  "cep": "11702-485",
+  "maps_query": "Pousada Aviação, Av. Pres. Kennedy, 3404 - Aviação, Praia Grande - SP",
+  "nota": "4,3",
+  "avaliacoes": 262,
+  "estrelas": 3,
+  "checkin": "14h",
+  "checkout": "13h",
+  "msg_padrao": "Olá! Vi o site da Pousada Aviação e gostaria de consultar disponibilidade.",
+  "hero": {
+    "layout": "split",
+    "imagem": "c0.jpg",
+    "imagem2": "b3.jpg",
+    "eyebrow": "Pousada no bairro Aviação · Praia Grande/SP",
+    "titulo": "Sob nova direção, <em>de cara nova</em> para o seu verão",
+    "subtitulo": "Quartos renovados, café da manhã caprichado, estacionamento e recepção 24 horas, a poucos minutos a pé da praia da Aviação."
+  },
+  "comodidades": [
+    {"icone": "praia", "titulo": "Perto da praia", "texto": "10 min a pé da Aviação"},
+    {"icone": "cafe", "titulo": "Café da manhã", "texto": "incluso na diária"},
+    {"icone": "wifi", "titulo": "Wi-Fi grátis", "texto": "em toda a pousada"},
+    {"icone": "estacionamento", "titulo": "Estacionamento", "texto": "gratuito"},
+    {"icone": "recepcao", "titulo": "Recepção 24h", "texto": "chegue a qualquer hora"}
+  ],
+  "quartos": [
+    {
+      "nome": "Quarto Casal ou 2 Solteiros",
+      "img": "b3.jpg",
+      "hospedes": 2,
+      "camas": "1 cama de casal ou 2 de solteiro",
+      "itens": ["TV", "Frigobar", "Wi-Fi", "Banheiro privativo"],
+      "preco": 209
+    },
+    {
+      "nome": "Quarto Família",
+      "img": "c1.jpg",
+      "hospedes": 4,
+      "camas": "camas de casal e de solteiro",
+      "itens": ["TV", "Frigobar", "Wi-Fi", "Banheiro privativo"],
+      "preco": null,
+      "selo": "Ideal para famílias"
+    }
+  ],
+  "preco_nota": "Tarifa de referência para 2 adultos, pesquisada em dezembro/2026 em canais de reserva online. O Quarto Família tem valor sob consulta. O valor final é confirmado pelo WhatsApp.",
+  "sobre": {
+    "kicker": "Sobre a Aviação",
+    "titulo": "Acolhimento de casa, <em>pertinho do mar</em>",
+    "texto": [
+      "A Pousada Aviação fica na Avenida Presidente Kennedy, no bairro Aviação, a cerca de 10 minutos a pé da praia, com ponto de ônibus, mercado e posto bem ao lado.",
+      "Sob nova direção, a pousada passou por uma renovação completa: quartos claros e bem cuidados, café da manhã incluso e recepção 24 horas. Os hóspedes destacam a limpeza impecável e o carinho dos proprietários no atendimento."
+    ],
+    "imagem": "c9.jpg",
+    "imagem_alt": "Entrada da Pousada Aviação",
+    "itens": [
+      "Café da manhã incluso",
+      "Estacionamento gratuito",
+      "Recepção 24 horas",
+      "Ponto de ônibus a 2 minutos"
+    ]
+  },
+  "galeria": [
+    {"img": "c3.jpg", "alt": "Salão do café da manhã"},
+    {"img": "c5.jpg", "alt": "Bancada do café da manhã"},
+    {"img": "b4.jpg", "alt": "Quarto com camas de solteiro"},
+    {"img": "c6.jpg", "alt": "Quarto de casal"},
+    {"img": "c4.jpg", "alt": "Cantinho do café"},
+    {"img": "c7.jpg", "alt": "Quarto"},
+    {"img": "b2.jpg", "alt": "Quarto de casal"},
+    {"img": "c8.jpg", "alt": "Quarto"},
+    {"img": "b5.jpg", "alt": "Quarto família"}
+  ],
+  "depoimentos": [
+    {"nome": "Elizabeth G.", "texto": "Atendimento nota 1.000 desde a reserva. Pessoal muito prestativo e atencioso. Muito limpo, cheiroso e organizado. Super indico, preço justo. Amei o ambiente, vocês estão de parabéns!"},
+    {"nome": "Keila F.", "texto": "Pousada maravilhosa! Ambiente impecável, limpo, atendimento de primeira! Proprietários super simpáticos e solícitos. Tem café da manhã, chuveiro bem quentinho, roupas e cama cheirosas. Super recomendo!"},
+    {"nome": "Alexandre T.", "texto": "Ótimos preços, fui a trabalho. Lugar muito bem cuidado, cheiroso e arrumado, café da manhã maravilhoso. Facilita muito a entrada ser 24h."},
+    {"nome": "Adriana M.", "texto": "Adoramos a estadia! O hotel é muito acolhedor e fomos recebidos com muito carinho. O ambiente é agradável e tranquilo. Um lugar ótimo para passar momentos com a família. Com certeza voltaremos!"}
+  ],
+  "localizacao_texto": "No bairro Aviação, a cerca de 10 minutos a pé da praia, com ponto de ônibus, mercado e posto de combustível bem perto.",
+  "textos": {
+    "cta_titulo": "Praia Grande te espera, <em>com café da manhã incluso</em>"
+  },
+  "cta_imagem": "c5.jpg"
+}
