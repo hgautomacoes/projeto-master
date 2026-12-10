@@ -1,0 +1,83 @@
+{
+  "slug": "pousada-aconchego",
+  "tipo": "pousada",
+  "nome": "Pousada Aconchego",
+  "titulo_seo": "Pousada com piscina e vista para a serra em Bertioga",
+  "meta_descricao": "Pousada Aconchego: pousada com duas piscinas, bar, sinuca, café da manhã incluso e suítes com frigobar e TV, em bairro tranquilo do Maitinga, em Bertioga, perto da Praia da Enseada. Reserve direto pelo WhatsApp.",
+  "logo": "logo-pousada-aconchego.png",
+  "logo_chip": true,
+  "cores": {
+    "primary": "#2E5E4E"
+  },
+  "telefone": "(13) 99603-1689",
+  "whatsapp": "5513996031689",
+  "endereco": "R. Ítalo Fittipaldi, 32 – Maitinga",
+  "cidade": "Bertioga/SP",
+  "cep": "11251-410",
+  "maps_query": "Pousada Aconchego, R. Ítalo Fittipaldi, 32 - Maitinga, Bertioga - SP",
+  "nota": "4,4",
+  "avaliacoes": 141,
+  "estrelas": 3,
+  "checkin": "14h",
+  "checkout": "12h",
+  "msg_padrao": "Olá! Vi o site da Pousada Aconchego e gostaria de consultar disponibilidade.",
+  "hero": {
+    "imagem": "c2.jpg",
+    "eyebrow": "Piscina e vista para a serra · Bertioga/SP",
+    "titulo": "Piscina, sol e <em>clima de casa</em> em Bertioga",
+    "subtitulo": "Pousada colorida e familiar no Maitinga, com duas piscinas, bar, sinuca e café da manhã incluso, a poucos minutos da Praia da Enseada."
+  },
+  "comodidades": [
+    {"icone": "piscina", "titulo": "Duas piscinas", "texto": "adulto e infantil"},
+    {"icone": "cafe", "titulo": "Café da manhã", "texto": "incluso e caprichado"},
+    {"icone": "frigobar", "titulo": "Frigobar e TV", "texto": "em todas as suítes"},
+    {"icone": "pessoas", "titulo": "Bar e sinuca", "texto": "área de lazer"},
+    {"icone": "estacionamento", "titulo": "Estacionamento", "texto": "no local"},
+    {"icone": "pet", "titulo": "Pets", "texto": "bem-vindos"}
+  ],
+  "quartos": [
+    {"nome": "Suíte Standard", "img": "r1.jpg", "hospedes": 2, "camas": "1 cama de casal", "itens": ["Frigobar", "TV de tela plana", "Banheiro privativo", "Wi-Fi"], "preco": 260},
+    {"nome": "Suíte Família Tripla", "img": "r2.jpg", "hospedes": 3, "camas": "1 cama de casal e 1 de solteiro", "itens": ["17 m²", "Vista do jardim", "Frigobar", "TV de tela plana"], "preco": 260},
+    {"nome": "Suíte Família Vista Piscina", "img": "r3.jpg", "hospedes": 5, "camas": "casal, 2 solteiros e 1 beliche", "itens": ["17 m²", "Vista da piscina", "Ar-condicionado", "Frigobar"], "preco": 340, "selo": "Vista da piscina"},
+    {"nome": "Suíte Família com Beliche", "img": "r4.jpg", "hospedes": 4, "camas": "1 cama de casal e 1 beliche", "itens": ["16 m²", "Vista do jardim", "Frigobar", "TV de tela plana"], "preco": 420, "selo": "Ideal para famílias"}
+  ],
+  "preco_nota": "Tarifas de referência para 2 adultos, pesquisadas em dezembro/2026 em canais de reserva online. O valor final é confirmado pelo WhatsApp.",
+  "sobre": {
+    "kicker": "Sobre a Aconchego",
+    "titulo": "Colorida, tranquila <em>e cheia de lazer</em>",
+    "texto": [
+      "A Pousada Aconchego fica na Rua Ítalo Fittipaldi, no Maitinga, um bairro calmo de Bertioga, a cerca de 2 km da Praia da Enseada e com vista para a serra.",
+      "A estrutura tem duas piscinas, para adultos e crianças, bar, mesa de sinuca, pebolim, área externa com redes e suítes com frigobar e TV de tela plana. O café da manhã é incluso e bem servido, e os hóspedes destacam a limpeza e o ambiente familiar."
+    ],
+    "imagem": "c3.jpg",
+    "imagem_alt": "Área da piscina da Pousada Aconchego",
+    "itens": [
+      "Piscina adulto e infantil",
+      "Bar, sinuca e pebolim",
+      "Bairro tranquilo",
+      "Aceita pets"
+    ]
+  },
+  "galeria": [
+    {"img": "c0.jpg", "alt": "Piscina e fachada"},
+    {"img": "c44.jpg", "alt": "Piscina com guarda-sóis"},
+    {"img": "c42.jpg", "alt": "Salão de jogos"},
+    {"img": "c11.jpg", "alt": "Suíte"},
+    {"img": "c33.jpg", "alt": "Redes na área externa"},
+    {"img": "c47.jpg", "alt": "Terraço com vista para a serra"},
+    {"img": "c48.jpg", "alt": "Café da manhã"},
+    {"img": "c34.jpg", "alt": "Suíte casal"},
+    {"img": "c29.jpg", "alt": "Piscina"}
+  ],
+  "depoimentos": [
+    {"nome": "Leticia P.", "texto": "Pousada muito charmosa e aconchegante. Atendimento excelente desde a reserva até o checkout, sempre preocupados com o bem-estar dos hóspedes. Tudo limpinho, quartos muito confortáveis, roupas de cama e banho super cheirosas! Café da manhã delicioso."},
+    {"nome": "Cilene L.", "texto": "Fui com minha família, adoramos! Pousada limpinha, ambiente tranquilo e organizado. O atendimento é excelente, todos atenciosos e educados. O café da manhã, adoramos! Com variedades e tudo gostoso."},
+    {"nome": "Gustavo S.", "texto": "Gostei muito desde a recepção do proprietário até a organização do quarto. O local possui duas piscinas (para adulto e criança), bilhar e estacionamento. Café incluso e muito bem servido!"},
+    {"nome": "Elaine S.", "texto": "Excelente estadia na Pousada Aconchego! Café da manhã ótimo, quartos confortáveis e bem cuidados, piscina agradável e uma recepção muito atenciosa. Recomendo!"}
+  ],
+  "localizacao_texto": "No Maitinga, bairro tranquilo de Bertioga, a cerca de 2 km da Praia da Enseada e perto da Rio-Santos.",
+  "textos": {
+    "cta_titulo": "Bertioga te espera, <em>com piscina e café caprichado</em>"
+  },
+  "cta_imagem": "c9.jpg"
+}
