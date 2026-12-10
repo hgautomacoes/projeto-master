@@ -1,0 +1,356 @@
+{#- Template-mestre: hotéis e pousadas (HG Automações)
+    One-page: hero com barra de reserva, comodidades, cards de quartos com preço,
+    pop-up central de reserva (datas + hóspedes -> estimativa -> WhatsApp da hospedagem),
+    sobre, galeria, avaliações, localização e rodapé.
+    Toda seção só é renderizada se houver conteúdo real no JSON. -#}
+{%- import '_icons.j2' as ic -%}
+{%- set wa_base = 'https://wa.me/' ~ d.whatsapp ~ '?text=' -%}
+{%- macro wa(msg) -%}{{ wa_base }}{{ msg | urlencode }}{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>{{ d.nome }} | {{ d.titulo_seo }}</title>
+<meta name="description" content="{{ d.meta_descricao }}">
+<meta name="theme-color" content="{{ c.primary }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="header" id="topo">
+  <div class="container">
+    <a href="#inicio" class="brand" aria-label="{{ d.nome }}">
+      {%- if d.logo %}<img class="brand-logo{% if d.logo_chip %} chip{% endif %}" src="img/{{ d.logo }}" alt="Logo {{ d.nome }}">{% endif %}
+      {%- if not d.logo or d.logo_com_texto %}<span class="brand-text"><b>{{ d.marca_texto[0] if d.marca_texto else d.nome }}</b>{% if d.marca_texto and d.marca_texto[1] %}<small>{{ d.marca_texto[1] }}</small>{% endif %}</span>{% endif %}
+    </a>
+    <nav class="nav" aria-label="Menu principal">
+      {%- for item in nav %}<a href="{{ item.href }}">{{ item.label }}</a>{% endfor %}
+    </nav>
+    <button class="btn btn-primary header-cta" type="button" data-book>{{ ic.icon('calendar') }} Reservar</button>
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" data-menu-open>{{ ic.icon('menu') }}</button>
+  </div>
+</header>
+<div class="mobile-nav" data-menu>
+  <button class="close" type="button" aria-label="Fechar menu" data-menu-close>{{ ic.icon('close') }}</button>
+  {%- for item in nav %}<a href="{{ item.href }}" data-menu-close>{{ item.label }}</a>{% endfor %}
+  <button class="btn btn-primary" type="button" data-book data-menu-close>{{ ic.icon('calendar') }} Reservar agora</button>
+</div>
+
+<main>
+<section class="hero{% if d.hero.layout == 'split' %} hero-split{% endif %}" id="inicio">
+  {%- if d.hero.layout == 'split' %}
+  <div class="hero-glow" aria-hidden="true"></div>
+  {%- else %}
+  <div class="hero-bg" data-parallax style="background-image:url('img/{{ d.hero.imagem }}')"></div>
+  {%- endif %}
+  <div class="container hero-inner">
+    {%- if d.hero.layout == 'split' %}
+    <div class="hero-photos intro d3" aria-hidden="true">
+      <img class="hp1" src="img/{{ d.hero.imagem }}" alt="">
+      {%- if d.hero.imagem2 %}<img class="hp2" src="img/{{ d.hero.imagem2 }}" alt="">{% endif %}
+      {%- if d.nota %}<div class="hp-badge"><span class="stars">★★★★★</span><b>{{ d.nota }}</b><small>{{ d.avaliacoes }} avaliações no Google</small></div>{% endif %}
+    </div>
+    {%- endif %}
+    <div class="hero-content">
+      <span class="eyebrow intro d1">{{ d.hero.eyebrow }}</span>
+      <h1 class="intro d2">{{ d.hero.titulo | safe }}</h1>
+      <p class="lead intro d3">{{ d.hero.subtitulo }}</p>
+      {%- if d.nota %}
+      <div class="hero-rating intro d4"><span class="stars">★★★★★</span> <b>{{ d.nota }}</b> no Google · {{ d.avaliacoes }} avaliações{% if d.estrelas %} · Hotel {{ d.estrelas }} estrelas{% endif %}</div>
+      {%- endif %}
+    </div>
+    <form class="booking-bar intro d5" data-bar>
+      <label class="bb-field"><span>{{ ic.icon('calendar') }} Check-in</span><input type="date" name="in" required></label>
+      <label class="bb-field"><span>{{ ic.icon('calendar') }} Check-out</span><input type="date" name="out" required></label>
+      <label class="bb-field"><span>{{ ic.icon('pessoas') }} Hóspedes</span>
+        <select name="ad">{% for n in range(1, 9) %}<option value="{{ n }}"{% if n == 2 %} selected{% endif %}>{{ n }} adulto{{ 's' if n > 1 }}</option>{% endfor %}</select>
+      </label>
+      <button class="btn btn-primary" type="submit">Ver disponibilidade {{ ic.icon('arrow') }}</button>
+    </form>
+  </div>
+</section>
+
+{%- if d.comodidades %}
+<section class="amenities" id="comodidades" aria-label="Comodidades">
+  <div class="container">
+    <ul class="amenity-strip">
+      {%- for a in d.comodidades %}
+      <li class="reveal-up" style="--i:{{ loop.index0 }}"><span class="am-ico">{{ ic.icon(a.icone) }}</span><span><b>{{ a.titulo }}</b>{% if a.texto %}<small>{{ a.texto }}</small>{% endif %}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+{%- endif %}
+
+{%- if d.quartos %}
+<section class="section" id="quartos">
+  <div class="container">
+    <div class="section-head reveal-up">
+      <span class="kicker">Acomodações</span>
+      <h2>{{ d.textos.quartos_titulo | default('Escolha <em>o seu quarto</em>') | safe }}</h2>
+      <p>{{ d.textos.quartos_sub | default('Clique em reservar, informe as datas e a quantidade de hóspedes e envie o pedido direto pelo WhatsApp.') }}</p>
+    </div>
+    <div class="rooms">
+      {%- for q in d.quartos %}
+      <article class="room reveal-up" style="--i:{{ loop.index0 }}">
+        <div class="room-img">
+          {%- if q.img %}<img src="img/{{ q.img }}" alt="{{ q.nome }} | {{ d.nome }}" loading="lazy">{% else %}<div class="room-ph">{{ ic.icon('cama') }}</div>{% endif %}
+          {%- if q.selo %}<span class="room-tag">{{ q.selo }}</span>{% endif %}
+        </div>
+        <div class="room-body">
+          <h3>{{ q.nome }}</h3>
+          <ul class="room-meta">
+            {%- if q.hospedes %}<li>{{ ic.icon('pessoas') }} até {{ q.hospedes }} hóspede{{ 's' if q.hospedes > 1 }}</li>{% endif %}
+            {%- if q.camas %}<li>{{ ic.icon('cama') }} {{ q.camas }}</li>{% endif %}
+          </ul>
+          {%- if q.itens %}<ul class="room-feat">{% for it in q.itens %}<li>{{ it }}</li>{% endfor %}</ul>{% endif %}
+          <div class="room-foot">
+            {%- if q.preco %}
+            <div class="price"><small>a partir de</small><b>R$ {{ '{:,.0f}'.format(q.preco).replace(',', '.') }}</b><small>/ noite</small></div>
+            {%- else %}
+            <div class="price price-ask"><small>Valores</small><b>sob consulta</b></div>
+            {%- endif %}
+            <button class="btn btn-primary btn-sm" type="button" data-book="{{ loop.index0 }}">Reservar</button>
+          </div>
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+    {%- if d.preco_nota %}<p class="price-note reveal-up">{{ d.preco_nota }}</p>{% endif %}
+  </div>
+</section>
+{%- endif %}
+
+{%- if d.sobre %}
+<section class="section section-alt" id="sobre">
+  <div class="container about">
+    <div class="about-media reveal-left">
+      <img src="img/{{ d.sobre.imagem }}" alt="{{ d.sobre.imagem_alt | default(d.nome) }}" loading="lazy">
+      {%- if d.nota %}<div class="about-badge"><b>{{ d.nota }}</b><span>nota no Google<br>{{ d.avaliacoes }} avaliações</span></div>{% endif %}
+    </div>
+    <div class="about-text reveal-right">
+      <span class="kicker">{{ d.sobre.kicker | default('Sobre nós') }}</span>
+      <h2>{{ d.sobre.titulo | safe }}</h2>
+      {%- for p in d.sobre.texto %}<p>{{ p }}</p>{% endfor %}
+      {%- if d.sobre.itens %}
+      <ul class="checks">{% for it in d.sobre.itens %}<li>{{ ic.icon('check') }} {{ it }}</li>{% endfor %}</ul>
+      {%- endif %}
+      <button class="btn btn-primary" type="button" data-book>{{ ic.icon('calendar') }} Consultar disponibilidade</button>
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+{%- if d.galeria %}
+<section class="section" id="galeria">
+  <div class="container">
+    <div class="section-head reveal-up">
+      <span class="kicker">Galeria</span>
+      <h2>{{ d.textos.galeria_titulo | default('Conheça <em>os espaços</em>') | safe }}</h2>
+    </div>
+    <div class="gallery">
+      {%- for g in d.galeria %}
+      <figure class="g-item {{ g.cls }} reveal-zoom" style="--i:{{ loop.index0 % 6 }}"><img src="img/{{ g.img }}" alt="{{ g.alt | default(d.nome) }}" loading="lazy"></figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+{%- if d.depoimentos %}
+<section class="section section-alt" id="avaliacoes">
+  <div class="container">
+    <div class="section-head reveal-up">
+      <span class="kicker">Avaliações reais do Google</span>
+      <h2>{{ d.textos.depo_titulo | default('Quem se hospedou, <em>recomenda</em>') | safe }}</h2>
+    </div>
+    <div class="reviews">
+      {%- for r in d.depoimentos %}
+      <blockquote class="review reveal-up" style="--i:{{ loop.index0 }}">
+        <span class="q-ico">{{ ic.icon('quote') }}</span>
+        <div class="stars">{{ '★' * (r.nota | default(5)) }}</div>
+        <p>{{ r.texto }}</p>
+        <footer><span class="avatar">{{ r.nome[0] }}</span><b>{{ r.nome }}</b></footer>
+      </blockquote>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+<section class="cta-band">
+  <div class="cta-bg" data-parallax style="background-image:url('img/{{ d.cta_imagem | default(d.hero.imagem) }}')"></div>
+  <div class="container reveal-up">
+    <h2>{{ d.textos.cta_titulo | default('Sua próxima estadia <em>começa aqui</em>') | safe }}</h2>
+    <p>{{ d.textos.cta_sub | default('Reserve direto com a gente pelo WhatsApp, sem intermediários.') }}</p>
+    <button class="btn btn-light" type="button" data-book>{{ ic.icon('calendar') }} Fazer minha reserva</button>
+  </div>
+</section>
+
+<section class="section" id="contato">
+  <div class="container contact">
+    <div class="contact-info reveal-left">
+      <span class="kicker">Localização</span>
+      <h2>{{ d.textos.contato_titulo | default('Onde <em>estamos</em>') | safe }}</h2>
+      {%- if d.localizacao_texto %}<p>{{ d.localizacao_texto }}</p>{% endif %}
+      <ul class="contact-list">
+        <li>{{ ic.icon('pin') }}<span>{{ d.endereco }}<br><small>{{ d.cidade }}{% if d.cep %} · CEP {{ d.cep }}{% endif %}</small></span></li>
+        <li>{{ ic.icon('phone') }}<span><a href="{{ wa(d.msg_padrao) }}" target="_blank" rel="noopener">{{ d.telefone }}</a><br><small>WhatsApp</small></span></li>
+        {%- if d.instagram %}<li>{{ ic.icon('instagram') }}<span><a href="https://instagram.com/{{ d.instagram }}" target="_blank" rel="noopener">@{{ d.instagram }}</a><br><small>Instagram</small></span></li>{% endif %}
+        {%- if d.checkin %}<li>{{ ic.icon('recepcao') }}<span>Check-in a partir das {{ d.checkin }}{% if d.checkout %}<br><small>Check-out até as {{ d.checkout }}</small>{% endif %}</span></li>{% endif %}
+      </ul>
+    </div>
+    <div class="map reveal-right">
+      <iframe title="Mapa: {{ d.nome }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q={{ d.maps_query | urlencode }}&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="f-brand">
+      {%- if d.logo %}<img class="f-logo{% if d.logo_chip %} chip{% endif %}" src="img/{{ d.logo }}" alt="Logo {{ d.nome }}">{% endif %}
+      <p><b>{{ d.nome }}</b><br>{{ d.rodape_texto | default(d.hero.eyebrow) }}</p>
+    </div>
+    <div>
+      <h4>Navegação</h4>
+      {%- for item in nav %}<a href="{{ item.href }}">{{ item.label }}</a>{% endfor %}
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <a href="{{ wa(d.msg_padrao) }}" target="_blank" rel="noopener">{{ ic.whatsapp() }} {{ d.telefone }}</a>
+      {%- if d.instagram %}<a href="https://instagram.com/{{ d.instagram }}" target="_blank" rel="noopener">{{ ic.icon('instagram') }} @{{ d.instagram }}</a>{% endif %}
+      <span>{{ ic.icon('pin') }} {{ d.endereco }}, {{ d.cidade }}</span>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© {{ ano }} {{ d.nome }}</span>
+    <span class="hg">Proposta de site desenvolvida por HG Automações</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="{{ wa(d.msg_padrao) }}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">{{ ic.whatsapp() }}</a>
+
+<div class="modal" data-modal aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button class="modal-x" type="button" aria-label="Fechar" data-close>{{ ic.icon('close') }}</button>
+    <span class="kicker">Pedido de reserva</span>
+    <h3 id="m-title">Monte sua estadia</h3>
+    <form data-form>
+      {%- if d.quartos %}
+      <label class="f-row"><span>Acomodação</span>
+        <select name="room">
+          {%- for q in d.quartos %}<option value="{{ loop.index0 }}">{{ q.nome }}{% if q.preco %} · a partir de R$ {{ '{:,.0f}'.format(q.preco).replace(',', '.') }}/noite{% endif %}</option>{% endfor %}
+        </select>
+      </label>
+      {%- endif %}
+      <div class="f-grid">
+        <label class="f-row"><span>Check-in</span><input type="date" name="in" required></label>
+        <label class="f-row"><span>Check-out</span><input type="date" name="out" required></label>
+      </div>
+      <div class="f-grid">
+        <div class="f-row"><span>Adultos</span><div class="stepper" data-step="ad" data-min="1" data-max="10"><button type="button" aria-label="Menos adultos" data-dec>{{ ic.icon('minus') }}</button><output>2</output><button type="button" aria-label="Mais adultos" data-inc>{{ ic.icon('plus') }}</button></div></div>
+        <div class="f-row"><span>Crianças</span><div class="stepper" data-step="cr" data-min="0" data-max="6"><button type="button" aria-label="Menos crianças" data-dec>{{ ic.icon('minus') }}</button><output>0</output><button type="button" aria-label="Mais crianças" data-inc>{{ ic.icon('plus') }}</button></div></div>
+      </div>
+      <div class="ages" data-ages hidden><span>Idade das crianças</span><div data-ages-list></div></div>
+      <div class="summary" data-summary>
+        <div class="sum-line"><span data-s-nights>Escolha as datas</span><b data-s-total></b></div>
+        <p class="sum-warn" data-s-warn hidden></p>
+        <p class="sum-note">{{ d.modal_nota | default('Valor estimado com base nas tarifas de referência. O valor final e a disponibilidade são confirmados pela equipe no WhatsApp.') }}</p>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit">{{ ic.whatsapp() }} Enviar pedido pelo WhatsApp</button>
+    </form>
+  </div>
+</div>
+
+<script>
+window.HOSP = {{ js_data | safe }};
+</script>
+<script>
+(function(){
+  var H = window.HOSP, $ = function(s, r){return (r||document).querySelector(s)}, $$ = function(s, r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var header = $('.header');
+  function onScroll(){ header.classList.toggle('scrolled', window.scrollY > 30);
+    if (!reduce) $$('[data-parallax]').forEach(function(el){ var r = el.parentElement.getBoundingClientRect(); el.style.transform = 'translate3d(0,' + (r.top * -0.18) + 'px,0) scale(1.12)'; }); }
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  // menu mobile
+  var menu = $('[data-menu]');
+  $$('[data-menu-open]').forEach(function(b){ b.addEventListener('click', function(){ menu.classList.add('open'); }); });
+  $$('[data-menu-close]').forEach(function(b){ b.addEventListener('click', function(){ menu.classList.remove('open'); }); });
+  // scroll reveal
+  var els = $$('.reveal-up,.reveal-left,.reveal-right,.reveal-zoom');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold: .12, rootMargin: '0px 0px -40px 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else { els.forEach(function(el){ el.classList.add('in'); }); }
+  document.documentElement.classList.add('loaded');
+
+  // datas padrão (amanhã e depois de amanhã)
+  function iso(d){ var m = d.getMonth()+1, dd = d.getDate(); return d.getFullYear() + '-' + (m<10?'0':'') + m + '-' + (dd<10?'0':'') + dd; }
+  var t = new Date(); t.setDate(t.getDate()+1); var t2 = new Date(t); t2.setDate(t.getDate()+1);
+  $$('input[type=date]').forEach(function(i){ i.min = iso(new Date()); });
+
+  var modal = $('[data-modal]'), form = $('[data-form]');
+  var st = {ad: 2, cr: 0};
+  function fmtBR(s){ if(!s) return ''; var p = s.split('-'); return p[2] + '/' + p[1] + '/' + p[0]; }
+  function money(v){ return 'R$ ' + Math.round(v).toLocaleString('pt-BR'); }
+  function nights(){ var a = form.in.value, b = form.out.value; if(!a||!b) return 0; return Math.round((new Date(b) - new Date(a)) / 864e5); }
+  function room(){ return H.quartos.length ? H.quartos[+(form.room ? form.room.value : 0)] : null; }
+  function renderAges(){ var box = $('[data-ages]'), list = $('[data-ages-list]'), cur = $$('select', list).map(function(s){return s.value});
+    list.innerHTML = ''; for (var i = 0; i < st.cr; i++){ var s = document.createElement('select'); s.setAttribute('aria-label', 'Idade da criança ' + (i+1));
+      for (var a = 0; a <= 17; a++){ var o = document.createElement('option'); o.value = a; o.textContent = a + (a === 1 ? ' ano' : ' anos'); s.appendChild(o); }
+      s.value = cur[i] || 5; list.appendChild(s); }
+    box.hidden = st.cr === 0; }
+  function update(){
+    var n = nights(), r = room(), tot = $('[data-s-total]'), nl = $('[data-s-nights]'), w = $('[data-s-warn]');
+    w.hidden = true; tot.textContent = '';
+    if (form.in.value && form.out.value && n <= 0){ nl.textContent = 'O check-out precisa ser depois do check-in'; return; }
+    if (!n){ nl.textContent = 'Escolha as datas para ver a estimativa'; return; }
+    var hosp = st.ad + st.cr;
+    nl.textContent = n + (n > 1 ? ' noites' : ' noite') + ' · ' + hosp + (hosp > 1 ? ' hóspedes' : ' hóspede');
+    if (r && r.preco){ var qtd = r.hospedes ? Math.max(1, Math.ceil(hosp / r.hospedes)) : 1; tot.textContent = money(r.preco * n * qtd);
+      if (qtd > 1){ w.hidden = false; w.textContent = 'Esta acomodação recebe até ' + r.hospedes + ' hóspedes. A estimativa considera ' + qtd + ' unidades.'; } }
+    else { tot.textContent = 'Sob consulta'; }
+  }
+  function open(idx){
+    if (form.room && idx !== undefined && idx !== '') form.room.value = idx;
+    if (!form.in.value){ form.in.value = iso(t); form.out.value = iso(t2); }
+    update(); modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden';
+    setTimeout(function(){ (form.room || form.in).focus(); }, 60);
+  }
+  function close(){ modal.classList.remove('open'); modal.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; }
+  $$('[data-book]').forEach(function(b){ b.addEventListener('click', function(){ open(b.getAttribute('data-book')); }); });
+  $$('[data-close]').forEach(function(b){ b.addEventListener('click', close); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
+  $$('.stepper').forEach(function(s){ var k = s.getAttribute('data-step'), mn = +s.getAttribute('data-min'), mx = +s.getAttribute('data-max'), out = $('output', s);
+    function set(v){ st[k] = Math.max(mn, Math.min(mx, v)); out.textContent = st[k]; if (k === 'cr') renderAges(); update(); }
+    $('[data-dec]', s).addEventListener('click', function(){ set(st[k]-1); }); $('[data-inc]', s).addEventListener('click', function(){ set(st[k]+1); }); });
+  ['in','out','room'].forEach(function(n){ if (form[n]) form[n].addEventListener('change', function(){ if (n === 'in' && form.out.value <= form.in.value){ var d = new Date(form.in.value); d.setDate(d.getDate()+2); form.out.value = iso(d); } update(); }); });
+  // barra do hero abre o pop-up com os dados preenchidos
+  var bar = $('[data-bar]');
+  bar.addEventListener('submit', function(e){ e.preventDefault(); form.in.value = bar.in.value; form.out.value = bar.out.value; st.ad = +bar.ad.value; $('[data-step=ad] output').textContent = st.ad; open(); });
+  form.addEventListener('submit', function(e){ e.preventDefault();
+    var n = nights(); if (n <= 0){ update(); return; }
+    var r = room(), ages = $$('[data-ages-list] select').map(function(s){ return s.value; });
+    var msg = 'Olá! Vi o site ' + H.de_nome + ' e gostaria de fazer uma reserva.\n\n';
+    if (r) msg += '🛏️ Acomodação: ' + r.nome + '\n';
+    msg += '📅 Check-in: ' + fmtBR(form.in.value) + '\n📅 Check-out: ' + fmtBR(form.out.value) + ' (' + n + (n > 1 ? ' noites' : ' noite') + ')\n';
+    msg += '👤 Adultos: ' + st.ad + '\n';
+    if (st.cr) msg += '🧒 Crianças: ' + st.cr + ' (idades: ' + ages.join(', ') + ')\n';
+    if (r && r.preco) msg += '\nValor estimado no site: ' + $('[data-s-total]').textContent + '\n';
+    msg += '\nPodem confirmar a disponibilidade e o valor final?';
+    window.open('https://wa.me/' + H.whatsapp + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  });
+})();
+</script>
+</body>
+</html>
