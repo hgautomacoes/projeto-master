@@ -1,0 +1,95 @@
+{
+  "slug": "pousada-praia-de-sao-vicente",
+  "tipo": "pousada",
+  "nome": "Pousada Praia de São Vicente",
+  "titulo_seo": "Pousada pé na areia, em frente ao mar, em São Vicente",
+  "meta_descricao": "Pousada Praia de São Vicente: pousada pé na areia em frente à praia, com quartos com vista para o mar, restaurante, drinks e música ao vivo nos fins de semana. Reserve direto pelo WhatsApp.",
+  "logo": "logo-pousada-praia-de-sao-vicente.png",
+  "logo_chip": false,
+  "cores": {
+    "primary": "#1D5FA8"
+  },
+  "telefone": "(13) 98142-0794",
+  "whatsapp": "5513981420794",
+  "instagram": "pousadapraiadesaovicente",
+  "endereco": "Av. Embaixador Pedro de Toledo, 222 – Centro",
+  "cidade": "São Vicente/SP",
+  "cep": "11320-440",
+  "maps_query": "Pousada Praia de São Vicente, Av. Embaixador Pedro de Toledo, 222 - Centro, São Vicente - SP",
+  "nota": "4,5",
+  "avaliacoes": 39,
+  "estrelas": 3,
+  "msg_padrao": "Olá! Vi o site da Pousada Praia de São Vicente e gostaria de consultar disponibilidade.",
+  "hero": {
+    "layout": "split",
+    "imagem": "c0.jpg",
+    "imagem2": "c4.jpg",
+    "eyebrow": "Pé na areia · São Vicente/SP",
+    "titulo": "Acordar de frente <em>para o mar</em> de São Vicente",
+    "subtitulo": "Pousada pé na areia em frente à praia, com quartos com vista para o mar e restaurante com drinks, porções e música ao vivo nos fins de semana."
+  },
+  "comodidades": [
+    {"icone": "praia", "titulo": "Pé na areia", "texto": "em frente à praia"},
+    {"icone": "mar", "titulo": "Vista para o mar", "texto": "da varanda e dos quartos"},
+    {"icone": "restaurante", "titulo": "Restaurante", "texto": "porções, lanches e drinks"},
+    {"icone": "pessoas", "titulo": "Música ao vivo", "texto": "nos fins de semana"},
+    {"icone": "wifi", "titulo": "Wi-Fi", "texto": "disponível"}
+  ],
+  "quartos": [
+    {
+      "nome": "Quarto Casal",
+      "img": "c2.jpg",
+      "hospedes": 2,
+      "camas": "1 cama de casal",
+      "itens": ["Pé na areia", "Wi-Fi"],
+      "preco": null
+    },
+    {
+      "nome": "Quarto com Camas de Solteiro",
+      "img": "c6.jpg",
+      "hospedes": 2,
+      "camas": "2 camas de solteiro",
+      "itens": ["Pé na areia", "Wi-Fi"],
+      "preco": null
+    }
+  ],
+  "preco_nota": "Valores e disponibilidade sob consulta. Escolha o quarto, informe as datas e o número de hóspedes, e a confirmação chega pelo WhatsApp.",
+  "sobre": {
+    "kicker": "Sobre a pousada",
+    "titulo": "Boa gastronomia, vista deslumbrante <em>e o mar na porta</em>",
+    "texto": [
+      "A Pousada Praia de São Vicente fica na Avenida Embaixador Pedro de Toledo, no Centro, de frente para a praia. É o lugar ideal para quem quer unir boa gastronomia, vista deslumbrante e momentos inesquecíveis.",
+      "No térreo funciona o restaurante da casa, com porções bem servidas, lanches, caipirinhas e cerveja trincando, além de música ao vivo nos fins de semana. Os hóspedes destacam a vista para o mar, o ambiente familiar e a atenção dos proprietários."
+    ],
+    "imagem": "bio.jpg",
+    "imagem_alt": "Fachada da Pousada Praia de São Vicente",
+    "itens": [
+      "Em frente à praia",
+      "Restaurante no local",
+      "Música ao vivo aos fins de semana",
+      "Ambiente familiar"
+    ]
+  },
+  "galeria": [
+    {"img": "c3.jpg", "alt": "Fachada da pousada"},
+    {"img": "c4.jpg", "alt": "Varanda com vista para o mar"},
+    {"img": "c5.jpg", "alt": "Salão do restaurante"},
+    {"img": "c7.jpg", "alt": "Área interna"},
+    {"img": "c8.jpg", "alt": "Entrada da pousada"},
+    {"img": "c16.jpg", "alt": "Deck do restaurante"},
+    {"img": "c11.jpg", "alt": "Porção de isca de peixe"},
+    {"img": "c2.jpg", "alt": "Quarto casal"},
+    {"img": "c15.jpg", "alt": "Mesas de frente para o mar"}
+  ],
+  "depoimentos": [
+    {"nome": "Kelly C.", "texto": "Lugar maravilhoso, comida deliciosa, atendimento perfeito e a vista para a praia é linda, música ao vivo no restaurante, tudo perfeito. Os proprietários foram muito atenciosos. Amamos passar uns dias nessa pousada e com certeza voltaremos!"},
+    {"nome": "Nathalia L.", "texto": "Ótimo local! Boa comida, boa música, ambiente agradável e acolhedor, e quartos incríveis com vista mar! Super recomendo."},
+    {"nome": "Cristiane T.", "texto": "Todas as estrelas para este lugar maravilhoso. Os meninos do atendimento são nota mil. Bebidas deliciosas, comida e porções ótimas, ambiente gostoso, atendimento impecável. Quero voltar em breve."},
+    {"nome": "Noemi C.", "texto": "Lugar ótimo pra comemorar aniversários com a família e os amigos! De frente pra praia, visão privilegiada e com boa música."}
+  ],
+  "localizacao_texto": "No Centro de São Vicente, de frente para a praia, com o calçadão, o comércio e os principais pontos turísticos da cidade por perto.",
+  "textos": {
+    "cta_titulo": "O mar de São Vicente <em>te espera</em>"
+  },
+  "cta_imagem": "c15.jpg"
+}
