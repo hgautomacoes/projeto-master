@@ -1,0 +1,180 @@
+{
+  "slug": "pousada-nova-opcao",
+  "tipo": "pousada",
+  "nome": "Pousada Nova Opção",
+  "titulo_seo": "Pousada com piscina a uma quadra da Praia da Enseada, em Bertioga",
+  "meta_descricao": "Pousada Nova Opção: pousada a uma quadra da Praia da Enseada, no Vista Linda, em Bertioga, com piscina, café da manhã em buffet, terraço com vista para o mar, estacionamento seguro e apartamentos com cozinha. Reserve direto pelo WhatsApp.",
+  "logo": "logo-pousada-nova-opcao.png",
+  "logo_chip": true,
+  "cores": {
+    "primary": "#34489B"
+  },
+  "telefone": "(13) 99772-8921",
+  "whatsapp": "5513997728921",
+  "endereco": "R. Eng. Eduardo C. da Costa Júnior, 136 – Vista Linda",
+  "cidade": "Bertioga/SP",
+  "cep": "11255-359",
+  "maps_query": "Pousada Nova Opção, Rua Engenheiro Eduardo C da Costa Júnior, 136 - Vista Linda, Bertioga - SP",
+  "nota": "4,3",
+  "avaliacoes": 533,
+  "estrelas": 3,
+  "msg_padrao": "Olá! Vi o site da Pousada Nova Opção e gostaria de consultar disponibilidade.",
+  "hero": {
+    "imagem": "c0.jpg",
+    "eyebrow": "Vista Linda · Bertioga/SP",
+    "titulo": "Uma quadra do mar, <em>café farto e piscina</em>",
+    "subtitulo": "Pousada aconchegante a poucos passos da Praia da Enseada, com terraço de frente para o mar, café da manhã em buffet e estacionamento seguro. Pertinho da Riviera e do centro de Bertioga."
+  },
+  "comodidades": [
+    {
+      "icone": "praia",
+      "titulo": "Perto da praia",
+      "texto": "uma quadra da Enseada"
+    },
+    {
+      "icone": "piscina",
+      "titulo": "Piscina",
+      "texto": "com espreguiçadeiras"
+    },
+    {
+      "icone": "cafe",
+      "titulo": "Café da manhã",
+      "texto": "buffet com vista para o mar"
+    },
+    {
+      "icone": "estacionamento",
+      "titulo": "Estacionamento",
+      "texto": "seguro e privativo"
+    },
+    {
+      "icone": "varanda",
+      "titulo": "Terraço",
+      "texto": "coberto, com vista para o mar"
+    },
+    {
+      "icone": "wifi",
+      "titulo": "Wi-Fi grátis",
+      "texto": "TV e frigobar nos quartos"
+    }
+  ],
+  "quartos": [
+    {
+      "nome": "Suíte Casal",
+      "img": "c16.jpg",
+      "hospedes": 2,
+      "camas": "1 cama de casal",
+      "itens": [
+        "TV",
+        "Frigobar",
+        "Wi-Fi",
+        "Banheiro privativo"
+      ],
+      "preco": null
+    },
+    {
+      "nome": "Quarto Duplo",
+      "img": "c2.jpg",
+      "hospedes": 2,
+      "camas": "2 camas de solteiro",
+      "itens": [
+        "TV",
+        "Frigobar",
+        "Wi-Fi",
+        "Banheiro privativo"
+      ],
+      "preco": null
+    },
+    {
+      "nome": "Apartamento com Cozinha",
+      "img": "c10.jpg",
+      "hospedes": 4,
+      "camas": "camas de casal, solteiro ou beliche",
+      "itens": [
+        "Cozinha equipada",
+        "Varanda",
+        "TV",
+        "Wi-Fi"
+      ],
+      "preco": null,
+      "selo": "Ideal para famílias"
+    }
+  ],
+  "preco_nota": "Valores e disponibilidade sob consulta. Escolha a acomodação, informe as datas e o número de hóspedes, e a confirmação chega pelo WhatsApp. Crianças de até 5 anos não pagam em quartos familiares.",
+  "sobre": {
+    "kicker": "Sobre a Nova Opção",
+    "titulo": "Pertinho do mar, <em>com clima de casa</em>",
+    "texto": [
+      "A Pousada Nova Opção fica no Vista Linda, em Bertioga, a uma quadra da Praia da Enseada, cerca de 10 minutos de carro da Riviera de São Lourenço e 15 minutos do centro da cidade.",
+      "São suítes e apartamentos com Wi-Fi, TV e frigobar, alguns com cozinha e varanda com vista para o mar. O café da manhã é servido em buffet no terraço coberto, de frente para o mar, e a pousada oferece piscina, estacionamento seguro, cadeiras de praia e guarda-sóis. Os hóspedes destacam a limpeza impecável, o atendimento atencioso e o café da manhã."
+    ],
+    "imagem": "c4.jpg",
+    "imagem_alt": "Vista aérea da pousada, com o mar ao fundo",
+    "itens": [
+      "Uma quadra da praia",
+      "Cadeiras de praia e guarda-sóis",
+      "Apartamentos com cozinha",
+      "Aluguel de bicicletas"
+    ]
+  },
+  "galeria": [
+    {
+      "img": "c3.jpg",
+      "alt": "Piscina"
+    },
+    {
+      "img": "c11.jpg",
+      "alt": "Café da manhã"
+    },
+    {
+      "img": "c15.jpg",
+      "alt": "Varanda com vista para o mar"
+    },
+    {
+      "img": "c12.jpg",
+      "alt": "Pôr do sol em Bertioga"
+    },
+    {
+      "img": "c5.jpg",
+      "alt": "Corredor dos quartos"
+    },
+    {
+      "img": "c6.jpg",
+      "alt": "Terraço do café"
+    },
+    {
+      "img": "c21.jpg",
+      "alt": "Vista do terraço"
+    },
+    {
+      "img": "c19.jpg",
+      "alt": "Buffet do café"
+    },
+    {
+      "img": "c23.jpg",
+      "alt": "Apartamento"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Nataly M.",
+      "texto": "Tivemos uma experiência excelente! A pousada é super aconchegante e a limpeza é impecável, tudo muito bem cuidado e organizado. Dá para ir andando até a praia em menos de 5 minutos, praticamente à beira-mar. Um lugar tranquilo, confortável e muito agradável para descansar."
+    },
+    {
+      "nome": "Aline M.",
+      "texto": "Adoramos a estadia! O lugar é muito agradável, bem cuidado e extremamente limpo. Dá para perceber o capricho em todos os detalhes. A praia fica praticamente ao lado, fomos a pé tranquilamente em poucos minutos. Voltaria com certeza!"
+    },
+    {
+      "nome": "Igor",
+      "texto": "Pousada muito aconchegante e bem perto do mar, dá até para ouvir as ondas. O lugar é bem tranquilo, estava tudo muito limpo e organizado. A equipe foi super atenciosa, o café da manhã estava muito bom e ter estacionamento no local foi ótimo."
+    },
+    {
+      "nome": "Yasmim C.",
+      "texto": "Me hospedei aí no feriado, peguei o quarto duplo, tudo bem limpo, organizado, ambiente familiar e aconchegante. A pousada é super perto da praia. O café da manhã excelente! Voltaremos no fim de ano."
+    }
+  ],
+  "localizacao_texto": "No Vista Linda, a uma quadra da Praia da Enseada, com a Riviera de São Lourenço a cerca de 10 minutos de carro e o centro de Bertioga a 15 minutos.",
+  "textos": {
+    "cta_titulo": "Bertioga te espera, <em>com o mar a uma quadra</em>"
+  },
+  "cta_imagem": "c12.jpg"
+}

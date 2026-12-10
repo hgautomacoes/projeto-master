@@ -1,0 +1,218 @@
+{
+  "slug": "pousada-aloha-santos",
+  "tipo": "pousada",
+  "nome": "Pousada Aloha Santos",
+  "titulo_seo": "Pousada no Gonzaga, a 5 minutos da praia, em Santos",
+  "meta_descricao": "Pousada Aloha Santos: pousada no Gonzaga, a 5 minutos a pé da praia, com café da manhã, Wi-Fi grátis, ar-condicionado e recepção 24 horas. Reserve direto pelo WhatsApp.",
+  "logo": "logo-pousada-aloha-santos.png",
+  "logo_chip": true,
+  "cores": {
+    "primary": "#2A5A71"
+  },
+  "telefone": "(13) 99724-2911",
+  "whatsapp": "5513997242911",
+  "instagram": "pousadaalohasantos",
+  "endereco": "R. Alagoas, 59 – Gonzaga",
+  "cidade": "Santos/SP",
+  "cep": "11065-120",
+  "maps_query": "Pousada Aloha Santos, R. Alagoas, 59 - Gonzaga, Santos - SP",
+  "nota": "4,1",
+  "avaliacoes": 257,
+  "estrelas": 3,
+  "checkin": "13h",
+  "checkout": "12h",
+  "msg_padrao": "Olá! Vi o site da Pousada Aloha Santos e gostaria de consultar disponibilidade.",
+  "hero": {
+    "layout": "split",
+    "imagem": "q4.jpg",
+    "imagem2": "c3.jpg",
+    "eyebrow": "Pousada no Gonzaga · Santos/SP",
+    "titulo": "A praia do Gonzaga <em>a 5 minutos</em> do seu quarto",
+    "subtitulo": "Quartos com ar-condicionado e Wi-Fi grátis, café da manhã e recepção 24 horas, no coração de Santos, perto do comércio, do shopping e do transporte público."
+  },
+  "comodidades": [
+    {
+      "icone": "praia",
+      "titulo": "5 min da praia",
+      "texto": "a pé até o Gonzaga"
+    },
+    {
+      "icone": "cafe",
+      "titulo": "Café da manhã",
+      "texto": "buffet e continental"
+    },
+    {
+      "icone": "wifi",
+      "titulo": "Wi-Fi grátis",
+      "texto": "em toda a pousada"
+    },
+    {
+      "icone": "ar",
+      "titulo": "Ar-condicionado",
+      "texto": "nos quartos"
+    },
+    {
+      "icone": "recepcao",
+      "titulo": "Recepção 24h",
+      "texto": "atendimento a qualquer hora"
+    },
+    {
+      "icone": "estacionamento",
+      "titulo": "Estacionamento",
+      "texto": "no local"
+    }
+  ],
+  "quartos": [
+    {
+      "nome": "Quarto Duplo",
+      "img": "g6.jpg",
+      "hospedes": 2,
+      "camas": "1 cama de casal",
+      "itens": [
+        "Ar-condicionado",
+        "Banheiro privativo",
+        "Wi-Fi"
+      ],
+      "preco": 186
+    },
+    {
+      "nome": "Quarto Duplo Superior",
+      "img": "q4.jpg",
+      "hospedes": 2,
+      "camas": "1 cama de casal grande",
+      "itens": [
+        "Wi-Fi",
+        "TV"
+      ],
+      "preco": 192,
+      "selo": "Superior"
+    },
+    {
+      "nome": "Quarto com 2 Camas de Solteiro",
+      "img": "q2.jpg",
+      "hospedes": 2,
+      "camas": "2 camas de solteiro",
+      "itens": [
+        "Ar-condicionado",
+        "Banheiro privativo",
+        "Wi-Fi"
+      ],
+      "preco": 204
+    },
+    {
+      "nome": "Quarto Triplo",
+      "img": "q6.jpg",
+      "hospedes": 3,
+      "camas": "1 cama de casal e 1 de solteiro",
+      "itens": [
+        "Ar-condicionado",
+        "Banheiro privativo",
+        "Wi-Fi"
+      ],
+      "preco": 216
+    },
+    {
+      "nome": "Quarto Quádruplo Clássico",
+      "img": "q3.jpg",
+      "hospedes": 4,
+      "camas": "1 cama de casal e 2 de solteiro",
+      "itens": [
+        "Ar-condicionado",
+        "Banheiro privativo",
+        "Wi-Fi"
+      ],
+      "preco": 204
+    },
+    {
+      "nome": "Quarto Família",
+      "img": "q5.jpg",
+      "hospedes": 6,
+      "camas": "1 casal, 2 solteiro e 1 beliche",
+      "itens": [
+        "Ar-condicionado",
+        "Banheiro privativo",
+        "Wi-Fi"
+      ],
+      "preco": 216,
+      "selo": "Ideal para famílias"
+    }
+  ],
+  "preco_nota": "Tarifas de referência para 2 adultos, pesquisadas em dezembro/2026 em canais de reserva online. Crianças a partir de 6 anos pagam como adulto. O valor final é confirmado pelo WhatsApp.",
+  "sobre": {
+    "kicker": "Sobre a Aloha",
+    "titulo": "Simples, acolhedora e <em>pertinho de tudo</em>",
+    "texto": [
+      "A Pousada Aloha fica na Rua Alagoas, no Gonzaga, a um quarteirão da praia e a 5 minutos a pé da orla mais famosa de Santos. É o endereço certo para quem quer resolver tudo a pé: praia, comércio, mercado, shopping e transporte público.",
+      "São seis tipos de quarto, do duplo ao família para até seis pessoas, com café da manhã, Wi-Fi grátis e recepção 24 horas. Os hóspedes destacam o atendimento cordial e o ótimo custo-benefício."
+    ],
+    "imagem": "c3.jpg",
+    "imagem_alt": "Recepção da Pousada Aloha Santos",
+    "itens": [
+      "Um quarteirão da praia",
+      "Recepção 24 horas",
+      "Quartos para até 6 pessoas",
+      "Aluguel de bicicleta"
+    ]
+  },
+  "galeria": [
+    {
+      "img": "c0.jpg",
+      "alt": "Fachada da Pousada Aloha Santos"
+    },
+    {
+      "img": "c1.jpg",
+      "alt": "Café da manhã"
+    },
+    {
+      "img": "g4.jpg",
+      "alt": "Quarto duplo superior"
+    },
+    {
+      "img": "c2.jpg",
+      "alt": "Café da manhã"
+    },
+    {
+      "img": "g2.jpg",
+      "alt": "Quarto"
+    },
+    {
+      "img": "c4.jpg",
+      "alt": "Bolos do café da manhã"
+    },
+    {
+      "img": "g5.jpg",
+      "alt": "Quarto família"
+    },
+    {
+      "img": "g3.jpg",
+      "alt": "Quarto"
+    },
+    {
+      "img": "q3.jpg",
+      "alt": "Quarto quádruplo"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Ruan G.",
+      "texto": "Excelente! Pousada muito agradável, organizada e confortável. Atendimento cordial e acolhedor, ambiente tranquilo e tudo muito bem cuidado. Foi uma ótima estadia e com certeza voltaria. Recomendo!"
+    },
+    {
+      "nome": "Lu e Ju M.",
+      "texto": "A pousada tem uma localização incrível. O custo-benefício sempre me atende muito bem. Valor acessível, café da manhã muito satisfatório, quarto aconchegante. Já fiquei na pousada umas 5 vezes e sempre somos muito bem tratados."
+    },
+    {
+      "nome": "Simone K.",
+      "texto": "Localização excelente, praia e comércio perto. Recepção acolhedora. Ótimo custo-benefício."
+    },
+    {
+      "nome": "Willian A.",
+      "texto": "Muito bom, são compreensíveis ao que pedimos, me senti acolhido. Bem perto da praia, shopping... gostei!"
+    }
+  ],
+  "localizacao_texto": "No Gonzaga, a um quarteirão da praia, com comércio, mercado, shopping e transporte público a poucos passos.",
+  "textos": {
+    "cta_titulo": "Santos te espera, <em>com a praia a 5 minutos</em>"
+  },
+  "cta_imagem": "c0.jpg"
+}

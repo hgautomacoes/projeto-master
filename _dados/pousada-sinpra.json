@@ -1,0 +1,158 @@
+{
+  "slug": "pousada-sinpra",
+  "tipo": "pousada",
+  "nome": "Pousada Sinpra",
+  "titulo_seo": "Pousada com piscina a 50 metros da praia, em Praia Grande",
+  "meta_descricao": "Pousada Sinpra: pousada com piscina, café da manhã, salão de jogos e quartos com ar-condicionado, a cerca de 50 metros da praia no Nova Mirim, em Praia Grande. Reserve direto pelo WhatsApp.",
+  "logo": "logo-pousada-sinpra.png",
+  "logo_chip": true,
+  "cores": {
+    "primary": "#1E6B4A"
+  },
+  "telefone": "(11) 94120-4356",
+  "whatsapp": "5511941204356",
+  "endereco": "Av. dos Sindicatos, 291 – Nova Mirim",
+  "cidade": "Praia Grande/SP",
+  "cep": "11704-650",
+  "maps_query": "Pousada Sinpra, Av. Dos Sindicatos, 291 - Nova Mirim, Praia Grande - SP",
+  "nota": "4,5",
+  "avaliacoes": 127,
+  "estrelas": 3,
+  "checkin": "12h",
+  "checkout": "11h",
+  "msg_padrao": "Olá! Vi o site da Pousada Sinpra e gostaria de consultar disponibilidade.",
+  "hero": {
+    "layout": "split",
+    "imagem": "c3.jpg",
+    "imagem2": "c10.jpg",
+    "eyebrow": "Pousada com piscina · Praia Grande/SP",
+    "titulo": "Piscina, café caprichado e <em>a praia a 50 metros</em>",
+    "subtitulo": "Quartos amplos com ar-condicionado, piscina liberada o dia todo, salão de jogos e um atendimento que faz você se sentir em casa, no Nova Mirim, em Praia Grande."
+  },
+  "comodidades": [
+    {
+      "icone": "praia",
+      "titulo": "50 m da praia",
+      "texto": "é só atravessar a rua"
+    },
+    {
+      "icone": "piscina",
+      "titulo": "Piscina",
+      "texto": "liberada o dia todo"
+    },
+    {
+      "icone": "cafe",
+      "titulo": "Café da manhã",
+      "texto": "pães, frios e frutas"
+    },
+    {
+      "icone": "ar",
+      "titulo": "Ar-condicionado",
+      "texto": "e TV nos quartos"
+    },
+    {
+      "icone": "pessoas",
+      "titulo": "Salão de jogos",
+      "texto": "sinuca, pebolim e pingue-pongue"
+    },
+    {
+      "icone": "churrasqueira",
+      "titulo": "Churrasqueira",
+      "texto": "área coberta de lazer"
+    }
+  ],
+  "quartos": [
+    {
+      "nome": "Apartamento Casal ou Família",
+      "img": "c2.jpg",
+      "hospedes": 4,
+      "camas": "opções com casal, solteiro e beliche",
+      "itens": [
+        "Ar-condicionado",
+        "TV",
+        "Banheiro privativo",
+        "Arejado"
+      ],
+      "preco": null,
+      "selo": "Casal ou família"
+    }
+  ],
+  "preco_nota": "Apartamentos para casal e para família, com valores e disponibilidade sob consulta. Informe as datas e o número de hóspedes, e a confirmação chega pelo WhatsApp.",
+  "sobre": {
+    "kicker": "Sobre a Sinpra",
+    "titulo": "Lazer completo, <em>clima de família</em>",
+    "texto": [
+      "A Pousada Sinpra fica na Avenida dos Sindicatos, no Nova Mirim, na rua das colônias de férias de Praia Grande. A praia está a cerca de 50 metros, e restaurantes e comércio ficam bem perto.",
+      "A estrutura reúne piscina, salão de jogos com sinuca, pebolim e tênis de mesa, área coberta com churrasqueira, lanchonete e café da manhã com pães, frios e frutas. Os hóspedes destacam os apartamentos amplos e arejados, a limpeza e o atendimento atencioso do Sr. Jorge e da equipe."
+    ],
+    "imagem": "c27.jpg",
+    "imagem_alt": "Fachada da Pousada Sinpra",
+    "itens": [
+      "Piscina liberada o dia todo",
+      "Salão de jogos",
+      "Acessibilidade para cadeirantes",
+      "Lanchonete no local"
+    ]
+  },
+  "galeria": [
+    {
+      "img": "c8.jpg",
+      "alt": "Piscina"
+    },
+    {
+      "img": "c12.jpg",
+      "alt": "Varanda com mesas ao lado da piscina"
+    },
+    {
+      "img": "c6.jpg",
+      "alt": "Frutas do café da manhã"
+    },
+    {
+      "img": "c14.jpg",
+      "alt": "Área coberta com churrasqueira"
+    },
+    {
+      "img": "c15.jpg",
+      "alt": "Mesa de sinuca"
+    },
+    {
+      "img": "c25.jpg",
+      "alt": "Salão de jogos com pebolim"
+    },
+    {
+      "img": "c11.jpg",
+      "alt": "Recepção e corredor"
+    },
+    {
+      "img": "c7.jpg",
+      "alt": "Mesa do café da manhã"
+    },
+    {
+      "img": "c19.jpg",
+      "alt": "Área externa"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Fernando P.",
+      "texto": "Desde a recepção até a hospedagem, tudo perfeito. O café da manhã é muito bom, os apartamentos são grandes, arejados, as roupas de cama sempre limpas e cheirosas. Piscina boa, e para a praia é só andar uns 50 metros. O melhor custo-benefício da Praia Grande."
+    },
+    {
+      "nome": "Samyra M.",
+      "texto": "Pousada excelente, todos os ambientes são limpos, nos quartos há ar-condicionado, espelhos e luz boa. Possui sala de jogos com pebolim, tênis de mesa e sinuca. Atendimento muito bom do proprietário e dos funcionários. Recomendo demais!"
+    },
+    {
+      "nome": "Rosana P.",
+      "texto": "Um excelente lugar para descansar e curtir momentos de lazer. Um excelente café da manhã, ótima piscina e acomodações. O melhor de tudo é o atendimento do Sr. Jorge. Já nos recebeu com um drink! Eu me senti em casa. Super recomendo!"
+    },
+    {
+      "nome": "Kelly N.",
+      "texto": "Lugar agradável, família, fomos muito bem atendidos, café da manhã muito bom, almoço caseiro muito saboroso, piscina gostosa. É aquele tipo de lugar que dá vontade de voltar."
+    }
+  ],
+  "localizacao_texto": "No Nova Mirim, na rua das colônias de férias, a cerca de 50 metros da praia, com restaurantes e comércio por perto e estacionamento na rua em frente.",
+  "textos": {
+    "cta_titulo": "Seu verão em Praia Grande <em>começa na piscina</em>"
+  },
+  "cta_imagem": "c12.jpg"
+}

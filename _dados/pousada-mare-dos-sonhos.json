@@ -1,0 +1,81 @@
+{
+  "slug": "pousada-mare-dos-sonhos",
+  "tipo": "pousada",
+  "nome": "Pousada Maré dos Sonhos",
+  "titulo_seo": "Pousada com piscina a 2 minutos da Praia do Cibratel, em Itanhaém",
+  "meta_descricao": "Pousada Maré dos Sonhos: pousada familiar a 2 minutos a pé da Praia do Cibratel, em Itanhaém, com piscina, café da manhã caprichado, quartos com ar-condicionado e Wi-Fi grátis. Reserve direto pelo WhatsApp.",
+  "logo": "logo-pousada-mare-dos-sonhos.png",
+  "logo_chip": true,
+  "cores": {
+    "primary": "#2B6CA3"
+  },
+  "telefone": "(13) 99612-1528",
+  "whatsapp": "5513996121528",
+  "endereco": "Praça Dr. Procópio Ribeiro dos Santos, 134 – Cibratel I",
+  "cidade": "Itanhaém/SP",
+  "cep": "11740-000",
+  "maps_query": "Pousada Maré dos Sonhos, Praça Doutor Procópio Ribeiro dos Santos, 134 - Cibratel I, Itanhaém - SP",
+  "nota": "4,8",
+  "avaliacoes": 410,
+  "estrelas": 3,
+  "checkin": "14h",
+  "checkout": "12h",
+  "msg_padrao": "Olá! Vi o site da Pousada Maré dos Sonhos e gostaria de consultar disponibilidade.",
+  "hero": {
+    "imagem": "c0.jpg",
+    "eyebrow": "Praia do Cibratel · Itanhaém/SP",
+    "titulo": "Dois minutos da praia, <em>piscina e café caprichado</em>",
+    "subtitulo": "Pousada familiar e tranquila a poucos passos da Praia do Cibratel, com quartos amplos e impecáveis, piscina e o acolhimento da Dona Nena e família."
+  },
+  "comodidades": [
+    {"icone": "praia", "titulo": "Perto da praia", "texto": "2 minutos a pé do Cibratel"},
+    {"icone": "piscina", "titulo": "Piscina", "texto": "com cascata e espreguiçadeiras"},
+    {"icone": "cafe", "titulo": "Café da manhã", "texto": "buffet com bolos e frutas"},
+    {"icone": "ar", "titulo": "Ar-condicionado", "texto": "TV de tela plana e frigobar"},
+    {"icone": "estacionamento", "titulo": "Estacionamento", "texto": "gratuito, bem pertinho"},
+    {"icone": "wifi", "titulo": "Wi-Fi grátis", "texto": "em toda a pousada"}
+  ],
+  "quartos": [
+    {"nome": "Quarto Triplo", "img": "c13.jpg", "hospedes": 3, "camas": "1 cama de casal e 1 de solteiro", "itens": ["Ar-condicionado", "TV de tela plana", "Frigobar", "Banheiro privativo"], "preco": null},
+    {"nome": "Quarto Família", "img": "c25.jpg", "hospedes": 4, "camas": "cama de casal e camas de solteiro", "itens": ["Ar-condicionado", "TV de tela plana", "Frigobar", "Mesa de trabalho"], "preco": null, "selo": "Famílias"}
+  ],
+  "preco_nota": "Valores e disponibilidade sob consulta. Escolha o quarto, informe as datas e o número de hóspedes, e a confirmação chega pelo WhatsApp. Crianças a partir de 13 anos pagam como adulto.",
+  "sobre": {
+    "kicker": "Sobre a Maré dos Sonhos",
+    "titulo": "Capricho em cada detalhe, <em>pertinho do mar</em>",
+    "texto": [
+      "A Pousada Maré dos Sonhos fica no Cibratel I, em Itanhaém, a cerca de 2 minutos a pé da Praia do Cibratel. É um lugar calmo, silencioso e muito bem cuidado, com jardim, piscina com cascata, sala de estar e mesa de jogos.",
+      "A pousada é comandada pela Dona Nena e pelo Fernando, que recebem cada hóspede pessoalmente. Os quartos são amplos, limpos e confortáveis, o café da manhã é servido em buffet com bolos caseiros e frutas, e há cadeiras, guarda-sol e toalhas para levar à praia."
+    ],
+    "imagem": "c15.jpg",
+    "imagem_alt": "Entrada da Pousada Maré dos Sonhos",
+    "itens": [
+      "2 minutos a pé da praia",
+      "Cadeiras e guarda-sol para a praia",
+      "Piscina e mesa de jogos",
+      "Atendimento familiar"
+    ]
+  },
+  "galeria": [
+    {"img": "c14.jpg", "alt": "Piscina com cascata"},
+    {"img": "c8.jpg", "alt": "Café da manhã"},
+    {"img": "c2.jpg", "alt": "Quarto"},
+    {"img": "c30.jpg", "alt": "Área da piscina"},
+    {"img": "c17.jpg", "alt": "Sala de estar"},
+    {"img": "c12.jpg", "alt": "Fachada da pousada"},
+    {"img": "c24.jpg", "alt": "Área externa"},
+    {"img": "c5.jpg", "alt": "Salão do café"},
+    {"img": "c3.jpg", "alt": "Piscina vista de cima"}
+  ],
+  "depoimentos": [
+    {"nome": "Leonardo B.", "texto": "A pousada é linda e super bem cuidada. A Dona Nena cuida de tudo com muito capricho, sendo caprichosa com cada detalhe. Conversar com a Nena, o Fernando e a família é muito gostoso. A praia fica a poucos passos a pé."},
+    {"nome": "Caroline P.", "texto": "Passei um final de semana com a minha família na pousada e a experiência foi maravilhosa. Lugar muito limpo, organizado, calmo, café da manhã simples, mas muito delicioso (o bolo de milho estava sensacional). Super perto da praia, dá quase para dizer que é pé na areia."},
+    {"nome": "Harumi A.", "texto": "Experiência incrível na Pousada Maré dos Sonhos em Itanhaém. É a 4ª vez que vou, e fui extremamente bem tratada, assim como minha família. Local acolhedor, silencioso, aconchegante, café da manhã saboroso. O plus é a piscina e os jogos de tabuleiro."},
+    {"nome": "Mauro J.", "texto": "A estadia foi incrível! A localização é bem próxima à praia e com uma atmosfera relaxante. Os quartos são amplos, confortáveis e impecavelmente limpos, garantindo uma experiência de descanso perfeita. A Dona Nena é pura simpatia."}
+  ],
+  "localizacao_texto": "No Cibratel I, em Itanhaém, a cerca de 2 minutos a pé da Praia do Cibratel e a 7 minutos de um ponto de ônibus.",
+  "textos": {
+    "cta_titulo": "Itanhaém te espera, <em>com a praia a dois minutos</em>"
+  },
+  "cta_imagem": "c14.jpg"
+}

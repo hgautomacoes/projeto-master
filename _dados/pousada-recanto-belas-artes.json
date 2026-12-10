@@ -1,0 +1,169 @@
+{
+  "slug": "pousada-recanto-belas-artes",
+  "tipo": "pousada",
+  "nome": "Pousada Recanto Belas Artes",
+  "titulo_seo": "Pousada com piscina e jardim, perto da praia, em Itanhaém",
+  "meta_descricao": "Pousada Recanto Belas Artes: pousada tranquila com piscina, jardim, café da manhã, estacionamento grátis e pets bem-vindos, a poucas quadras da praia no Belas Artes, em Itanhaém. Reserve direto pelo WhatsApp.",
+  "logo": "logo-pousada-recanto-belas-artes.png",
+  "logo_chip": true,
+  "cores": {
+    "primary": "#2467A8"
+  },
+  "telefone": "(13) 99794-4783",
+  "whatsapp": "5513997944783",
+  "endereco": "R. Eduardo Pedro Mariano, 461 – Belas Artes",
+  "cidade": "Itanhaém/SP",
+  "cep": "11740-000",
+  "maps_query": "Pousada Recanto Belas Artes, R. Eduardo Pedro Mariano, 461 - Belas Artes, Itanhaém - SP",
+  "nota": "4,7",
+  "avaliacoes": 190,
+  "estrelas": 3,
+  "checkin": "14h",
+  "checkout": "12h",
+  "msg_padrao": "Olá! Vi o site da Pousada Recanto Belas Artes e gostaria de consultar disponibilidade.",
+  "hero": {
+    "imagem": "c10.jpg",
+    "eyebrow": "Piscina e jardim · Itanhaém/SP",
+    "titulo": "Sossego, piscina e <em>a praia a poucas quadras</em>",
+    "subtitulo": "Pousada tranquila no bairro Belas Artes, com piscina, jardim, café da manhã, estacionamento grátis e pets bem-vindos, a poucos minutos a pé da praia."
+  },
+  "comodidades": [
+    {
+      "icone": "piscina",
+      "titulo": "Piscina",
+      "texto": "ao ar livre"
+    },
+    {
+      "icone": "praia",
+      "titulo": "Perto da praia",
+      "texto": "cerca de 9 min a pé"
+    },
+    {
+      "icone": "cafe",
+      "titulo": "Café da manhã",
+      "texto": "incluso"
+    },
+    {
+      "icone": "estacionamento",
+      "titulo": "Estacionamento",
+      "texto": "gratuito"
+    },
+    {
+      "icone": "pet",
+      "titulo": "Pets bem-vindos",
+      "texto": "seu pet também viaja"
+    },
+    {
+      "icone": "wifi",
+      "titulo": "Wi-Fi grátis",
+      "texto": "em toda a pousada"
+    }
+  ],
+  "quartos": [
+    {
+      "nome": "Suíte Casal",
+      "img": "c2.jpg",
+      "hospedes": 2,
+      "camas": "1 cama de casal",
+      "itens": [
+        "Banheiro privativo",
+        "TV",
+        "Ventilador de teto",
+        "Terraço"
+      ],
+      "preco": null
+    },
+    {
+      "nome": "Suíte Família",
+      "img": "c16.jpg",
+      "hospedes": 4,
+      "camas": "cama de casal e camas de solteiro",
+      "itens": [
+        "Banheiro privativo",
+        "TV",
+        "Ventilador de teto",
+        "Terraço"
+      ],
+      "preco": null,
+      "selo": "Ideal para famílias"
+    }
+  ],
+  "preco_nota": "Valores e disponibilidade sob consulta. Escolha a suíte, informe as datas e o número de hóspedes, e a confirmação chega pelo WhatsApp. Crianças a partir de 10 anos pagam como adulto.",
+  "sobre": {
+    "kicker": "Sobre o Recanto",
+    "titulo": "Simples, familiar e <em>muito tranquila</em>",
+    "texto": [
+      "A Pousada Recanto Belas Artes fica na Rua Eduardo Pedro Mariano, no bairro Belas Artes, em Itanhaém, a cerca de 9 minutos a pé da Praia do Cibratel e perto do comércio, do centro e da rodoviária.",
+      "A pousada tem piscina ao ar livre, jardim florido, área coberta com mesas, salão de café da manhã e suítes com banheiro privativo, TV e terraço. Os hóspedes destacam o silêncio, as roupas de cama cheirosas e o atendimento atencioso dos donos e da equipe."
+    ],
+    "imagem": "c9.jpg",
+    "imagem_alt": "Jardim da Pousada Recanto Belas Artes",
+    "itens": [
+      "Ambiente silencioso",
+      "Jardim e área coberta",
+      "Estacionamento grátis",
+      "Aceita pets"
+    ]
+  },
+  "galeria": [
+    {
+      "img": "c3.jpg",
+      "alt": "Piscina"
+    },
+    {
+      "img": "c4.jpg",
+      "alt": "Jardim e fachada"
+    },
+    {
+      "img": "c38.jpg",
+      "alt": "Café da manhã"
+    },
+    {
+      "img": "c13.jpg",
+      "alt": "Suíte casal"
+    },
+    {
+      "img": "c17.jpg",
+      "alt": "Piscina com painel colorido"
+    },
+    {
+      "img": "c8.jpg",
+      "alt": "Área coberta com mesas"
+    },
+    {
+      "img": "c30.jpg",
+      "alt": "Salão do café da manhã"
+    },
+    {
+      "img": "c24.jpg",
+      "alt": "Varanda"
+    },
+    {
+      "img": "c36.jpg",
+      "alt": "Piscina e deck"
+    }
+  ],
+  "depoimentos": [
+    {
+      "nome": "Ariane A.",
+      "texto": "Amei o lugar, o atendimento, os detalhes. O quarto é acolhedor, e as roupas de cama são muito cheirosas. Os rapazes que atendem são muito educados e solícitos. Vim com meu cachorro, que também foi muito bem recebido. Super recomendo."
+    },
+    {
+      "nome": "Sheila S.",
+      "texto": "Gostaria de agradecer a hospedagem, o Jorge super atencioso, adorei tudo. Café da manhã delicioso, já estamos vendo uma nova data pra voltarmos. Quarto limpinho, toalhas, banheiro, tudo ok. Fui passar a lua de mel e adoramos."
+    },
+    {
+      "nome": "Luiza P.",
+      "texto": "Lugar super aconchegante. Fica umas 5 quadras da praia, nada que não dê pra andar. O pessoal da pousada foi super atencioso com tudo que pedimos. Ficaria lá novamente."
+    },
+    {
+      "nome": "Marta",
+      "texto": "Fomos muito bem atendidos! Local simples, limpo, bem familiar. Estacionamento grátis. Fácil acesso à praia e ao centro."
+    }
+  ],
+  "localizacao_texto": "No bairro Belas Artes, a cerca de 9 minutos a pé da Praia do Cibratel, perto do comércio, do centro e da rodoviária de Itanhaém.",
+  "textos": {
+    "cta_titulo": "Itanhaém te espera, <em>com piscina e sossego</em>"
+  },
+  "cta_imagem": "c36.jpg"
+}

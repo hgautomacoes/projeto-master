@@ -1,0 +1,80 @@
+{
+  "slug": "santa-clara-pousada",
+  "tipo": "pousada",
+  "nome": "Santa Clara Pousada",
+  "titulo_seo": "Pousada em frente à Praia da Enseada, no Guarujá",
+  "meta_descricao": "Santa Clara Pousada: em frente à Praia da Enseada, no Guarujá, com piscina, deck iluminado, churrasqueira, sauna e um café da manhã avaliado como fantástico. Reserve direto pelo WhatsApp.",
+  "logo": "logo-santa-clara-pousada.png",
+  "logo_chip": false,
+  "cores": {
+    "primary": "#5C4030"
+  },
+  "telefone": "(13) 98151-7545",
+  "whatsapp": "5513981517545",
+  "endereco": "Av. Abílio dos Santos Branco, 51 – Enseada",
+  "cidade": "Guarujá/SP",
+  "cep": "11440-380",
+  "maps_query": "Santa Clara Pousada, Av. Abílio dos Santos Branco, 51 - Enseada, Guarujá - SP",
+  "nota": "4,3",
+  "avaliacoes": 329,
+  "estrelas": 3,
+  "checkin": "14h",
+  "checkout": "12h",
+  "msg_padrao": "Olá! Vi o site da Santa Clara Pousada e gostaria de consultar disponibilidade.",
+  "hero": {
+    "imagem": "c37.jpg",
+    "eyebrow": "Em frente à Praia da Enseada · Guarujá/SP",
+    "titulo": "O mar da Enseada <em>do outro lado da rua</em>",
+    "subtitulo": "Piscina, deck iluminado, churrasqueira e um café da manhã que os hóspedes chamam de excepcional, literalmente em frente à praia."
+  },
+  "comodidades": [
+    {"icone": "praia", "titulo": "Em frente à praia", "texto": "Praia da Enseada"},
+    {"icone": "piscina", "titulo": "Piscina", "texto": "e deck iluminado"},
+    {"icone": "cafe", "titulo": "Café da manhã", "texto": "buffet completo"},
+    {"icone": "churrasqueira", "titulo": "Churrasqueira", "texto": "área rústica coberta"},
+    {"icone": "ar", "titulo": "Ar-condicionado", "texto": "e TV de tela plana"},
+    {"icone": "estacionamento", "titulo": "Estacionamento", "texto": "gratuito"}
+  ],
+  "quartos": [
+    {"nome": "Suíte Família", "img": "b989.jpg", "hospedes": 4, "camas": "1 cama de casal e 2 de solteiro", "itens": ["18 m²", "Ar-condicionado", "Frigobar", "TV de tela plana", "Wi-Fi"], "preco": 480, "selo": "Ideal para famílias"}
+  ],
+  "preco_nota": "Tarifa de referência para 2 adultos, pesquisada em dezembro/2026 em canais de reserva online. Outras opções de suíte e o valor final são confirmados pelo WhatsApp.",
+  "sobre": {
+    "kicker": "Sobre a Santa Clara",
+    "titulo": "Aconchego, café caprichado <em>e pé na Enseada</em>",
+    "texto": [
+      "A Santa Clara Pousada fica na Avenida Abílio dos Santos Branco, na Enseada, a poucos passos da praia, perto do mirante, de bares, restaurantes e de um mercado 24 horas.",
+      "A pousada tem piscina ao ar livre, deck de madeira com luzinhas, churrasqueira rústica, sauna, recepção 24 horas e suítes com ar-condicionado e TV de tela plana. O destaque, segundo os hóspedes, é o café da manhã: farto, com bolos, tortas e salgados, servido com carinho pela equipe."
+    ],
+    "imagem": "c63.jpg",
+    "imagem_alt": "Placa da Santa Clara Pousada",
+    "itens": [
+      "Recepção 24 horas",
+      "Sauna e churrasqueira",
+      "Mercado 24h em frente",
+      "Estacionamento grátis"
+    ]
+  },
+  "galeria": [
+    {"img": "c0.jpg", "alt": "Piscina e fachada"},
+    {"img": "c6.jpg", "alt": "Deck iluminado à noite"},
+    {"img": "c8.jpg", "alt": "Bolos do café da manhã"},
+    {"img": "b978.jpg", "alt": "Suíte"},
+    {"img": "c22.jpg", "alt": "Área do café com vista"},
+    {"img": "c64.jpg", "alt": "Café com vista para o mar"},
+    {"img": "c13.jpg", "alt": "Café da manhã"},
+    {"img": "b473.jpg", "alt": "Banheiro da suíte"},
+    {"img": "c24.jpg", "alt": "Piscina vista de cima"}
+  ],
+  "depoimentos": [
+    {"nome": "Paola S.", "texto": "Uma experiência maravilhosa do começo ao fim! O café da manhã é simplesmente excepcional, completo mesmo. A equipe inteira merece muitos elogios. A piscina é ótima, a área da churrasqueira foi excelente e a localização é muito boa. E a equipe ainda preparou um pudim para cantarmos parabéns!"},
+    {"nome": "Fernanda S.", "texto": "Adorei minha estadia! O ambiente é muito acolhedor e familiar. A decoração com as luzes deixa o local ainda mais bonito durante a noite. O café da manhã é maravilhoso e o atendimento foi excelente."},
+    {"nome": "Luisa S.", "texto": "Muito bem localizado! Literalmente em frente à praia, bem próximo do mirante e de vários restaurantes. O café da manhã é simplesmente incrível, várias opções de bolos, com uma paisagem tão linda."},
+    {"nome": "Vanessa S.", "texto": "Passei minha lua de mel lá e amei. A pousada é limpa e organizada, os funcionários são super educados e simpáticos. A localização é ótima e o café da manhã é bem servido. Super indico!"}
+  ],
+  "localizacao_texto": "Na Enseada, em frente à praia, com mirante, bares, restaurantes e mercado 24 horas a poucos passos.",
+  "textos": {
+    "cta_titulo": "A Enseada te espera, <em>com café da manhã de verdade</em>"
+  },
+  "cta_imagem": "c34.jpg"
+}

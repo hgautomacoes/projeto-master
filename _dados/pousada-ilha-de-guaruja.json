@@ -1,0 +1,82 @@
+{
+  "slug": "pousada-ilha-de-guaruja",
+  "tipo": "pousada",
+  "nome": "Pousada Ilha de Guarujá",
+  "titulo_seo": "Pousada a poucos passos da Praia de Pitangueiras, no Centro do Guarujá",
+  "meta_descricao": "Pousada Ilha de Guarujá: pousada familiar a poucos passos da Praia de Pitangueiras, no Centro do Guarujá, com café da manhã farto, quartos com ar-condicionado e tudo por perto. Reserve direto pelo WhatsApp.",
+  "logo": "logo-pousada-ilha-de-guaruja.png",
+  "logo_chip": true,
+  "cores": {
+    "primary": "#1D7480"
+  },
+  "telefone": "(13) 99714-2424",
+  "whatsapp": "5513997142424",
+  "endereco": "R. José Maria Gonsalez, 45 – Centro",
+  "cidade": "Guarujá/SP",
+  "cep": "11410-250",
+  "maps_query": "Pousada ilha de Guarujá, R. José Maria Gonsalez, 45 - Centro, Guarujá - SP",
+  "nota": "4,7",
+  "avaliacoes": 220,
+  "estrelas": 3,
+  "msg_padrao": "Olá! Vi o site da Pousada Ilha de Guarujá e gostaria de consultar disponibilidade.",
+  "hero": {
+    "layout": "split",
+    "imagem": "c0.jpg",
+    "imagem2": "c14.jpg",
+    "eyebrow": "Centro · Guarujá/SP",
+    "titulo": "Pitangueiras a poucos passos, <em>café farto</em> todo dia",
+    "subtitulo": "Pousada familiar no Centro do Guarujá, perto da praia, de mercados, do shopping e dos restaurantes. Você não precisa de carro para nada."
+  },
+  "comodidades": [
+    {"icone": "praia", "titulo": "Perto da praia", "texto": "Pitangueiras a poucos passos"},
+    {"icone": "cafe", "titulo": "Café da manhã", "texto": "farto e caprichado"},
+    {"icone": "ar", "titulo": "Ar-condicionado", "texto": "nos quartos"},
+    {"icone": "wifi", "titulo": "Wi-Fi grátis", "texto": "em toda a pousada"},
+    {"icone": "restaurante", "titulo": "Refeições", "texto": "almoço e jantar sob consulta"},
+    {"icone": "pessoas", "titulo": "Grupos", "texto": "quartos com beliches"}
+  ],
+  "quartos": [
+    {"nome": "Quarto Casal", "img": "c15.jpg", "hospedes": 2, "camas": "1 cama de casal", "itens": ["Ar-condicionado", "Banheiro privativo", "Wi-Fi"], "preco": null},
+    {"nome": "Quarto Triplo", "img": "c11.jpg", "hospedes": 3, "camas": "1 cama de casal e 1 de solteiro", "itens": ["Ar-condicionado", "Banheiro privativo", "Wi-Fi"], "preco": null},
+    {"nome": "Quarto para Grupos", "img": "c7.jpg", "hospedes": 6, "camas": "beliches", "itens": ["Ideal para turmas", "Wi-Fi"], "preco": null, "selo": "Grupos e excursões"}
+  ],
+  "preco_nota": "Valores e disponibilidade sob consulta. Escolha o quarto, informe as datas e o número de hóspedes, e a confirmação chega pelo WhatsApp.",
+  "sobre": {
+    "kicker": "Sobre a Ilha de Guarujá",
+    "titulo": "Clima de família, <em>no coração do Guarujá</em>",
+    "texto": [
+      "A Pousada Ilha de Guarujá fica na Rua José Maria Gonsalez, no Centro, a poucos passos da Praia de Pitangueiras e perto de mercados, do shopping, de lojas e restaurantes.",
+      "A pousada é comandada pela Lana e pelo Ricardo, que recebem cada hóspede como da família. O café da manhã é farto, os quartos são limpos e confortáveis, e há opções para casal, família e grupos. Os hóspedes destacam o carinho no atendimento e a localização."
+    ],
+    "imagem": "c16.jpg",
+    "imagem_alt": "Fachada da Pousada Ilha de Guarujá",
+    "itens": [
+      "A poucos passos da praia",
+      "Atendimento familiar",
+      "Recebe grupos e excursões",
+      "Tudo a pé"
+    ]
+  },
+  "galeria": [
+    {"img": "c4.jpg", "alt": "Café da manhã"},
+    {"img": "c2.jpg", "alt": "Quarto casal"},
+    {"img": "c32.jpg", "alt": "Praia de Pitangueiras"},
+    {"img": "c3.jpg", "alt": "Bolos e frutas do café"},
+    {"img": "c10.jpg", "alt": "Quarto"},
+    {"img": "c40.jpg", "alt": "Guarujá"},
+    {"img": "c13.jpg", "alt": "Mesa do café da manhã"},
+    {"img": "c14.jpg", "alt": "Quarto com poltronas"},
+    {"img": "c53.jpg", "alt": "Fim de tarde na praia"}
+  ],
+  "depoimentos": [
+    {"nome": "Tainá A.", "texto": "Minha experiência foi simplesmente maravilhosa! A Lana nos recebeu com muito carinho, atenção e profissionalismo. As refeições eram excelentes, com ótima variedade. Ela levava um bolo fresquinho todos os dias. Com toda certeza voltarei com a minha família e amigos."},
+    {"nome": "Gisele P.", "texto": "Minha experiência foi ótima, nos receberam super bem, quarto limpinho, você fica super à vontade, café da manhã maravilhoso. E a localização é perfeita, você não precisa de carro pra nada, tudo muito perto."},
+    {"nome": "Juliana B.", "texto": "Minha estadia na pousada tem sido há anos maravilhosa! A Lana sempre muito atenciosa, organizada e prestativa. O café da manhã é sempre muito caprichado. E estamos a alguns passos da praia."},
+    {"nome": "Claudinei T.", "texto": "Foi uma estadia maravilhosa, lugar aconchegante, tranquilo e cheio de boas energias. Um elogio mais que merecido à proprietária, muito atenciosa, simpática e dedicada, que faz tudo com carinho para que os hóspedes se sintam em casa."}
+  ],
+  "localizacao_texto": "No Centro do Guarujá, a poucos passos da Praia de Pitangueiras, com mercados, shopping, lojas e restaurantes por perto.",
+  "textos": {
+    "cta_titulo": "O Guarujá te espera, <em>com café farto e praia ao lado</em>"
+  },
+  "cta_imagem": "c32.jpg"
+}
