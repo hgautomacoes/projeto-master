@@ -1,0 +1,79 @@
+{
+  "slug": "hotel-lopes",
+  "tipo": "hotel",
+  "nome": "Hotel Lopes",
+  "titulo_seo": "Hotel no centro de Cubatão, com suítes de luxo, academia e auditório",
+  "meta_descricao": "Hotel Lopes: hotel no centro de Cubatão com apartamentos e suítes de luxo com hidromassagem, café da manhã colonial, academia, sauna, auditório e salas de reunião. Ideal para turismo e negócios. Reserve direto pelo WhatsApp.",
+  "logo": "logo-hotel-lopes.png",
+  "logo_chip": true,
+  "cores": {
+    "primary": "#1C6B35"
+  },
+  "telefone": "(13) 99802-6854",
+  "whatsapp": "5513998026854",
+  "endereco": "Rua Pedro de Toledo, 477 – Vila Paulista",
+  "cidade": "Cubatão/SP",
+  "cep": "11510-090",
+  "maps_query": "Hotel Lopes, Rua Pedro de Toledo, 477 - Vila Paulista, Cubatão - SP",
+  "nota": "4,3",
+  "avaliacoes": 855,
+  "estrelas": 3,
+  "msg_padrao": "Olá! Vi o site do Hotel Lopes e gostaria de consultar disponibilidade.",
+  "hero": {
+    "imagem": "c28.jpg",
+    "eyebrow": "Centro · Cubatão/SP",
+    "titulo": "Conforto para negócios, <em>descanso de verdade</em>",
+    "subtitulo": "Apartamentos e suítes de luxo no centro de Cubatão, com café da manhã colonial, academia, sauna e auditório. A base ideal para trabalhar na região ou conhecer as praias de Santos e Guarujá."
+  },
+  "comodidades": [
+    {"icone": "cafe", "titulo": "Café colonial", "texto": "com bastante variedade"},
+    {"icone": "academia", "titulo": "Academia e sauna", "texto": "para hóspedes"},
+    {"icone": "pessoas", "titulo": "Eventos", "texto": "auditório e salas de reunião"},
+    {"icone": "estacionamento", "titulo": "Estacionamento", "texto": "no hotel"},
+    {"icone": "ar", "titulo": "Climatizado", "texto": "em todos os ambientes"},
+    {"icone": "wifi", "titulo": "Wi-Fi grátis", "texto": "em todo o hotel"}
+  ],
+  "quartos": [
+    {"nome": "Apartamento", "img": "c34.jpg", "hospedes": 3, "camas": "1 cama de casal e 1 de solteiro", "itens": ["Ar-condicionado", "TV", "Cartão magnético", "Banheiro privativo"], "preco": null},
+    {"nome": "Suíte Luxo com Hidromassagem", "img": "c28.jpg", "hospedes": 2, "camas": "1 cama de casal", "itens": ["Hidromassagem", "Ar-condicionado", "TV", "Mesa com cadeiras"], "preco": null},
+    {"nome": "Suíte com Piscina Privativa", "img": "c16.jpg", "hospedes": 2, "camas": "1 cama de casal", "itens": ["Piscina dentro da suíte", "Ar-condicionado", "TV", "Banheiro privativo"], "preco": null}
+  ],
+  "preco_nota": "Valores e disponibilidade sob consulta. Escolha a acomodação, informe as datas e o número de hóspedes, e a confirmação chega pelo WhatsApp.",
+  "sobre": {
+    "kicker": "Sobre o Hotel Lopes",
+    "titulo": "Estrutura completa, <em>no centro de Cubatão</em>",
+    "texto": [
+      "O Hotel Lopes fica na Rua Pedro de Toledo, na Vila Paulista, no centro de Cubatão, com um mini shopping no térreo que tem restaurante, cafeteria e lojas de conveniência.",
+      "São apartamentos e suítes de luxo com cartão magnético, ambientes climatizados, elevador, academia, sauna, salão de jogos, auditório, sala de reuniões e sala de coffee break. Os hóspedes destacam a limpeza, as camas confortáveis, a equipe atenciosa e o café da manhã farto, e o hotel serve muito bem como base para conhecer as praias de Santos e Guarujá."
+    ],
+    "imagem": "c0.jpg",
+    "imagem_alt": "Entrada do Hotel Lopes",
+    "itens": [
+      "Turismo e negócios",
+      "Auditório e salas de reunião",
+      "Mini shopping no térreo",
+      "Câmeras de monitoramento"
+    ]
+  },
+  "galeria": [
+    {"img": "c2.jpg", "alt": "Suíte com hidromassagem"},
+    {"img": "c8.jpg", "alt": "Café da manhã"},
+    {"img": "c18.jpg", "alt": "Academia"},
+    {"img": "c25.jpg", "alt": "Suíte de luxo"},
+    {"img": "c1.jpg", "alt": "Restaurante"},
+    {"img": "c4.jpg", "alt": "Auditório"},
+    {"img": "c27.jpg", "alt": "Suíte"},
+    {"img": "c26.jpg", "alt": "Sala de estar"},
+    {"img": "c3.jpg", "alt": "Piscina da suíte"}
+  ],
+  "depoimentos": [
+    {"nome": "Kleber S.", "texto": "Poucos hotéis nos quais me hospedei tinham a oferecer uma cama tão boa, com um colchão tão aconchegante. Tudo muito limpo, organizado. Quartos espaçosos e confortáveis. Os atendentes são alertas, pacientes e educados. O café da manhã tem uma boa variedade de alimentos para os diversos gostos."},
+    {"nome": "Sirleide S.", "texto": "Acomodação bem localizada e segura. Superou as expectativas, fomos bem recebidos, nos sentimos em casa, colaboradores bem receptivos e o café da manhã, um senhor café, com bastante variedade para todos os gostos."},
+    {"nome": "Eduardo T.", "texto": "Foi bem tranquila a nossa estadia, equipe simpática, bem localizado, tudo bem limpo e arrumado, um bom café da manhã. Embaixo do hotel existe um mini shopping com um bom restaurante, tudo por um preço bacana. Serviu muito bem como base para visitarmos as praias de Santos e Guarujá."}
+  ],
+  "localizacao_texto": "Na Vila Paulista, no centro de Cubatão, com mini shopping no térreo e as praias de Santos e Guarujá a poucos quilômetros.",
+  "textos": {
+    "cta_titulo": "Sua próxima estadia em Cubatão, <em>com conforto completo</em>"
+  },
+  "cta_imagem": "c2.jpg"
+}
